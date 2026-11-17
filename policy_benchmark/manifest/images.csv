@@ -1,0 +1,84 @@
+path,building_id,source,capture_date,sha256,provenance,view,notes
+Brittain_Dining_Hall/2026-08-12-P1-001.jpg,brittain,gt_archive,2026-08-12,38eeb15c636fcc702b3fa3355c60e8c3d8277ecc57b734ac92d551d3a0b79f1c,Georgia Tech photo archive,,
+Clough/13C4114-P1-028.jpg,clough,gt_archive,2012-10-24,641d19d239832254041aaee766f922382bc440056cfecc6dddda90c1d777171e,Georgia Tech photo archive,,
+Clough/13C4114-P1-029.jpg,clough,gt_archive,2012-10-24,7bbdfbb4c084e64b830b0d3926a46215994b97d4d75e93349d4ec1c03fd9a3cc,Georgia Tech photo archive,,
+Clough/18C10302-P65-005.jpg,clough,gt_archive,2018-04-20,ec6a4e29efc503aec32c6590aaebadaf339314751b2075c24bbc395053997ff0,Georgia Tech photo archive,,
+Clough/22C10400-P10-010.jpg,clough,gt_archive,2022-04-28,a03cc756b043c5810d7841d3e6288df260a4f7ae18089499134a07e752f2e0e1,Georgia Tech photo archive,,
+Clough/22C10400-P10-011.jpg,clough,gt_archive,2022-04-28,9d54e5c817df5997b3b46ad84c0fcec57899a243cf133bf7b0afbb7477b84b42,Georgia Tech photo archive,,
+Clough/26-R10410-P96-007.JPG,clough,gt_archive,2026-02-06,d2759741fd35de76d515cf5fa77ceba623bc84d6f3d81a2258e6d836a0bec4fb,Georgia Tech photo archive,,
+Clough/26-R10410-P96-008.JPG,clough,gt_archive,2026-02-06,ab433c62d52430782df25753812f2fddf92addedf0872233df715587435e60b9,Georgia Tech photo archive,,
+Clough/26-R10410-P96-009.JPG,clough,gt_archive,2026-02-06,a362336bbad466e46f672cd9d965eae4f5db969c80830c9a48e5a2c13a9678f7,Georgia Tech photo archive,,
+Clough/26-R10410-P96-010.JPG,clough,gt_archive,2026-02-06,4e8bccb0a321bb99b90fcd3f74a1442183f36658741827b6e8ca93925086b1c0,Georgia Tech photo archive,,
+Kendeda/20C10400-P24-001.jpg,kendeda,gt_archive,2019-09-13,560ef98340a64301ccecab4a71f46c5b55775645a050ad0c005f2a9bc631f323,Georgia Tech photo archive,,
+Kendeda/20C10400-P24-002.jpg,kendeda,gt_archive,2019-09-13,3f3bc835508bca59def05d47efd790c605c57b52e56ce63692b18850c68c1d01,Georgia Tech photo archive,,
+Kendeda/20C10400-P24-003.jpg,kendeda,gt_archive,2019-09-13,2a1df1a1832bae728eb39ae3c0062a8ba5daecbde400805651965422dfbaee97,Georgia Tech photo archive,,
+Kendeda/22C10400-P31-001.jpg,kendeda,gt_archive,2021-05-11,53ab29bfd2158bfd77587076cd1eb38c2339abad3c7363d1a053dee587179af9,Georgia Tech photo archive,,
+Kendeda/23-R10400-P72-001.jpg,kendeda,gt_archive,2023-05-24,df1a02f7ac856936eecffc8f4533aa4427789951f8efa2832950d7da46e4bff1,Georgia Tech photo archive,,
+Kendeda/26-R10410-P108-001.JPG,kendeda,gt_archive,2026-03-19,84b7824adbd6cae8c020528828610c0b478494a7e9a8b82dda68252fe2d076db,Georgia Tech photo archive,,
+Kessler_Campanile/22C10400-P3-008.JPG,kessler-campanile,gt_archive,2021-10-18,a1b04d3a06c927bdfce82c3c09391ca41aea3731a72b75aa327e3916e5a66e7c,Georgia Tech photo archive,,
+Kessler_Campanile/24-R10400-P11-001.jpg,kessler-campanile,gt_archive,2023-02-14,62cad3c5c09bbf0dac60f8e2d876073707f0431070b06154cea8dac80935c09b,Georgia Tech photo archive,,
+Klaus/25-R10410-P15-008.jpg,klaus,gt_archive,2024-11-04,800b1299a7a5096b38459c00de0d70008c834a4de4392119b55a2e3a1029ab8f,Georgia Tech photo archive,,
+McCamish_Pavilion/13C4114-P1-001.jpg,mccamish,gt_archive,2012-10-30,622371353b2e6c6174afc39542c396478bd3f12136da1d86cd261734836cfba9,Georgia Tech photo archive,,
+McCamish_Pavilion/13C4114-P1-011.jpg,mccamish,gt_archive,2012-10-30,0054bcf3fcd424928e827ce47b55f18af64d12482ae7e516164c4c2a87513e39,Georgia Tech photo archive,,
+McCamish_Pavilion/13C4114-P1-014.jpg,mccamish,gt_archive,2012-10-30,4b2a7348462bdee0920d4e23e3b4bfa95d5730b26a3c8d1df90e263417801b94,Georgia Tech photo archive,,
+McCamish_Pavilion/13C4114-P1-015.jpg,mccamish,gt_archive,2012-10-30,d285e93f524b11deb9ef196796f25dc3516a77fccf4579c8b6a104a34ee16e91,Georgia Tech photo archive,,
+Pilot_Pairs/H1_A.jpg,tech-tower,pilot_copy,,8bd2f5a349a3ec6c3bbd36126a23e40228d5b538fe1d4faea07eee744f03412f,UNKNOWN: resized copy from the earlier pilot (benchmark/data/processed); original source not recorded,,
+Pilot_Pairs/H1_B.jpg,tech-tower,pilot_copy,,f7ec480b252e07fd0c86aabb45c8429173bb9f22b254e26b2738db3f512c1d2d,UNKNOWN: resized copy from the earlier pilot (benchmark/data/processed); original source not recorded,,
+Pilot_Pairs/H2_A.jpg,carnegie,pilot_copy,,fe21fd96e14789ebe36a47e1e3db9c5240436dddfcea0999986e17870424b678,UNKNOWN: resized copy from the earlier pilot (benchmark/data/processed); original source not recorded,,
+Pilot_Pairs/H2_B.jpg,carnegie,pilot_copy,,937287df8c8f3554bebbc223e256c9ad1fa65e7c862b9478ea5f08cc12e6dd70,UNKNOWN: resized copy from the earlier pilot (benchmark/data/processed); original source not recorded,,
+Pilot_Pairs/M1_A.jpg,klaus,pilot_copy,,d49ace570cf866bec9997f01aa57e40fc93ab0a04db7466bfe2a2994dac4cabb,UNKNOWN: resized copy from the earlier pilot (benchmark/data/processed); original source not recorded,,
+Pilot_Pairs/M1_B.jpg,klaus,pilot_copy,,a113e3f4957aea23ac7d736547cfb4cadbca373f7eddc53868dca3392ddcb153,UNKNOWN: resized copy from the earlier pilot (benchmark/data/processed); original source not recorded,,
+Pilot_Pairs/M2_A.jpg,kessler-campanile,pilot_copy,,2c87357770c98c3abc0f9ca8755107f62a8fb8c94d8e05712276a8768fb7176d,UNKNOWN: resized copy from the earlier pilot (benchmark/data/processed); original source not recorded,,
+Pilot_Pairs/M2_B.jpg,kessler-campanile,pilot_copy,,c621b6c71c62418ea5e27846fa26acee0f3cfbf500370d065b7dd9e1a38ffb44,UNKNOWN: resized copy from the earlier pilot (benchmark/data/processed); original source not recorded,,
+Scheller_College/22C10400-P3-036.JPG,scheller-college,gt_archive,2021-11-10,1e47ebcb3c2199ef512bd68215f999b1586c707f7b05d5eaf117cbf1838d6a3e,Georgia Tech photo archive,,
+Scheller_Tower/26-R10410-P58-004.jpg,scheller-george,gt_archive,2025-11-04,afb2b7e324f07ee48b89c76f394c0a23d539e8b8106d813e2749214b1ed02e28,Georgia Tech photo archive,,
+Scheller_Tower/26-R10410-P58-005.jpg,scheller-george,gt_archive,2025-11-04,e23052355786d537028acf34d099a83cd1599096e5ebf2f7ce14492a6be8021e,Georgia Tech photo archive,,
+Scheller_Tower/26-R10410-P58-007.jpg,scheller-george,gt_archive,2025-11-04,3fadd93fe90cdb8ad8e12add22e160f3e3bda8cd4226709b7cb6673de1ff73bb,Georgia Tech photo archive,,
+Scheller_Tower/26-R10410-P58-008.jpg,scheller-george,gt_archive,2025-11-04,af63dedf59cbbf72d534e43fef3d53cb399e58f06b00a75ef44b2183f9a4d211,Georgia Tech photo archive,,
+Scheller_Tower/26-R10410-P58-009.jpg,scheller-george,gt_archive,2025-11-04,f9a5b49ea89da1c75b0711ce5e467ec5a0b9137c4c79ddef7dbfca2a339ae2d9,Georgia Tech photo archive,,
+Tech_Tower/0624103-P27_63.jpg,tech-tower,gt_archive,2006-03-21,fe2930adb676ae1ef7eb732a170fe46cdecd739ce57fc780535964021d22450e,Georgia Tech photo archive,,
+Tech_Tower/0701006-P1-1.jpg,tech-tower,gt_archive,2006-10-02,90f22a54a46ada62efdd497e4e3bdcb1d098f3524242538b77a57a450a84e571,Georgia Tech photo archive,,
+Tech_Tower/08C1004-P56-151.jpg,tech-tower,gt_archive,2008-01-19,4f942bd631649594188cf546de6062401a428962a4f7bad97952620e842c0b3e,Georgia Tech photo archive,,
+Tech_Tower/10P1000-P22-008.jpg,tech-tower,gt_archive,2009-10-30,b8d61550422280f112a0035216934f7b1f4fe71c78949ab109417cf6ebc99582,Georgia Tech photo archive,,
+Tech_Tower/12C2003-P9-036.jpg,tech-tower,gt_archive,2011-10-29,08358d0a532f166f70f9e3e1e410418a947a5e29be95c42095768a6c5c4bf20d,Georgia Tech photo archive,,
+Tech_Tower/13C10000-P14-013.jpg,tech-tower,gt_archive,2013-05-23,5873266abbc7cd5bf318244af7f1a381504cd856ce69c25c418c80cd3adac2f2,Georgia Tech photo archive,,
+Tech_Tower/13C10000-P14-016.jpg,tech-tower,gt_archive,2013-05-23,20a5cb98efcc035f9b2abdec85693f7db4167eb163d8d3ce23d9ef8cb64e4c46,Georgia Tech photo archive,,
+Tech_Tower/14C6001-P20-001.jpg,tech-tower,gt_archive,2014-02-07,eee66b52346d70ac3498fba6dfa8cf460465ece02a0274d8e42a90eb67a32da0,Georgia Tech photo archive,,
+Tech_Tower/22C10400-P3-005.JPG,tech-tower,gt_archive,2021-10-18,7466cb2f742054a03262621ac23a804e6a704dfd3e64ae46e38089f9e488539c,Georgia Tech photo archive,,
+Tech_Tower/22C10400-P3-045.JPG,tech-tower,gt_archive,2022-04-04,4911de761b4a9e94f86f4bce4dd60993a4b57fa6c59b9513812bed5678248cc2,Georgia Tech photo archive,,
+Tech_Tower/22C10400-P3-046.JPG,tech-tower,gt_archive,2022-04-04,838cc080ad8f2d75eebc9a535c43632fd1ead4886856f592f6821776c8ed7e72,Georgia Tech photo archive,,
+Tech_Tower/22C10400-P3-047.JPG,tech-tower,gt_archive,2022-04-04,a35ab2b9fc58f0aab662e2eaa1d07a24b448726ca6f3b5471520e1fb6daeeb40,Georgia Tech photo archive,,
+Tech_Tower/22C10400-P39-001.JPG,tech-tower,gt_archive,2022-04-22,401c89d8e56d96a2f6996be88b87dc4a53c2579637ff607043f0ab741aed91d3,Georgia Tech photo archive,,
+Tech_Tower/22C10400-P39-003.JPG,tech-tower,gt_archive,2022-04-22,539345b5743840a3d253c140dca34be8d5b4757b6935830f756295aacca3a167,Georgia Tech photo archive,,
+Test Sample/IMG_0108.jpeg,tech-tower,own_photo,2026-09-18,35d375ed2bbda30d0373aa0629e2d535e764a66ff7bdda68db3150f257176923,photo taken by a team member (2026),exterior-front-far,visible text: TECH; taken 2026-09-18 from front lawn
+Test Sample/IMG_0199.jpeg,scheller-george,own_photo,2026-10-08,75c921262bc007ee6541a8fb01cc09757f72798e87fa21ba7bf81abc99aad30f,photo taken by a team member (2026),exterior-top-far,visible text: GT logo; glass tower top seen past trees
+Test Sample/IMG_0200.jpeg,scheller-george,own_photo,2026-10-08,65733c92c88a2b52ebd39c5d678b6d1eae1791c5409ff38ab999a5b31a2540a2,photo taken by a team member (2026),exterior-full,visible text: GT logo
+Test Sample/IMG_0201.jpeg,scheller-george,own_photo,2026-10-08,f0f43f36880d6808bb38f916bc09523a2d4b4d39622cdd823031e1121258d7c1,photo taken by a team member (2026),exterior-street,visible text: GEORGE
+Test Sample/IMG_0202.jpeg,scheller-george,own_photo,2026-10-08,9f1015135914053803098c96ec37d5e874fc8945cacaadf8d4aab331639895aa,photo taken by a team member (2026),exterior-street,visible text: GEORGE
+Test Sample/IMG_0203.jpeg,scheller-george,own_photo,2026-10-08,9a7b7354097254fa817391fe80e37fdf05ab47476d72d9b3ae7578cdd5f5a7f7,photo taken by a team member (2026),detail,visible text: GEORGE; sign close-up
+Test Sample/IMG_0204.jpeg,scheller-george,own_photo,2026-10-08,2612462c5c5f56ec786370aaf4b3f044850b4c76bc5a46f886224a6e72228d66,photo taken by a team member (2026),entrance,visible text: GEORGE TOWER | SCHELLER TOWER; shared entrance
+Test Sample/IMG_0205.jpeg,coda,own_photo,2026-10-08,0ff5b30f9cc20b7bf0deb36225aea1033b1faafb7fafb8f2ec0d4f841710e1ef,photo taken by a team member (2026),exterior-far,visible text: Technology Square sign; glass tower behind Tech Square sign
+Test Sample/IMG_0206.jpeg,scheller-george,own_photo,2026-10-08,a57f2b016faf8dab69cc4f2427372c67b168546700aec25ede270296e7fef7f3,photo taken by a team member (2026),exterior-full,visible text: SCHELLER (small)
+Test Sample/IMG_0207.jpeg,scheller-george,own_photo,2026-10-08,b50a595a6a5c3628f7123457e5be74296f3f217c5ac4502f35fbcaddf3d28319,photo taken by a team member (2026),detail,visible text: SCHELLER
+Test Sample/IMG_0208.jpeg,scheller-george,own_photo,2026-10-08,55870ed351f4e0b1e0928f67723491dc21407275973af0b032b138250ab38dde,photo taken by a team member (2026),exterior-full,visible text: SCHELLER (small)
+Test Sample/IMG_0210.jpeg,scheller-college,own_photo,2026-10-08,2d9e9d764002b5cdfb4c0da3629dc2c780b74b551c3bd8b1b43de4cc64694fb1,photo taken by a team member (2026),entrance,visible text: SCHELLER COLLEGE OF BUSINESS
+Test Sample/IMG_0211.jpeg,scheller-college,own_photo,2026-10-08,e7ac8c653f60feabe812fd023b60570232b977f6fd746007519d9486a609ce58,photo taken by a team member (2026),entrance,visible text: SCHELLER COLLEGE OF BUSINESS
+Test Sample/IMG_0212.jpeg,scheller-george,own_photo,2026-10-08,7f23bd95549cda0c25d70c9db27d821d0a335efdbf045c6702a324ba9141e949,photo taken by a team member (2026),exterior-full,visible text: GT logo; both towers visible
+Test Sample/IMG_0214.jpeg,barnes-noble,own_photo,2026-10-08,280a70c8d4960e0795b3ce2b85a481a223f1fef8f25cfed61d217345207efaab,photo taken by a team member (2026),exterior-full,visible text: BARNES & NOBLE
+Test Sample/IMG_0215.jpeg,centergy,own_photo,2026-10-08,85114b3b834bd1fb49be9cecd7721918de509f4fc7f2a2af0a051c3f3252aeb1,photo taken by a team member (2026),exterior-top,visible text: accenture
+Test Sample/IMG_0216.jpeg,klaus,own_photo,2026-10-08,316de6313b49d9985d4d233c69043024ce934ec7c1c3d2ba2e6bb64b8877bf46,photo taken by a team member (2026),exterior-front,visible text: ADVANCED COMPUTING BUILDING (small); rainbow stairs
+Test Sample/IMG_0217.jpeg,klaus,own_photo,2026-10-08,5535f891a0f7563523aa7a928b11f5d01cad076864f6d21a032583d59b49bb15,photo taken by a team member (2026),exterior-occluded,visible text: none; white facade behind foliage; framing similar to archive Klaus photo
+Test Sample/IMG_0218.jpeg,klaus,own_photo,2026-10-08,2be4c1762ef1e6437854dfef6f14f2c853ac3f64e9ab5c6ed75c888b7aab37e8,photo taken by a team member (2026),exterior-occluded,visible text: none; same scene as 0217
+Test Sample/IMG_0220.jpeg,clough,own_photo,2026-10-08,658d3d26413e7e0d11de380ac5c702ec18c8e92bd1c6d68dad43f34d00b4927d,photo taken by a team member (2026),exterior-side,visible text: none; brick wedge overhang
+Test Sample/IMG_0221.jpeg,clough,own_photo,2026-10-08,0710fcf0af0c736a04c6351d3dcd1aa0f8fb32b718a0db232e672e6fc78f1d31,photo taken by a team member (2026),interior,visible text: none; main stair + statue
+Test Sample/IMG_0222.jpeg,clough,own_photo,2026-10-08,99bebf58cf9a0e40df4a5cf1834018a1a11742b1c20f957d8eaef5ef83840f15,photo taken by a team member (2026),interior-detail,visible text: plaque; statue close-up
+Test Sample/IMG_0223.jpeg,clough,own_photo,2026-10-08,194eceedf682ac95b687715ca30f9016d49780a230afc0d9e46b75aacae48c6e,photo taken by a team member (2026),interior,visible text: TENENBAUM ATRIUM; Tenenbaum Atrium
+Test Sample/IMG_0224.jpeg,clough,own_photo,2026-10-08,a09f25719a7e969e24e3a375a313586c3b86ed2cb8ce4f66973035e1af36b7c1,photo taken by a team member (2026),interior,visible text: none; stairs from above
+Test Sample/IMG_0226.jpeg,clough,own_photo,2026-10-08,9fcddf78881ab37bd2731197089d04b387a4679f9343b71d5c3005f52e571969,photo taken by a team member (2026),exterior-front,visible text: G. WAYNE CLOUGH UNDERGRADUATE LEARNING COMMONS
+Test Sample/IMG_0227.jpeg,clough,own_photo,2026-10-08,b22031decdaad93f7c7b2a1661a7b3fa1dccabe7a09f0d41bc7ec1a82e62f6be,photo taken by a team member (2026),exterior-occluded,visible text: partial sign
+Test Sample/IMG_0228.jpeg,clough,own_photo,2026-10-08,c161bc7086a30a9003093da093a74029b2895521bebb322d438e08eccdaaee55,photo taken by a team member (2026),exterior-occluded,visible text: none
+Test Sample/IMG_0229.jpeg,kessler-campanile,own_photo,2026-10-08,37245f31c1e2cb24f7ac616b6206afcd0ba272177262a516f9b66fd813541af1,photo taken by a team member (2026),exterior-far,visible text: none
+Test Sample/IMG_0230.jpeg,kessler-campanile,own_photo,2026-10-08,a416a0c9942723e47d312b49669a7b9e01ef14fae374e7e387f2495b1bbb8e62,photo taken by a team member (2026),exterior,visible text: none; fountains
+Test Sample/IMG_0231.jpeg,kessler-campanile,own_photo,2026-10-08,a3b7a64f02327a09dcf186148dd37ece02b330f7994e46bf13f9a4c01fb9d3fe,photo taken by a team member (2026),base-occluded,visible text: none; spire hidden by tree; only base + fountain
+Test Sample/IMG_0233.jpeg,coca-cola,own_photo,2026-10-08,8f82bede876fc131c0ad173e926d22140569fde5ec060d2995c1cacdb5bea708,photo taken by a team member (2026),exterior-top,visible text: Coca-Cola; distractor; also visible in archive Tech_Tower/14C6001-P20-001
+Test Sample/IMG_0234.jpeg,kessler-campanile,own_photo,2026-10-08,7097f3b5ca76ec4d9d082747bf55ba036e38321e580f641e529218a2f13a760b,photo taken by a team member (2026),exterior,visible text: none

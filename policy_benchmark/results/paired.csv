@@ -1,0 +1,13 @@
+query_type,headline,versus,n,accuracy_diff,accuracy_diff_ci_low,accuracy_diff_ci_high,cost_diff_usd,cost_diff_ci_low,cost_diff_ci_high
+cross_view_matching,jev_economy,jev_balanced,50,-0.12,-0.24,-0.02,0.0001,-0.0,0.0002
+cross_view_matching,jev_economy,jev_accuracy,50,-0.22,-0.34,-0.12,-0.0056,-0.0072,-0.0043
+cross_view_matching,jev_economy,cheap_only,50,0.14,0.02,0.26,0.0001,0.0,0.0003
+cross_view_matching,jev_economy,best_single,50,-0.22,-0.34,-0.12,-0.0045,-0.0047,-0.0044
+cross_view_matching,jev_economy,most_expensive,50,-0.2,-0.34,-0.06,-0.0182,-0.0208,-0.0161
+cross_view_matching,jev_economy,oracle,50,-0.28,-0.4,-0.16,0.0001,-0.0,0.0002
+temporal_comparison,jev_economy,jev_balanced,42,-0.0476,-0.1905,0.0952,0.0028,0.0021,0.0035
+temporal_comparison,jev_economy,jev_accuracy,42,-0.0714,-0.1667,0.0,-0.0014,-0.002,-0.0008
+temporal_comparison,jev_economy,cheap_only,42,0.2143,0.0476,0.381,0.0028,0.0021,0.0036
+temporal_comparison,jev_economy,best_single,42,-0.0714,-0.1667,0.0,-0.0019,-0.0026,-0.0012
+temporal_comparison,jev_economy,most_expensive,42,-0.119,-0.3095,0.0714,-0.0202,-0.023,-0.0179
+temporal_comparison,jev_economy,oracle,42,-0.381,-0.5238,-0.2381,0.0024,0.0017,0.0031

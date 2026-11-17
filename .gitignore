@@ -5,3 +5,13 @@ __pycache__/
 .env
 .pytest_cache/
 .DS_Store
+
+# Policy benchmark: images live in Box, never in git
+policy_benchmark/config.local.yaml
+policy_benchmark/.prepared/
+policy_benchmark/images/
+MapEvolve_Images/
+policy_benchmark/results/handcheck/*.html
+*.gsheet
+policy_benchmark/results/handcheck/*_checked.csv
+policy_benchmark/results/handcheck/* (1).csv

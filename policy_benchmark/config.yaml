@@ -1,0 +1,42 @@
+# Policy benchmark settings. Machine-specific values (the image folder) go in
+# policy_benchmark/config.local.yaml (git-ignored) or the MAPEVOLVE_IMAGES_DIR
+# environment variable, never here.
+
+# Folder that mirrors the Box "MapEvolve_Images" folder. Leave null here.
+images_dir: null
+
+manifest:
+  cases: policy_benchmark/manifest/cases.csv
+  images: policy_benchmark/manifest/images.csv
+
+# Upright, GPS-free copies of the images (git-ignored, rebuilt on demand).
+prepared_dir: policy_benchmark/.prepared
+
+# Committed caches: rerunning with the same inputs costs nothing and gives the
+# same numbers.
+cache_dir: policy_benchmark/cache
+results_dir: policy_benchmark/results
+
+# The system under test is used exactly as configured in config/routing.yaml
+# and config/model_registry.json. Nothing here changes routing behaviour.
+router:
+  headline_mode: economy            # pre-registered headline policy
+  modes: [economy, balanced, accuracy]
+  budget_usd: null                  # null = default_budget_usd_per_query from routing.yaml
+  classifier: jev                   # jev (image-aware, as configured) | heuristic
+
+# Models run on every case (needed for the oracle and for later tuning).
+# null = every model the registry lists as currently available.
+pool: null
+
+# Reads the free-text time-comparison answers and fills in a two-field form.
+# It never sees the images, the labels, or which model wrote the answer.
+reader:
+  model_id: anthropic/claude-sonnet-5.5   # OpenRouter; not in the VLM pool, not a baseline
+  temperature: 0
+  max_tokens: 600         # v1 used 200: the reader reasons first and 65/445 forms were cut off
+  prompt_version: v2
+
+seed: 20261115            # bootstrap resampling and hand-check sampling
+bootstrap_resamples: 2000
+max_cost_usd: 12.0        # hard stop for one `collect` run (VLM calls + reader)

@@ -1,0 +1,40 @@
+{
+  "generated_at": "2026-11-17T02:48:13+00:00",
+  "headline_policy": "jev_economy",
+  "baseline_models": {
+    "cheap_only": "GEMMA3_4B",
+    "best_single": "OPENAI_FRONTIER_VISION",
+    "most_expensive": "GEMINI"
+  },
+  "pool": [
+    "OPENAI_FRONTIER_VISION",
+    "GEMINI",
+    "QWEN",
+    "GEMMA",
+    "LLAMA",
+    "MISTRAL",
+    "KIMI",
+    "GEMMA3_4B",
+    "MINISTRAL_3B",
+    "QWEN3_VL_8B",
+    "QWEN3_VL_30B",
+    "GEMMA4_31B",
+    "NEMOTRON_VL",
+    "GLM_4_6V",
+    "QWEN25_VL_72B"
+  ],
+  "classifier": "jev",
+  "image_aware": true,
+  "classification_sources": {
+    "jev": 97
+  },
+  "routing_yaml_sha": "ff3d8fb8168b",
+  "registry_sha": "bce47ee01bb9",
+  "registry_generated_at": "2026-11-14T04:21:51+00:00",
+  "reader_model": "anthropic/claude-sonnet-5.5",
+  "reader_prompt_version": "v2",
+  "n_cases_scored": 97,
+  "cases_without_classification": [],
+  "seed": 20261115,
+  "bootstrap_resamples": 2000
+}
