@@ -7,6 +7,7 @@
   read       fill in the verdict form for each answer (cached; costs a little)
   report     score every policy and write policy_benchmark/results/
   handcheck  export the answers people should check by hand
+  explain    walk example cases through every step (Jev, action, router tables, every policy and model)
 """
 
 from __future__ import annotations
@@ -21,6 +22,8 @@ def main() -> int:
     cmd, rest = sys.argv[1], sys.argv[2:]
     if cmd == "validate":
         from policy_benchmark.validate import main as run
+    elif cmd == "explain":
+        from policy_benchmark.explain import main as run
     elif cmd == "split":
         from policy_benchmark.final_split import main as run
     elif cmd == "prepare":

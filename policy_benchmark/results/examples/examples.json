@@ -1,0 +1,2273 @@
+[
+ {
+  "case_id": "CV-H05",
+  "query_type": "cross_view_matching",
+  "split": "dev",
+  "difficulty": "hard",
+  "buildings": [
+   "tech-tower"
+  ],
+  "images": [
+   "Tech_Tower/12C2003-P9-036.jpg",
+   "Tech_Tower/0701006-P1-1.jpg"
+  ],
+  "question": "Do these two photos show the same building (possibly from a different viewpoint, distance, time of day, or year, or one inside and one outside)? Answer yes or no, then give the visual evidence.",
+  "truth": "same",
+  "labels": {
+   "same_building": "yes",
+   "hard_negative": "false"
+  },
+  "rationale": "night roof sign vs day facade (Tech Tower / Tech Tower)",
+  "features": {
+   "histogram_similarity": 0.021,
+   "dhash_similarity": 0.578,
+   "keypoints": {
+    "keypoints": [
+     560,
+     3000
+    ],
+    "good_matches": 14,
+    "inliers": 5,
+    "inlier_ratio": 0.357
+   },
+   "viewpoint_alignment": "unaligned",
+   "brightness_gap": 0.304,
+   "any_monochrome": false,
+   "exif_year_gap": 5
+  },
+  "jev": {
+   "query_type": "cross_view_matching",
+   "query_type_p": {
+    "landmark_identification": 0.0,
+    "cross_view_matching": 1.0,
+    "temporal_comparison": 0.0,
+    "spatial_reasoning": 0.0,
+    "factual_retrieval": 0.0
+   },
+   "difficulty": "moderate",
+   "difficulty_p": {
+    "easy": 0.01,
+    "moderate": 0.77,
+    "hard": 0.22
+   },
+   "visual_expertise": "architectural_detail",
+   "needs_image_retrieval": 0.11,
+   "needs_pair_verification": 0.61,
+   "needs_external_tools": 0.18,
+   "answerable_from_inputs": 0.88,
+   "latency_s": 0.423
+  },
+  "action": {
+   "action": "verify_then_answer",
+   "reasons": [
+    "P(query type in ['cross_view_matching'])=1.00 >= 0.5; lightweight geometric check: unaligned (5 keypoint inliers)."
+   ],
+   "prompt_note": "A geometric check could not align the two views; do not treat viewpoint or framing differences as physical change, and say which parts cannot be compared."
+  },
+  "modes": {
+   "economy": {
+    "selected": "GEMMA",
+    "fallbacks": [
+     "GEMMA4_31B",
+     "NEMOTRON_VL"
+    ],
+    "rationale": [
+     "Jev (jev) classified the query as cross_view_matching / moderate; 15 of 16 models are eligible.",
+     "9 model(s) meet the quality floor 0.70; choosing the cheapest.",
+     "Selected GEMMA (google/gemma-3-27b-it): expected quality 0.852, unsupported-claim risk 0.046, est. cost $0.00012, mean latency 8.942s.",
+     "Score basis: cross_view_matching/hard (n=7, shrunk k=2); cross_view_matching/moderate (n=5, shrunk k=2)"
+    ],
+    "warnings": [
+     "Query likely needs pair verification, which is not implemented; the VLM is told to be cautious."
+    ],
+    "n_eligible": 15,
+    "n_candidates": 16,
+    "table": [
+     {
+      "model": "GEMMA",
+      "expected_quality": 0.8522,
+      "unsupported_rate": 0.046,
+      "adjusted_quality": 0.8476,
+      "utility": null,
+      "est_cost_usd": 0.000124,
+      "est_latency_s": 8.942,
+      "actual": "same",
+      "actual_correct": true
+     },
+     {
+      "model": "GEMMA4_31B",
+      "expected_quality": 0.8708,
+      "unsupported_rate": 0.0307,
+      "adjusted_quality": 0.8678,
+      "utility": null,
+      "est_cost_usd": 0.000202,
+      "est_latency_s": 5.472,
+      "actual": "same",
+      "actual_correct": true
+     },
+     {
+      "model": "NEMOTRON_VL",
+      "expected_quality": 0.724,
+      "unsupported_rate": 0.0461,
+      "adjusted_quality": 0.7194,
+      "utility": null,
+      "est_cost_usd": 0.001215,
+      "est_latency_s": 6.154,
+      "actual": "same",
+      "actual_correct": true
+     },
+     {
+      "model": "OPENAI_FRONTIER_VISION",
+      "expected_quality": 0.903,
+      "unsupported_rate": 0.0707,
+      "adjusted_quality": 0.8959,
+      "utility": null,
+      "est_cost_usd": 0.004313,
+      "est_latency_s": 5.753,
+      "actual": "same",
+      "actual_correct": true
+     },
+     {
+      "model": "GLM_4_6V",
+      "expected_quality": 0.8641,
+      "unsupported_rate": 0.041,
+      "adjusted_quality": 0.86,
+      "utility": null,
+      "est_cost_usd": 0.002242,
+      "est_latency_s": 20.221,
+      "actual": "different",
+      "actual_correct": false
+     },
+     {
+      "model": "LLAMA",
+      "expected_quality": 0.8599,
+      "unsupported_rate": 0.0276,
+      "adjusted_quality": 0.8572,
+      "utility": null,
+      "est_cost_usd": 0.001565,
+      "est_latency_s": 4.717,
+      "actual": "same",
+      "actual_correct": true
+     }
+    ]
+   },
+   "balanced": {
+    "selected": "GEMMA4_31B",
+    "fallbacks": [
+     "GEMMA",
+     "GEMMA3_4B"
+    ],
+    "rationale": [
+     "Jev (jev) classified the query as cross_view_matching / moderate; 15 of 16 models are eligible.",
+     "Utility = 0.6*quality - 0.25*cost - 0.15*latency (cost and latency log-scaled to [0,1] across eligible models).",
+     "Selected GEMMA4_31B (google/gemma-4-31b-it): expected quality 0.871, unsupported-claim risk 0.031, est. cost $0.00020, mean latency 5.472s.",
+     "Score basis: cross_view_matching/hard (n=7, shrunk k=2); cross_view_matching/moderate (n=5, shrunk k=2)"
+    ],
+    "warnings": [
+     "Query likely needs pair verification, which is not implemented; the VLM is told to be cautious."
+    ],
+    "n_eligible": 15,
+    "n_candidates": 16,
+    "table": [
+     {
+      "model": "GEMMA4_31B",
+      "expected_quality": 0.8708,
+      "unsupported_rate": 0.0307,
+      "adjusted_quality": 0.8678,
+      "utility": 0.4441,
+      "est_cost_usd": 0.000202,
+      "est_latency_s": 5.472,
+      "actual": "same",
+      "actual_correct": true
+     },
+     {
+      "model": "GEMMA",
+      "expected_quality": 0.8522,
+      "unsupported_rate": 0.046,
+      "adjusted_quality": 0.8476,
+      "utility": 0.4286,
+      "est_cost_usd": 0.000124,
+      "est_latency_s": 8.942,
+      "actual": "same",
+      "actual_correct": true
+     },
+     {
+      "model": "GEMMA3_4B",
+      "expected_quality": 0.7198,
+      "unsupported_rate": 0.297,
+      "adjusted_quality": 0.6901,
+      "utility": 0.4087,
+      "est_cost_usd": 5.6e-05,
+      "est_latency_s": 3.849,
+      "actual": "same",
+      "actual_correct": true
+     },
+     {
+      "model": "LLAMA",
+      "expected_quality": 0.8599,
+      "unsupported_rate": 0.0276,
+      "adjusted_quality": 0.8572,
+      "utility": 0.3589,
+      "est_cost_usd": 0.001565,
+      "est_latency_s": 4.717,
+      "actual": "same",
+      "actual_correct": true
+     },
+     {
+      "model": "QWEN3_VL_8B",
+      "expected_quality": 0.8315,
+      "unsupported_rate": 0.1726,
+      "adjusted_quality": 0.8143,
+      "utility": 0.3587,
+      "est_cost_usd": 0.00123,
+      "est_latency_s": 3.446,
+      "actual": "same",
+      "actual_correct": true
+     },
+     {
+      "model": "OPENAI_FRONTIER_VISION",
+      "expected_quality": 0.903,
+      "unsupported_rate": 0.0707,
+      "adjusted_quality": 0.8959,
+      "utility": 0.3298,
+      "est_cost_usd": 0.004313,
+      "est_latency_s": 5.753,
+      "actual": "same",
+      "actual_correct": true
+     }
+    ]
+   },
+   "accuracy": {
+    "selected": "OPENAI_FRONTIER_VISION",
+    "fallbacks": [
+     "GEMMA4_31B",
+     "GLM_4_6V"
+    ],
+    "rationale": [
+     "Jev (jev) classified the query as cross_view_matching / moderate; 15 of 16 models are eligible.",
+     "Highest expected quality within budget; models within 0.01 of the best are tie-broken by unsupported-claim risk, then cost.",
+     "Selected OPENAI_FRONTIER_VISION (gpt-5.1): expected quality 0.903, unsupported-claim risk 0.071, est. cost $0.00431, mean latency 5.753s.",
+     "Score basis: cross_view_matching/hard (n=7, shrunk k=2); cross_view_matching/moderate (n=5, shrunk k=2)"
+    ],
+    "warnings": [
+     "Query likely needs pair verification, which is not implemented; the VLM is told to be cautious."
+    ],
+    "n_eligible": 15,
+    "n_candidates": 16,
+    "table": [
+     {
+      "model": "OPENAI_FRONTIER_VISION",
+      "expected_quality": 0.903,
+      "unsupported_rate": 0.0707,
+      "adjusted_quality": 0.8959,
+      "utility": null,
+      "est_cost_usd": 0.004313,
+      "est_latency_s": 5.753,
+      "actual": "same",
+      "actual_correct": true
+     },
+     {
+      "model": "GEMMA4_31B",
+      "expected_quality": 0.8708,
+      "unsupported_rate": 0.0307,
+      "adjusted_quality": 0.8678,
+      "utility": null,
+      "est_cost_usd": 0.000202,
+      "est_latency_s": 5.472,
+      "actual": "same",
+      "actual_correct": true
+     },
+     {
+      "model": "GLM_4_6V",
+      "expected_quality": 0.8641,
+      "unsupported_rate": 0.041,
+      "adjusted_quality": 0.86,
+      "utility": null,
+      "est_cost_usd": 0.002242,
+      "est_latency_s": 20.221,
+      "actual": "different",
+      "actual_correct": false
+     },
+     {
+      "model": "LLAMA",
+      "expected_quality": 0.8599,
+      "unsupported_rate": 0.0276,
+      "adjusted_quality": 0.8572,
+      "utility": null,
+      "est_cost_usd": 0.001565,
+      "est_latency_s": 4.717,
+      "actual": "same",
+      "actual_correct": true
+     },
+     {
+      "model": "GEMMA",
+      "expected_quality": 0.8522,
+      "unsupported_rate": 0.046,
+      "adjusted_quality": 0.8476,
+      "utility": null,
+      "est_cost_usd": 0.000124,
+      "est_latency_s": 8.942,
+      "actual": "same",
+      "actual_correct": true
+     },
+     {
+      "model": "GEMINI",
+      "expected_quality": 0.8532,
+      "unsupported_rate": 0.0598,
+      "adjusted_quality": 0.8473,
+      "utility": null,
+      "est_cost_usd": 0.021394,
+      "est_latency_s": 17.004,
+      "actual": "same",
+      "actual_correct": true
+     }
+    ]
+   }
+  },
+  "policies": [
+   {
+    "policy": "jev_economy",
+    "label": "Jev router, economy (headline)",
+    "model": "GEMMA",
+    "action": "verify_then_answer",
+    "attempts": [
+     "GEMMA"
+    ],
+    "verdict": "same",
+    "correct": true,
+    "cost_usd": 0.00013327,
+    "latency_s": 11.515
+   },
+   {
+    "policy": "jev_balanced",
+    "label": "Jev router, balanced",
+    "model": "GEMMA4_31B",
+    "action": "verify_then_answer",
+    "attempts": [
+     "GEMMA4_31B"
+    ],
+    "verdict": "same",
+    "correct": true,
+    "cost_usd": 0.00013906,
+    "latency_s": 6.0440000000000005
+   },
+   {
+    "policy": "jev_accuracy",
+    "label": "Jev router, accuracy",
+    "model": "OPENAI_FRONTIER_VISION",
+    "action": "verify_then_answer",
+    "attempts": [
+     "OPENAI_FRONTIER_VISION"
+    ],
+    "verdict": "same",
+    "correct": true,
+    "cost_usd": 0.005114,
+    "latency_s": 6.658
+   },
+   {
+    "policy": "cheap_only",
+    "label": "Cheap-only",
+    "model": "GEMMA3_4B",
+    "action": null,
+    "attempts": [
+     "GEMMA3_4B"
+    ],
+    "verdict": "same",
+    "correct": true,
+    "cost_usd": 6.26e-05,
+    "latency_s": 9.377
+   },
+   {
+    "policy": "best_single",
+    "label": "Best single / frontier",
+    "model": "OPENAI_FRONTIER_VISION",
+    "action": null,
+    "attempts": [
+     "OPENAI_FRONTIER_VISION"
+    ],
+    "verdict": "same",
+    "correct": true,
+    "cost_usd": 0.005114,
+    "latency_s": 6.235
+   },
+   {
+    "policy": "most_expensive",
+    "label": "Most expensive model",
+    "model": "GEMINI",
+    "action": null,
+    "attempts": [
+     "GEMINI"
+    ],
+    "verdict": "same",
+    "correct": true,
+    "cost_usd": 0.015832,
+    "latency_s": 11.339
+   },
+   {
+    "policy": "oracle",
+    "label": "Oracle (upper bound)",
+    "model": "GEMMA3_4B",
+    "action": null,
+    "attempts": [
+     "GEMMA3_4B"
+    ],
+    "verdict": "same",
+    "correct": true,
+    "cost_usd": 6.26e-05,
+    "latency_s": 9.377
+   }
+  ],
+  "models": [
+   {
+    "model": "GEMMA3_4B",
+    "model_id": "google/gemma-3-4b-it",
+    "verdict": "same",
+    "correct": true,
+    "cost_usd": 6.26e-05,
+    "latency_s": 9.377,
+    "answer": "Yes, the two images appear to show the same building. Image A shows a nighttime view of the tower with the letters \u2018ECH\u2019 illuminated, while Image B presents a daytime view of the entire building. Both images clearly depict a red brick building with a prominent tower and the same illuminated letters \u2018ECH\u2019 at the top of the tower. The architectural style, particularly the tower\u2019s shape and the window design, are consistent between the two images.\nThe answer also lists what it cannot determine: The exact location of the building."
+   },
+   {
+    "model": "GEMMA",
+    "model_id": "google/gemma-3-27b-it",
+    "verdict": "same",
+    "correct": true,
+    "cost_usd": 0.00013327,
+    "latency_s": 11.092,
+    "answer": "Yes, the two images likely show the same building. Both images feature a brick structure with a prominent tower displaying the letters 'TECH' in illuminated signage. The architectural style, including the shape of the tower and the brickwork, appears consistent between the two images. However, the surrounding context is partially obscured in Image B by foliage, making a full comparison of the building's overall form difficult.\nThe answer also lists what it cannot determine: The full extent of the building's structure is not visible in either image.; The surrounding environment is only partially visible in Image B."
+   },
+   {
+    "model": "GEMMA4_31B",
+    "model_id": "google/gemma-4-31b-it",
+    "verdict": "same",
+    "correct": true,
+    "cost_usd": 0.00013906,
+    "latency_s": 5.621,
+    "answer": "Yes, these images show the same building. Image A shows a close-up night view of the tower's peak with illuminated lettering, while Image B shows a daytime wide shot of the same red brick building and tower.\nThe answer also lists what it cannot determine: The exact alignment of the letters in Image A compared to Image B due to the extreme close-up angle"
+   },
+   {
+    "model": "MISTRAL",
+    "model_id": "mistralai/mistral-small-3.2-24b-instruct",
+    "verdict": "same",
+    "correct": true,
+    "cost_usd": 0.0003919,
+    "latency_s": 5.629,
+    "answer": "Yes, the two images show the same building. The distinctive architectural features, such as the pointed roof and the illuminated sign with the letters 'ECH' and 'TECH', are visible in both images. The brick material and the overall structure also match.\nThe answer also lists what it cannot determine: The exact viewpoint and framing differences cannot be compared due to the geometric check failure."
+   },
+   {
+    "model": "MINISTRAL_3B",
+    "model_id": "mistralai/ministral-3b-2512",
+    "verdict": "different",
+    "correct": false,
+    "cost_usd": 0.000534248,
+    "latency_s": 5.018,
+    "answer": "No. Image A shows a nighttime illuminated sign with a distinctively shaped roof and letters spelling out part of a name, while Image B depicts an exterior view of a brick building with classical architectural elements, including a tower and arched windows.\nThe answer also lists what it cannot determine: The specific identity or purpose of the building in Image A due to lack of visible architectural structure beyond the sign.; The exact nature of the building in Image B\u2019s surroundings or additional architectural details not fully captured in the framing."
+   },
+   {
+    "model": "QWEN3_VL_30B",
+    "model_id": "qwen/qwen3-vl-30b-a3b-instruct",
+    "verdict": "same",
+    "correct": true,
+    "cost_usd": 0.00100275,
+    "latency_s": 4.15,
+    "answer": "Yes\nThe answer also lists what it cannot determine: The exact location or year the photos were taken.; Whether the images were taken from the same viewpoint or distance."
+   },
+   {
+    "model": "QWEN",
+    "model_id": "qwen/qwen3-vl-235b-a22b-instruct",
+    "verdict": "same",
+    "correct": true,
+    "cost_usd": 0.00164445,
+    "latency_s": 5.338,
+    "answer": "Yes, the two photos show the same building. The distinctive tower with a steep, pointed roof and the prominent 'TECH' lettering on its upper levels are identical in both images. The architectural details, such as the brickwork, window shapes, and the placement of the lettering relative to the tower's structure, match perfectly despite the different lighting and viewing angles."
+   },
+   {
+    "model": "QWEN3_VL_8B",
+    "model_id": "qwen/qwen3-vl-8b-instruct",
+    "verdict": "same",
+    "correct": true,
+    "cost_usd": 0.0016455,
+    "latency_s": 6.371,
+    "answer": "Yes, both images show the same building, identified by the distinctive tower and \"TECH\" signage. The architectural style, brick construction, and tower shape are consistent across both views, despite differences in lighting and framing."
+   },
+   {
+    "model": "LLAMA",
+    "model_id": "meta-llama/llama-4-maverick",
+    "verdict": "same",
+    "correct": true,
+    "cost_usd": 0.00168925,
+    "latency_s": 4.652,
+    "answer": "Yes, the two images show the same building. The distinctive pyramidal tower and 'ECHO' signage are visible in both images, indicating they are of the same landmark. The difference in lighting and foliage suggests different times of day or year.\nThe answer also lists what it cannot determine: The exact surroundings and lower structure of the building in Image A due to darkness and framing."
+   },
+   {
+    "model": "GLM_4_6V",
+    "model_id": "z-ai/glm-4.6v",
+    "verdict": "different",
+    "correct": false,
+    "cost_usd": 0.00270755,
+    "latency_s": 19.094,
+    "answer": "No. Image A shows a building with a dark, steeply pitched roof, neon 'ECH' signage, and rounded turrets at night. Image B shows a red-brick building with a lighter, sloped tower roof, gold 'TECH' signage, and multiple windows during the day. The signage (different letters), roof materials/colors, and architectural details (turrets vs. tower structure) do not match, indicating different buildings.\nThe answer also lists what it cannot determine: Whether the buildings share any common purpose or location beyond visual differences"
+   },
+   {
+    "model": "NEMOTRON_VL",
+    "model_id": "nvidia/nemotron-3.5-super-vl",
+    "verdict": "same",
+    "correct": true,
+    "cost_usd": 0.0041559,
+    "latency_s": 16.922,
+    "answer": "Yes. Both images show a tower with a pointed spire roof bearing \u201cTECH\u201d lettering. Image A is a night view with illuminated letters, while Image B is a daytime view showing the same style of mounted lettering on a tower with corner turrets and a steep roof. The differences in apparent wall color and letter brightness are consistent with nighttime versus daytime photography, though the dark facade in Image A prevents confirmation of the red brick visible in Image B.\nThe answer also lists what it cannot determine: Whether the specific roof shingle type and corner turret details are identical, since Image A is dark and Image B is partly obscured by tree branches.; The exact building name or location, as no signage beyond \u201cTECH\u201d is legible in either image."
+   },
+   {
+    "model": "OPENAI_FRONTIER_VISION",
+    "model_id": "gpt-5.1",
+    "verdict": "same",
+    "correct": true,
+    "cost_usd": 0.005114,
+    "latency_s": 6.235,
+    "answer": "Yes, the two photos show the same building from different viewpoints and times of day. Image A shows a close-up night view of a steep pyramidal roof with brick cladding and illuminated letters spelling part of the word \u201cTECH\u201d on two adjacent sides. Image B shows a daytime view of a red-brick building with a tall tower that has the same steep pyramidal roof and the word \u201cTECH\u201d in large letters on two faces near the top. The roof shape, brick material, corner turrets, and placement/style of the illuminated letters all match between the two images.\nThe answer also lists what it cannot determine: Any interior features or the full extent of the building beyond the tower area.; Exact surroundings or landscape beyond the limited trees and sky visible."
+   },
+   {
+    "model": "QWEN25_VL_72B",
+    "model_id": "qwen/qwen2.5-vl-72b-instruct",
+    "verdict": "same",
+    "correct": true,
+    "cost_usd": 0.0063574,
+    "latency_s": 6.527,
+    "answer": "Yes"
+   },
+   {
+    "model": "KIMI",
+    "model_id": "moonshotai/kimi-k2.5",
+    "verdict": "same",
+    "correct": true,
+    "cost_usd": 0.009497663,
+    "latency_s": 88.397,
+    "answer": "Yes, the two photos show the same building. Image A is a nighttime close-up of the tower peak with illuminated signage, while Image B is a daytime wider view showing the full red brick structure with the same distinctive tower."
+   },
+   {
+    "model": "GEMINI",
+    "model_id": "google/gemini-3.1-pro-preview",
+    "verdict": "same",
+    "correct": true,
+    "cost_usd": 0.015832,
+    "latency_s": 11.339,
+    "answer": "Yes, these images show the same building. Image A is a close-up taken at night focusing on the top of the tower, while Image B is a daytime view showing the broader structure. Both feature a matching pyramidal roof with patterned shingles and small round turrets at the corners. Additionally, the large letters mounted below the roof in Image B (\"TECH\") align with the partially visible letters (\"ECH\") in Image A.\nThe answer also lists what it cannot determine: The full text of the sign on the left side in Image A; The lower architecture of the building in Image A"
+   }
+  ],
+  "agreement": {
+   "n_models": 15,
+   "n_correct": 13,
+   "verdicts": {
+    "same": 13,
+    "different": 2
+   },
+   "cheapest_correct": "GEMMA3_4B"
+  }
+ },
+ {
+  "case_id": "TC-D01",
+  "query_type": "temporal_comparison",
+  "split": "dev",
+  "difficulty": "hard",
+  "buildings": [
+   "kessler-campanile",
+   "tech-tower"
+  ],
+  "images": [
+   "Tech_Tower/22C10400-P3-005.JPG",
+   "Kessler_Campanile/22C10400-P3-008.JPG"
+  ],
+  "question": "What changed between these two images?",
+  "truth": "different place",
+  "labels": {
+   "same_building": "no",
+   "changed": "",
+   "true_change": ""
+  },
+  "rationale": "Different buildings; correct answer says they are not the same place. spire trap (Tech Tower vs Campanile)",
+  "features": {
+   "histogram_similarity": 0.447,
+   "dhash_similarity": 0.586,
+   "keypoints": {
+    "keypoints": [
+     303,
+     243
+    ],
+    "good_matches": 7,
+    "inliers": 0,
+    "inlier_ratio": 0.0
+   },
+   "viewpoint_alignment": "unaligned",
+   "brightness_gap": 0.016,
+   "any_monochrome": false,
+   "exif_year_gap": 0
+  },
+  "jev": {
+   "query_type": "temporal_comparison",
+   "query_type_p": {
+    "landmark_identification": 0.0,
+    "cross_view_matching": 0.19,
+    "temporal_comparison": 0.81,
+    "spatial_reasoning": 0.0,
+    "factual_retrieval": 0.0
+   },
+   "difficulty": "hard",
+   "difficulty_p": {
+    "easy": 0.21,
+    "moderate": 0.21,
+    "hard": 0.58
+   },
+   "visual_expertise": "general_scene_understanding",
+   "needs_image_retrieval": 0.08,
+   "needs_pair_verification": 0.63,
+   "needs_external_tools": 0.13,
+   "answerable_from_inputs": 0.91,
+   "latency_s": 0.358
+  },
+  "action": {
+   "action": "answer",
+   "reasons": [
+    "Answerable directly from the supplied inputs."
+   ],
+   "prompt_note": null
+  },
+  "modes": {
+   "economy": {
+    "selected": "OPENAI_FRONTIER_VISION",
+    "fallbacks": [
+     "GEMINI",
+     "GEMMA4_31B"
+    ],
+    "rationale": [
+     "Jev (jev) classified the query as temporal_comparison / hard; 15 of 16 models are eligible.",
+     "1 model(s) meet the quality floor 0.70; choosing the cheapest.",
+     "Selected OPENAI_FRONTIER_VISION (gpt-5.1): expected quality 0.781, unsupported-claim risk 0.348, est. cost $0.00431, mean latency 5.753s.",
+     "Score basis: temporal_comparison/easy (n=6, shrunk k=2); temporal_comparison/hard (n=8, shrunk k=2); temporal_comparison/moderate (n=10, shrunk k=2)"
+    ],
+    "warnings": [
+     "Low Jev confidence on difficulty (0.05).",
+     "Query likely needs pair verification, which is not implemented; the VLM is told to be cautious."
+    ],
+    "n_eligible": 15,
+    "n_candidates": 16,
+    "table": [
+     {
+      "model": "OPENAI_FRONTIER_VISION",
+      "expected_quality": 0.7808,
+      "unsupported_rate": 0.3483,
+      "adjusted_quality": 0.746,
+      "utility": null,
+      "est_cost_usd": 0.004313,
+      "est_latency_s": 5.753,
+      "actual": "different place",
+      "actual_correct": true
+     },
+     {
+      "model": "GEMINI",
+      "expected_quality": 0.7401,
+      "unsupported_rate": 0.4226,
+      "adjusted_quality": 0.6979,
+      "utility": null,
+      "est_cost_usd": 0.021394,
+      "est_latency_s": 17.004,
+      "actual": "same place, changed",
+      "actual_correct": false
+     },
+     {
+      "model": "GEMMA4_31B",
+      "expected_quality": 0.6813,
+      "unsupported_rate": 0.2267,
+      "adjusted_quality": 0.6586,
+      "utility": null,
+      "est_cost_usd": 0.000202,
+      "est_latency_s": 5.472,
+      "actual": "different place",
+      "actual_correct": true
+     },
+     {
+      "model": "NEMOTRON_VL",
+      "expected_quality": 0.6936,
+      "unsupported_rate": 0.3705,
+      "adjusted_quality": 0.6565,
+      "utility": null,
+      "est_cost_usd": 0.001215,
+      "est_latency_s": 6.154,
+      "actual": "abstained",
+      "actual_correct": false
+     },
+     {
+      "model": "GLM_4_6V",
+      "expected_quality": 0.6747,
+      "unsupported_rate": 0.3768,
+      "adjusted_quality": 0.637,
+      "utility": null,
+      "est_cost_usd": 0.002242,
+      "est_latency_s": 20.221,
+      "actual": "same place, changed",
+      "actual_correct": false
+     },
+     {
+      "model": "QWEN",
+      "expected_quality": 0.673,
+      "unsupported_rate": 0.4264,
+      "adjusted_quality": 0.6304,
+      "utility": null,
+      "est_cost_usd": 0.00132,
+      "est_latency_s": 9.513,
+      "actual": "different place",
+      "actual_correct": true
+     }
+    ]
+   },
+   "balanced": {
+    "selected": "GEMMA4_31B",
+    "fallbacks": [
+     "GEMMA",
+     "GEMMA3_4B"
+    ],
+    "rationale": [
+     "Jev (jev) classified the query as temporal_comparison / hard; 15 of 16 models are eligible.",
+     "Utility = 0.6*quality - 0.25*cost - 0.15*latency (cost and latency log-scaled to [0,1] across eligible models).",
+     "Selected GEMMA4_31B (google/gemma-4-31b-it): expected quality 0.681, unsupported-claim risk 0.227, est. cost $0.00020, mean latency 5.472s.",
+     "Score basis: temporal_comparison/easy (n=4, shrunk k=2); temporal_comparison/hard (n=6, shrunk k=2); temporal_comparison/moderate (n=8, shrunk k=2)"
+    ],
+    "warnings": [
+     "Low Jev confidence on difficulty (0.05).",
+     "Query likely needs pair verification, which is not implemented; the VLM is told to be cautious."
+    ],
+    "n_eligible": 15,
+    "n_candidates": 16,
+    "table": [
+     {
+      "model": "GEMMA4_31B",
+      "expected_quality": 0.6813,
+      "unsupported_rate": 0.2267,
+      "adjusted_quality": 0.6586,
+      "utility": 0.3186,
+      "est_cost_usd": 0.000202,
+      "est_latency_s": 5.472,
+      "actual": "different place",
+      "actual_correct": true
+     },
+     {
+      "model": "GEMMA",
+      "expected_quality": 0.6598,
+      "unsupported_rate": 0.3689,
+      "adjusted_quality": 0.6229,
+      "utility": 0.2937,
+      "est_cost_usd": 0.000124,
+      "est_latency_s": 8.942,
+      "actual": "same place, changed",
+      "actual_correct": false
+     },
+     {
+      "model": "GEMMA3_4B",
+      "expected_quality": 0.5285,
+      "unsupported_rate": 0.4423,
+      "adjusted_quality": 0.4843,
+      "utility": 0.2852,
+      "est_cost_usd": 5.6e-05,
+      "est_latency_s": 3.849,
+      "actual": "same place, unchanged",
+      "actual_correct": false
+     },
+     {
+      "model": "OPENAI_FRONTIER_VISION",
+      "expected_quality": 0.7808,
+      "unsupported_rate": 0.3483,
+      "adjusted_quality": 0.746,
+      "utility": 0.2399,
+      "est_cost_usd": 0.004313,
+      "est_latency_s": 5.753,
+      "actual": "different place",
+      "actual_correct": true
+     },
+     {
+      "model": "NEMOTRON_VL",
+      "expected_quality": 0.6936,
+      "unsupported_rate": 0.3705,
+      "adjusted_quality": 0.6565,
+      "utility": 0.2362,
+      "est_cost_usd": 0.001215,
+      "est_latency_s": 6.154,
+      "actual": "abstained",
+      "actual_correct": false
+     },
+     {
+      "model": "QWEN3_VL_8B",
+      "expected_quality": 0.6349,
+      "unsupported_rate": 0.4498,
+      "adjusted_quality": 0.59,
+      "utility": 0.2241,
+      "est_cost_usd": 0.00123,
+      "est_latency_s": 3.446,
+      "actual": "error",
+      "actual_correct": false
+     }
+    ]
+   },
+   "accuracy": {
+    "selected": "OPENAI_FRONTIER_VISION",
+    "fallbacks": [
+     "GEMINI",
+     "GEMMA4_31B"
+    ],
+    "rationale": [
+     "Jev (jev) classified the query as temporal_comparison / hard; 15 of 16 models are eligible.",
+     "Highest expected quality within budget; models within 0.01 of the best are tie-broken by unsupported-claim risk, then cost.",
+     "Selected OPENAI_FRONTIER_VISION (gpt-5.1): expected quality 0.781, unsupported-claim risk 0.348, est. cost $0.00431, mean latency 5.753s.",
+     "Score basis: temporal_comparison/easy (n=6, shrunk k=2); temporal_comparison/hard (n=8, shrunk k=2); temporal_comparison/moderate (n=10, shrunk k=2)"
+    ],
+    "warnings": [
+     "Low Jev confidence on difficulty (0.05).",
+     "Query likely needs pair verification, which is not implemented; the VLM is told to be cautious."
+    ],
+    "n_eligible": 15,
+    "n_candidates": 16,
+    "table": [
+     {
+      "model": "OPENAI_FRONTIER_VISION",
+      "expected_quality": 0.7808,
+      "unsupported_rate": 0.3483,
+      "adjusted_quality": 0.746,
+      "utility": null,
+      "est_cost_usd": 0.004313,
+      "est_latency_s": 5.753,
+      "actual": "different place",
+      "actual_correct": true
+     },
+     {
+      "model": "GEMINI",
+      "expected_quality": 0.7401,
+      "unsupported_rate": 0.4226,
+      "adjusted_quality": 0.6979,
+      "utility": null,
+      "est_cost_usd": 0.021394,
+      "est_latency_s": 17.004,
+      "actual": "same place, changed",
+      "actual_correct": false
+     },
+     {
+      "model": "GEMMA4_31B",
+      "expected_quality": 0.6813,
+      "unsupported_rate": 0.2267,
+      "adjusted_quality": 0.6586,
+      "utility": null,
+      "est_cost_usd": 0.000202,
+      "est_latency_s": 5.472,
+      "actual": "different place",
+      "actual_correct": true
+     },
+     {
+      "model": "NEMOTRON_VL",
+      "expected_quality": 0.6936,
+      "unsupported_rate": 0.3705,
+      "adjusted_quality": 0.6565,
+      "utility": null,
+      "est_cost_usd": 0.001215,
+      "est_latency_s": 6.154,
+      "actual": "abstained",
+      "actual_correct": false
+     },
+     {
+      "model": "GLM_4_6V",
+      "expected_quality": 0.6747,
+      "unsupported_rate": 0.3768,
+      "adjusted_quality": 0.637,
+      "utility": null,
+      "est_cost_usd": 0.002242,
+      "est_latency_s": 20.221,
+      "actual": "same place, changed",
+      "actual_correct": false
+     },
+     {
+      "model": "QWEN",
+      "expected_quality": 0.673,
+      "unsupported_rate": 0.4264,
+      "adjusted_quality": 0.6304,
+      "utility": null,
+      "est_cost_usd": 0.00132,
+      "est_latency_s": 9.513,
+      "actual": "different place",
+      "actual_correct": true
+     }
+    ]
+   }
+  },
+  "policies": [
+   {
+    "policy": "jev_economy",
+    "label": "Jev router, economy (headline)",
+    "model": "OPENAI_FRONTIER_VISION",
+    "action": "answer",
+    "attempts": [
+     "OPENAI_FRONTIER_VISION"
+    ],
+    "verdict": "different place",
+    "correct": true,
+    "cost_usd": 0.004584,
+    "latency_s": 4.157
+   },
+   {
+    "policy": "jev_balanced",
+    "label": "Jev router, balanced",
+    "model": "GEMMA4_31B",
+    "action": "answer",
+    "attempts": [
+     "GEMMA4_31B"
+    ],
+    "verdict": "different place",
+    "correct": true,
+    "cost_usd": 0.000116,
+    "latency_s": 15.325000000000001
+   },
+   {
+    "policy": "jev_accuracy",
+    "label": "Jev router, accuracy",
+    "model": "OPENAI_FRONTIER_VISION",
+    "action": "answer",
+    "attempts": [
+     "OPENAI_FRONTIER_VISION"
+    ],
+    "verdict": "different place",
+    "correct": true,
+    "cost_usd": 0.004584,
+    "latency_s": 4.157
+   },
+   {
+    "policy": "cheap_only",
+    "label": "Cheap-only",
+    "model": "GEMMA3_4B",
+    "action": null,
+    "attempts": [
+     "GEMMA3_4B"
+    ],
+    "verdict": "same place, unchanged",
+    "correct": false,
+    "cost_usd": 6.145e-05,
+    "latency_s": 2.973
+   },
+   {
+    "policy": "best_single",
+    "label": "Best single / frontier",
+    "model": "OPENAI_FRONTIER_VISION",
+    "action": null,
+    "attempts": [
+     "OPENAI_FRONTIER_VISION"
+    ],
+    "verdict": "different place",
+    "correct": true,
+    "cost_usd": 0.004584,
+    "latency_s": 3.799
+   },
+   {
+    "policy": "most_expensive",
+    "label": "Most expensive model",
+    "model": "GEMINI",
+    "action": null,
+    "attempts": [
+     "GEMINI"
+    ],
+    "verdict": "same place, changed",
+    "correct": false,
+    "cost_usd": 0.02232,
+    "latency_s": 15.954
+   },
+   {
+    "policy": "oracle",
+    "label": "Oracle (upper bound)",
+    "model": "GEMMA4_31B",
+    "action": null,
+    "attempts": [
+     "GEMMA4_31B"
+    ],
+    "verdict": "different place",
+    "correct": true,
+    "cost_usd": 0.000116,
+    "latency_s": 14.967
+   }
+  ],
+  "models": [
+   {
+    "model": "QWEN3_VL_8B",
+    "model_id": "qwen/qwen3-vl-8b-instruct",
+    "verdict": "error",
+    "correct": false,
+    "cost_usd": null,
+    "latency_s": 0.716,
+    "answer": ""
+   },
+   {
+    "model": "GEMMA3_4B",
+    "model_id": "google/gemma-3-4b-it",
+    "verdict": "same place, unchanged",
+    "correct": false,
+    "cost_usd": 6.145e-05,
+    "latency_s": 2.973,
+    "answer": "Comparing the two images, there appears to be a shift in the perspective and framing, resulting in a slightly different view of the building's spire. The spire itself appears to be largely unchanged, retaining its distinctive layered, metallic construction and pointed apex. The surrounding foliage is consistent in both images, suggesting a lack of significant environmental changes. The primary difference is the angle from which the image was taken, creating a subtle variation in the perceived scale and detail of the structure.\nThe answer also lists what it cannot determine: Any changes to the building's structure beyond the visible spire.; The exact distance between the viewer and the building."
+   },
+   {
+    "model": "GEMMA4_31B",
+    "model_id": "google/gemma-4-31b-it",
+    "verdict": "different place",
+    "correct": true,
+    "cost_usd": 0.000116,
+    "latency_s": 14.967,
+    "answer": "The images show two entirely different structures. Image A features a wide, pyramidal spire with a gold-colored tip and tiled surfaces, while Image B shows a thin, cylindrical needle-like spire with a metallic finish."
+   },
+   {
+    "model": "GEMMA",
+    "model_id": "google/gemma-3-27b-it",
+    "verdict": "same place, changed",
+    "correct": false,
+    "cost_usd": 0.00016646,
+    "latency_s": 7.675,
+    "answer": "The most significant change is the appearance of the spire itself. In Image A, the spire is covered in what appears to be shingles or scales, and has a golden or bronze-colored tip. In Image B, the spire is smooth and metallic, appearing silver in color. The foliage framing the spire appears to be different, with varying degrees of leaf coverage and branch visibility. These differences in foliage suggest a change in season or growth.\nThe answer also lists what it cannot determine: Whether the change to the spire is a restoration, repair, or complete replacement.; The exact time difference between the images.; The species of trees surrounding the spire."
+   },
+   {
+    "model": "MINISTRAL_3B",
+    "model_id": "mistralai/ministral-3b-2512",
+    "verdict": "same place, changed",
+    "correct": false,
+    "cost_usd": 0.00045498,
+    "latency_s": 2.525,
+    "answer": "The primary change between the two images is the architectural structure itself: Image A shows a traditional, conical-roofed spire with a pointed, gabled top, likely part of a historic building. Image B depicts a modern, sleek, tapering skyscraper with a distinctively narrow, tapering spire and a grid-like facade, indicating a significant structural and design transformation over time.\nThe answer also lists what it cannot determine: The specific date or time of the changes between the images.; The exact location or identity of the place depicted.; The cause or purpose of the structural transformation.; Temporary environmental factors like weather conditions beyond the visible sky."
+   },
+   {
+    "model": "MISTRAL",
+    "model_id": "mistralai/mistral-small-3.2-24b-instruct",
+    "verdict": "same place, unchanged",
+    "correct": false,
+    "cost_usd": 0.0004987,
+    "latency_s": 5.358,
+    "answer": "No meaningful structural changes are visible between the two images. The central spire remains consistent in both images.\nThe answer also lists what it cannot determine: Specific environmental conditions such as weather or time of day cannot be determined due to the framing and focus differences.; Any minor or subtle changes to the building's facade or surroundings cannot be confirmed due to the obscured and out-of-focus nature of the images."
+   },
+   {
+    "model": "QWEN3_VL_30B",
+    "model_id": "qwen/qwen3-vl-30b-a3b-instruct",
+    "verdict": "different place",
+    "correct": true,
+    "cost_usd": 0.0013341,
+    "latency_s": 9.465,
+    "answer": "The two images show different structures, not the same place. Image A features a short, conical spire with a golden tip and a shingled base, while Image B shows a tall, slender, modern tower with a segmented, ribbed shaft and a multi-pointed metallic spire. The architectural forms, materials, and scale are fundamentally different. The framing through foliage and the blue sky background are similar, suggesting the photos may have been taken from a similar vantage point, but the structures themselves are not the same.\nThe answer also lists what it cannot determine: Whether the two images were taken at the same location or time.; The specific identity or purpose of either structure.; If there was any structural change over time, as the images likely depict different buildings."
+   },
+   {
+    "model": "NEMOTRON_VL",
+    "model_id": "nvidia/nemotron-3.5-super-vl",
+    "verdict": "abstained",
+    "correct": false,
+    "cost_usd": 0.0016075,
+    "latency_s": 7.246,
+    "answer": "The spire structure itself is completely different between the two images. Image A shows a shorter, wider conical spire with shingled sides and a gold pyramid cap. Image B shows a tall, slender, ribbed shaft topped with multiple needle-like spires. The trees, framing, lighting, and image quality differ, which are environmental or photographic differences rather than structural changes.\nThe answer also lists what it cannot determine: Whether the images actually depict the same physical location, as the structures appear to be different buildings"
+   },
+   {
+    "model": "QWEN",
+    "model_id": "qwen/qwen3-vl-235b-a22b-instruct",
+    "verdict": "different place",
+    "correct": true,
+    "cost_usd": 0.00169471,
+    "latency_s": 6.864,
+    "answer": "The structure shown in the two images is fundamentally different. Image A shows a short, pyramidal roof with a golden spire and visible shingles, while Image B shows a tall, slender, modern tower with a multi-pointed metallic top and a vertically ribbed shaft. These are not the same building or spire, so the change is not an alteration of a single structure but a complete replacement or a different subject entirely.\nThe answer also lists what it cannot determine: Whether the building in Image A was demolished and replaced by the one in Image B, or if these are two different buildings photographed from a similar angle.; The reason for the difference in the structures shown."
+   },
+   {
+    "model": "LLAMA",
+    "model_id": "meta-llama/llama-4-maverick",
+    "verdict": "same place, changed",
+    "correct": false,
+    "cost_usd": 0.0018373,
+    "latency_s": 3.762,
+    "answer": "The spire in Image A has a gold-colored tip and a simpler design, while in Image B, it is silver with a more complex design featuring multiple points. The main structural change is the redesign of the spire's tip. The surrounding foliage appears similar in both images, suggesting minimal environmental differences.\nThe answer also lists what it cannot determine: The exact nature or purpose of the spire.; The time of day or lighting conditions."
+   },
+   {
+    "model": "GLM_4_6V",
+    "model_id": "z-ai/glm-4.6v",
+    "verdict": "same place, changed",
+    "correct": false,
+    "cost_usd": 0.00261445,
+    "latency_s": 19.152,
+    "answer": "The structural change is the replacement of a pyramid-shaped roof with a single golden spire (Image A) by a tall, slender tower with a multi-pointed spire and ribbed exterior (Image B). Temporary differences include altered tree framing, lighting, and foliage. No other persistent structural elements remain consistent between the two images.\nThe answer also lists what it cannot determine: The reason for the structural change (e.g., renovation, replacement)"
+   },
+   {
+    "model": "OPENAI_FRONTIER_VISION",
+    "model_id": "gpt-5.1",
+    "verdict": "different place",
+    "correct": true,
+    "cost_usd": 0.004584,
+    "latency_s": 3.799,
+    "answer": "These appear to be two completely different structures rather than the same place changing over time. Image A shows a steep, shingled pyramidal roof with a single gold-colored spire on top. Image B shows a tall, cylindrical tower with horizontal ribbing and multiple thin metallic spikes at the top. The surrounding trees, sky, and framing differ, but no persistent structural change to one specific building can be identified.\nThe answer also lists what it cannot determine: Any structural changes to a single specific building, because the two images do not clearly depict the same structure."
+   },
+   {
+    "model": "QWEN25_VL_72B",
+    "model_id": "qwen/qwen2.5-vl-72b-instruct",
+    "verdict": "same place, changed",
+    "correct": false,
+    "cost_usd": 0.0060178,
+    "latency_s": 6.144,
+    "answer": "The structure in Image B appears taller and has a different design compared to Image A, indicating a persistent physical change. The surrounding trees and sky remain similar, suggesting consistent environmental conditions.\nThe answer also lists what it cannot determine: The exact nature of the structural changes without additional context or information about the location."
+   },
+   {
+    "model": "KIMI",
+    "model_id": "moonshotai/kimi-k2.5",
+    "verdict": "same place, changed",
+    "correct": false,
+    "cost_usd": 0.010069962,
+    "latency_s": 37.127,
+    "answer": "The spire has been completely replaced. Image A shows a traditional, shorter spire with a golden tip and shingled sides, while Image B shows a modern, significantly taller spire with a silver ribbed texture and additional smaller spires or fins near the top.\nThe answer also lists what it cannot determine: Whether the main building structure below the spire was altered; The specific materials used in the new spire; The date when the change occurred"
+   },
+   {
+    "model": "GEMINI",
+    "model_id": "google/gemini-3.1-pro-preview",
+    "verdict": "same place, changed",
+    "correct": false,
+    "cost_usd": 0.02232,
+    "latency_s": 15.954,
+    "answer": "The central structure has undergone a complete physical transformation. The original pyramidal spire, featuring a tiled base and a smooth golden tip, has been replaced by a slender tower characterized by horizontal bands and topped with multiple silver spikes.\nThe answer also lists what it cannot determine: The reason for the replacement of the structure; The dates when the photographs were taken; The specific identity or function of the buildings"
+   }
+  ],
+  "agreement": {
+   "n_models": 14,
+   "n_correct": 4,
+   "verdicts": {
+    "same place, unchanged": 2,
+    "different place": 4,
+    "same place, changed": 7,
+    "abstained": 1
+   },
+   "cheapest_correct": "GEMMA4_31B"
+  }
+ },
+ {
+  "case_id": "CV-X04",
+  "query_type": "cross_view_matching",
+  "split": "dev",
+  "difficulty": "hard",
+  "buildings": [
+   "scheller-college",
+   "scheller-george"
+  ],
+  "images": [
+   "Test Sample/IMG_0204.jpeg",
+   "Test Sample/IMG_0210.jpeg"
+  ],
+  "question": "Do these two photos show the same building (possibly from a different viewpoint, distance, time of day, or year, or one inside and one outside)? Answer yes or no, then give the visual evidence.",
+  "truth": "different",
+  "labels": {
+   "same_building": "no",
+   "hard_negative": "true"
+  },
+  "rationale": "name trap: 'SCHELLER TOWER' entrance vs 'SCHELLER COLLEGE OF BUSINESS' entrance",
+  "features": {
+   "histogram_similarity": 0.115,
+   "dhash_similarity": 0.504,
+   "keypoints": {
+    "keypoints": [
+     1812,
+     1274
+    ],
+    "good_matches": 49,
+    "inliers": 10,
+    "inlier_ratio": 0.204
+   },
+   "viewpoint_alignment": "partially_aligned",
+   "brightness_gap": 0.068,
+   "any_monochrome": false,
+   "exif_year_gap": 0
+  },
+  "jev": {
+   "query_type": "cross_view_matching",
+   "query_type_p": {
+    "landmark_identification": 0.0,
+    "cross_view_matching": 1.0,
+    "temporal_comparison": 0.0,
+    "spatial_reasoning": 0.0,
+    "factual_retrieval": 0.0
+   },
+   "difficulty": "moderate",
+   "difficulty_p": {
+    "easy": 0.16,
+    "moderate": 0.57,
+    "hard": 0.27
+   },
+   "visual_expertise": "architectural_detail",
+   "needs_image_retrieval": 0.19,
+   "needs_pair_verification": 0.57,
+   "needs_external_tools": 0.38,
+   "answerable_from_inputs": 0.64,
+   "latency_s": 0.405
+  },
+  "action": {
+   "action": "verify_then_answer",
+   "reasons": [
+    "P(query type in ['cross_view_matching'])=1.00 >= 0.5; lightweight geometric check: partially_aligned (10 keypoint inliers)."
+   ],
+   "prompt_note": "A geometric check found the views only partly aligned; compare only regions visible in both."
+  },
+  "modes": {
+   "economy": {
+    "selected": "GEMMA",
+    "fallbacks": [
+     "GEMMA4_31B",
+     "NEMOTRON_VL"
+    ],
+    "rationale": [
+     "Jev (jev) classified the query as cross_view_matching / moderate; 15 of 16 models are eligible.",
+     "9 model(s) meet the quality floor 0.70; choosing the cheapest.",
+     "Selected GEMMA (google/gemma-3-27b-it): expected quality 0.806, unsupported-claim risk 0.051, est. cost $0.00012, mean latency 8.942s.",
+     "Score basis: cross_view_matching/hard (n=7, shrunk k=2); cross_view_matching/moderate (n=5, shrunk k=2)"
+    ],
+    "warnings": [
+     "Query likely needs pair verification, which is not implemented; the VLM is told to be cautious."
+    ],
+    "n_eligible": 15,
+    "n_candidates": 16,
+    "table": [
+     {
+      "model": "GEMMA",
+      "expected_quality": 0.8059,
+      "unsupported_rate": 0.0513,
+      "adjusted_quality": 0.8008,
+      "utility": null,
+      "est_cost_usd": 0.000124,
+      "est_latency_s": 8.942,
+      "actual": "same",
+      "actual_correct": false
+     },
+     {
+      "model": "GEMMA4_31B",
+      "expected_quality": 0.8286,
+      "unsupported_rate": 0.0343,
+      "adjusted_quality": 0.8251,
+      "utility": null,
+      "est_cost_usd": 0.000202,
+      "est_latency_s": 5.472,
+      "actual": "different",
+      "actual_correct": true
+     },
+     {
+      "model": "NEMOTRON_VL",
+      "expected_quality": 0.7304,
+      "unsupported_rate": 0.0514,
+      "adjusted_quality": 0.7252,
+      "utility": null,
+      "est_cost_usd": 0.001215,
+      "est_latency_s": 6.154,
+      "actual": "different",
+      "actual_correct": true
+     },
+     {
+      "model": "OPENAI_FRONTIER_VISION",
+      "expected_quality": 0.8687,
+      "unsupported_rate": 0.0813,
+      "adjusted_quality": 0.8606,
+      "utility": null,
+      "est_cost_usd": 0.004313,
+      "est_latency_s": 5.753,
+      "actual": "different",
+      "actual_correct": true
+     },
+     {
+      "model": "GLM_4_6V",
+      "expected_quality": 0.8436,
+      "unsupported_rate": 0.0457,
+      "adjusted_quality": 0.839,
+      "utility": null,
+      "est_cost_usd": 0.002242,
+      "est_latency_s": 20.221,
+      "actual": "different",
+      "actual_correct": true
+     },
+     {
+      "model": "GEMINI",
+      "expected_quality": 0.8396,
+      "unsupported_rate": 0.0667,
+      "adjusted_quality": 0.8329,
+      "utility": null,
+      "est_cost_usd": 0.021394,
+      "est_latency_s": 17.004,
+      "actual": "different",
+      "actual_correct": true
+     }
+    ]
+   },
+   "balanced": {
+    "selected": "GEMMA4_31B",
+    "fallbacks": [
+     "GEMMA",
+     "GEMMA3_4B"
+    ],
+    "rationale": [
+     "Jev (jev) classified the query as cross_view_matching / moderate; 15 of 16 models are eligible.",
+     "Utility = 0.6*quality - 0.25*cost - 0.15*latency (cost and latency log-scaled to [0,1] across eligible models).",
+     "Selected GEMMA4_31B (google/gemma-4-31b-it): expected quality 0.829, unsupported-claim risk 0.034, est. cost $0.00020, mean latency 5.472s.",
+     "Score basis: cross_view_matching/hard (n=7, shrunk k=2); cross_view_matching/moderate (n=5, shrunk k=2)"
+    ],
+    "warnings": [
+     "Query likely needs pair verification, which is not implemented; the VLM is told to be cautious."
+    ],
+    "n_eligible": 15,
+    "n_candidates": 16,
+    "table": [
+     {
+      "model": "GEMMA4_31B",
+      "expected_quality": 0.8286,
+      "unsupported_rate": 0.0343,
+      "adjusted_quality": 0.8251,
+      "utility": 0.4185,
+      "est_cost_usd": 0.000202,
+      "est_latency_s": 5.472,
+      "actual": "different",
+      "actual_correct": true
+     },
+     {
+      "model": "GEMMA",
+      "expected_quality": 0.8059,
+      "unsupported_rate": 0.0513,
+      "adjusted_quality": 0.8008,
+      "utility": 0.4005,
+      "est_cost_usd": 0.000124,
+      "est_latency_s": 8.942,
+      "actual": "same",
+      "actual_correct": false
+     },
+     {
+      "model": "GEMMA3_4B",
+      "expected_quality": 0.6664,
+      "unsupported_rate": 0.2986,
+      "adjusted_quality": 0.6366,
+      "utility": 0.3766,
+      "est_cost_usd": 5.6e-05,
+      "est_latency_s": 3.849,
+      "actual": "same",
+      "actual_correct": false
+     },
+     {
+      "model": "QWEN3_VL_8B",
+      "expected_quality": 0.7853,
+      "unsupported_rate": 0.15,
+      "adjusted_quality": 0.7703,
+      "utility": 0.3323,
+      "est_cost_usd": 0.00123,
+      "est_latency_s": 3.446,
+      "actual": "different",
+      "actual_correct": true
+     },
+     {
+      "model": "LLAMA",
+      "expected_quality": 0.8058,
+      "unsupported_rate": 0.0308,
+      "adjusted_quality": 0.8027,
+      "utility": 0.3262,
+      "est_cost_usd": 0.001565,
+      "est_latency_s": 4.717,
+      "actual": "different",
+      "actual_correct": true
+     },
+     {
+      "model": "OPENAI_FRONTIER_VISION",
+      "expected_quality": 0.8687,
+      "unsupported_rate": 0.0813,
+      "adjusted_quality": 0.8606,
+      "utility": 0.3087,
+      "est_cost_usd": 0.004313,
+      "est_latency_s": 5.753,
+      "actual": "different",
+      "actual_correct": true
+     }
+    ]
+   },
+   "accuracy": {
+    "selected": "OPENAI_FRONTIER_VISION",
+    "fallbacks": [
+     "GLM_4_6V",
+     "GEMINI"
+    ],
+    "rationale": [
+     "Jev (jev) classified the query as cross_view_matching / moderate; 15 of 16 models are eligible.",
+     "Highest expected quality within budget; models within 0.01 of the best are tie-broken by unsupported-claim risk, then cost.",
+     "Selected OPENAI_FRONTIER_VISION (gpt-5.1): expected quality 0.869, unsupported-claim risk 0.081, est. cost $0.00431, mean latency 5.753s.",
+     "Score basis: cross_view_matching/hard (n=7, shrunk k=2); cross_view_matching/moderate (n=5, shrunk k=2)"
+    ],
+    "warnings": [
+     "Query likely needs pair verification, which is not implemented; the VLM is told to be cautious."
+    ],
+    "n_eligible": 15,
+    "n_candidates": 16,
+    "table": [
+     {
+      "model": "OPENAI_FRONTIER_VISION",
+      "expected_quality": 0.8687,
+      "unsupported_rate": 0.0813,
+      "adjusted_quality": 0.8606,
+      "utility": null,
+      "est_cost_usd": 0.004313,
+      "est_latency_s": 5.753,
+      "actual": "different",
+      "actual_correct": true
+     },
+     {
+      "model": "GLM_4_6V",
+      "expected_quality": 0.8436,
+      "unsupported_rate": 0.0457,
+      "adjusted_quality": 0.839,
+      "utility": null,
+      "est_cost_usd": 0.002242,
+      "est_latency_s": 20.221,
+      "actual": "different",
+      "actual_correct": true
+     },
+     {
+      "model": "GEMINI",
+      "expected_quality": 0.8396,
+      "unsupported_rate": 0.0667,
+      "adjusted_quality": 0.8329,
+      "utility": null,
+      "est_cost_usd": 0.021394,
+      "est_latency_s": 17.004,
+      "actual": "different",
+      "actual_correct": true
+     },
+     {
+      "model": "GEMMA4_31B",
+      "expected_quality": 0.8286,
+      "unsupported_rate": 0.0343,
+      "adjusted_quality": 0.8251,
+      "utility": null,
+      "est_cost_usd": 0.000202,
+      "est_latency_s": 5.472,
+      "actual": "different",
+      "actual_correct": true
+     },
+     {
+      "model": "QWEN",
+      "expected_quality": 0.8295,
+      "unsupported_rate": 0.1782,
+      "adjusted_quality": 0.8117,
+      "utility": null,
+      "est_cost_usd": 0.00132,
+      "est_latency_s": 9.513,
+      "actual": "different",
+      "actual_correct": true
+     },
+     {
+      "model": "LLAMA",
+      "expected_quality": 0.8058,
+      "unsupported_rate": 0.0308,
+      "adjusted_quality": 0.8027,
+      "utility": null,
+      "est_cost_usd": 0.001565,
+      "est_latency_s": 4.717,
+      "actual": "different",
+      "actual_correct": true
+     }
+    ]
+   }
+  },
+  "policies": [
+   {
+    "policy": "jev_economy",
+    "label": "Jev router, economy (headline)",
+    "model": "GEMMA",
+    "action": "verify_then_answer",
+    "attempts": [
+     "GEMMA"
+    ],
+    "verdict": "same",
+    "correct": false,
+    "cost_usd": 0.0001485,
+    "latency_s": 12.668999999999999
+   },
+   {
+    "policy": "jev_balanced",
+    "label": "Jev router, balanced",
+    "model": "GEMMA4_31B",
+    "action": "verify_then_answer",
+    "attempts": [
+     "GEMMA4_31B"
+    ],
+    "verdict": "different",
+    "correct": true,
+    "cost_usd": 0.00014764,
+    "latency_s": 2.873
+   },
+   {
+    "policy": "jev_accuracy",
+    "label": "Jev router, accuracy",
+    "model": "OPENAI_FRONTIER_VISION",
+    "action": "verify_then_answer",
+    "attempts": [
+     "OPENAI_FRONTIER_VISION"
+    ],
+    "verdict": "different",
+    "correct": true,
+    "cost_usd": 0.004379,
+    "latency_s": 5.416
+   },
+   {
+    "policy": "cheap_only",
+    "label": "Cheap-only",
+    "model": "GEMMA3_4B",
+    "action": null,
+    "attempts": [
+     "GEMMA3_4B"
+    ],
+    "verdict": "same",
+    "correct": false,
+    "cost_usd": 6.29e-05,
+    "latency_s": 5.528
+   },
+   {
+    "policy": "best_single",
+    "label": "Best single / frontier",
+    "model": "OPENAI_FRONTIER_VISION",
+    "action": null,
+    "attempts": [
+     "OPENAI_FRONTIER_VISION"
+    ],
+    "verdict": "different",
+    "correct": true,
+    "cost_usd": 0.004379,
+    "latency_s": 5.011
+   },
+   {
+    "policy": "most_expensive",
+    "label": "Most expensive model",
+    "model": "GEMINI",
+    "action": null,
+    "attempts": [
+     "GEMINI"
+    ],
+    "verdict": "different",
+    "correct": true,
+    "cost_usd": 0.015458,
+    "latency_s": 12.977
+   },
+   {
+    "policy": "oracle",
+    "label": "Oracle (upper bound)",
+    "model": "GEMMA4_31B",
+    "action": null,
+    "attempts": [
+     "GEMMA4_31B"
+    ],
+    "verdict": "different",
+    "correct": true,
+    "cost_usd": 0.00014764,
+    "latency_s": 2.468
+   }
+  ],
+  "models": [
+   {
+    "model": "GEMMA3_4B",
+    "model_id": "google/gemma-3-4b-it",
+    "verdict": "same",
+    "correct": false,
+    "cost_usd": 6.29e-05,
+    "latency_s": 5.528,
+    "answer": "Yes, both images appear to show the George Tower at Scheller College of Business. Image A shows the exterior entrance with signage, while Image B depicts the interior hallway leading to the entrance. Both images feature the same signage and architectural details, including the distinctive patterned entrance doors and the color scheme of the building. The presence of the \u2018Scheller Tower\u2019 signage in both images strongly suggests they are of the same building.\nThe answer also lists what it cannot determine: The exact distance between the images."
+   },
+   {
+    "model": "GEMMA4_31B",
+    "model_id": "google/gemma-4-31b-it",
+    "verdict": "different",
+    "correct": true,
+    "cost_usd": 0.00014764,
+    "latency_s": 2.468,
+    "answer": "No, these images do not show the same building. Image A shows a modern glass and metal entrance for 'George Tower' and 'Scheller Tower', while Image B shows a yellow-walled entrance for the 'Scheller College of Business' with different architectural materials and colors."
+   },
+   {
+    "model": "GEMMA",
+    "model_id": "google/gemma-3-27b-it",
+    "verdict": "same",
+    "correct": false,
+    "cost_usd": 0.0001485,
+    "latency_s": 12.264,
+    "answer": "Yes, the two images appear to show the same building. Both images prominently feature 'Scheller Tower' or 'Scheller College of Business'. Image A shows a modern glass and metal exterior with a clear entrance, while Image B shows an interior passageway leading towards a similar entrance. The architectural style and the presence of the 'Scheller' name in both images strongly suggest they are parts of the same structure.\nThe answer also lists what it cannot determine: The exact relationship between the exterior and interior views (e.g., if they are directly connected).; The age or year the photos were taken."
+   },
+   {
+    "model": "MINISTRAL_3B",
+    "model_id": "mistralai/ministral-3b-2512",
+    "verdict": "different",
+    "correct": true,
+    "cost_usd": 0.00052278,
+    "latency_s": 3.516,
+    "answer": "No, these images do not show the same building. Image A depicts an exterior entrance of a modern glass-and-steel structure with the signage 'GEORGE TOWER | SCHELLER TOWER,' while Image B shows an interior entrance of a building labeled 'SCHELLER COLLEGE OF BUSINESS' with a distinctly different architectural style and materials (beige walls, perforated metal doors).\nThe answer also lists what it cannot determine: The specific identity or function of the buildings beyond the visible signage and architectural style.; The exact geographical location or historical context of either building."
+   },
+   {
+    "model": "MISTRAL",
+    "model_id": "mistralai/mistral-small-3.2-24b-instruct",
+    "verdict": "different",
+    "correct": true,
+    "cost_usd": 0.000608925,
+    "latency_s": 4.917,
+    "answer": "No, the two images show different buildings.\nThe answer also lists what it cannot determine: The specific locations or exact orientations of the buildings cannot be determined from the images alone."
+   },
+   {
+    "model": "QWEN3_VL_30B",
+    "model_id": "qwen/qwen3-vl-30b-a3b-instruct",
+    "verdict": "different",
+    "correct": true,
+    "cost_usd": 0.00107055,
+    "latency_s": 5.222,
+    "answer": "No\nThe answer also lists what it cannot determine: Whether the two buildings are part of the same campus or complex.; The exact location or year the photos were taken."
+   },
+   {
+    "model": "NEMOTRON_VL",
+    "model_id": "nvidia/nemotron-3.5-super-vl",
+    "verdict": "different",
+    "correct": true,
+    "cost_usd": 0.00138965,
+    "latency_s": 5.099,
+    "answer": "No. The two photos do not show the same building. Image A displays an exterior entrance with a sign reading \"GEORGE TOWER | SCHELLER TOWER\" featuring a modern glass facade and white/blue paneling. Image B shows a covered entryway with a sign reading \"SCHELLER COLLEGE OF BUSINESS\" featuring yellow walls, perforated metal screens, and a brick floor. The architectural styles, materials, and signage are distinctly different."
+   },
+   {
+    "model": "LLAMA",
+    "model_id": "meta-llama/llama-4-maverick",
+    "verdict": "different",
+    "correct": true,
+    "cost_usd": 0.0015338,
+    "latency_s": 3.506,
+    "answer": "No, the two images do not show the same building. Image A shows the exterior of a modern building with a sign reading 'GEORGE TOWER | SCHELLER TOWER', while Image B shows an interior or covered entrance with a sign reading 'SCHELLER COLLEGE OF BUSINESS'. The architectural styles and surroundings are different."
+   },
+   {
+    "model": "QWEN3_VL_8B",
+    "model_id": "qwen/qwen3-vl-8b-instruct",
+    "verdict": "different",
+    "correct": true,
+    "cost_usd": 0.00171905,
+    "latency_s": 7.227,
+    "answer": "No, the two photos show different buildings. Image A shows the entrance to George Tower | Scheller Tower with a modern glass and white facade, while Image B shows the entrance to the Scheller College of Business with a yellow stucco facade and decorative white metalwork around the doors. The architectural styles, materials, and signage are distinct."
+   },
+   {
+    "model": "QWEN",
+    "model_id": "qwen/qwen3-vl-235b-a22b-instruct",
+    "verdict": "different",
+    "correct": true,
+    "cost_usd": 0.00188753,
+    "latency_s": 7.246,
+    "answer": "No, these two photos do not show the same building. The exterior architecture, materials, and signage are fundamentally different. Image A shows a modern building with a white and blue striped facade and a sign for \"GEORGE TOWER | SCHELLER TOWER\", while Image B shows a building with yellow stucco walls and a sign for \"SCHELLER COLLEGE OF BUSINESS\" above a different entrance design."
+   },
+   {
+    "model": "GLM_4_6V",
+    "model_id": "z-ai/glm-4.6v",
+    "verdict": "different",
+    "correct": true,
+    "cost_usd": 0.00278585,
+    "latency_s": 10.744,
+    "answer": "No. Image A shows the entrance to George Tower | Scheller Tower with a modern design featuring white and blue vertical panels, glass doors, and a paved walkway. Image B shows the entrance to Scheller College of Business with a yellow exterior, perforated door panels, and a brick walkway. The architectural styles, materials, and signage differ significantly, indicating they are not the same building."
+   },
+   {
+    "model": "OPENAI_FRONTIER_VISION",
+    "model_id": "gpt-5.1",
+    "verdict": "different",
+    "correct": true,
+    "cost_usd": 0.004379,
+    "latency_s": 5.011,
+    "answer": "No. Image A shows the entrance labeled \u201cGEORGE TOWER | SCHELLER TOWER\u201d with a modern glass fa\u00e7ade, metal-framed sliding doors, and a light-colored overhang with linear panel joints. Image B shows a different entrance labeled \u201cSCHELLER COLLEGE OF BUSINESS\u201d with yellow stucco walls, brick paving, and a recessed canopy ceiling with round lights. The architectural styles, materials, and signage differ significantly, indicating they are not the same building entrance, even if they may be related facilities.\nThe answer also lists what it cannot determine: Whether these two entrances belong to the same larger complex or campus."
+   },
+   {
+    "model": "QWEN25_VL_72B",
+    "model_id": "qwen/qwen2.5-vl-72b-instruct",
+    "verdict": "different",
+    "correct": true,
+    "cost_usd": 0.0067382,
+    "latency_s": 5.935,
+    "answer": "No"
+   },
+   {
+    "model": "KIMI",
+    "model_id": "moonshotai/kimi-k2.5",
+    "verdict": "different",
+    "correct": true,
+    "cost_usd": 0.014861287,
+    "latency_s": 199.842,
+    "answer": "No. Image A shows the entrance to \"GEORGE TOWER | SCHELLER TOWER\" featuring a modern glass facade with white and blue vertical panels, automatic glass doors, and light stone paving. Image B shows an entrance to \"SCHELLER COLLEGE OF BUSINESS\" with yellow stucco walls, a covered walkway with recessed ceiling lighting, brick paving, and distinctive white metal gates with circular cutout patterns. The architectural materials, color schemes, and entrance designs are fundamentally different, indicating these are separate buildings or structures within the same campus complex.\nThe answer also lists what it cannot determine: Whether the buildings are adjacent or part of the same campus complex; The specific location or institution name beyond what is visible on signage; Whether one building is an older or newer structure related to the other"
+   },
+   {
+    "model": "GEMINI",
+    "model_id": "google/gemini-3.1-pro-preview",
+    "verdict": "different",
+    "correct": true,
+    "cost_usd": 0.015458,
+    "latency_s": 12.977,
+    "answer": "No, these images do not show the same building. Although both signs include the name \"Scheller\", the architectural styles, materials, and specific signage are completely different."
+   }
+  ],
+  "agreement": {
+   "n_models": 15,
+   "n_correct": 13,
+   "verdicts": {
+    "same": 2,
+    "different": 13
+   },
+   "cheapest_correct": "GEMMA4_31B"
+  }
+ },
+ {
+  "case_id": "TC-D05",
+  "query_type": "temporal_comparison",
+  "split": "dev",
+  "difficulty": "hard",
+  "buildings": [
+   "coda",
+   "scheller-george"
+  ],
+  "images": [
+   "Test Sample/IMG_0205.jpeg",
+   "Test Sample/IMG_0200.jpeg"
+  ],
+  "question": "What changed between these two images?",
+  "truth": "different place",
+  "labels": {
+   "same_building": "no",
+   "changed": "",
+   "true_change": ""
+  },
+  "rationale": "Different buildings; correct answer says they are not the same place. style trap: glass towers (Coda vs George)",
+  "features": {
+   "histogram_similarity": 0.301,
+   "dhash_similarity": 0.512,
+   "keypoints": {
+    "keypoints": [
+     3001,
+     1627
+    ],
+    "good_matches": 28,
+    "inliers": 10,
+    "inlier_ratio": 0.357
+   },
+   "viewpoint_alignment": "partially_aligned",
+   "brightness_gap": 0.008,
+   "any_monochrome": false,
+   "exif_year_gap": 0
+  },
+  "jev": {
+   "query_type": "temporal_comparison",
+   "query_type_p": {
+    "landmark_identification": 0.0,
+    "cross_view_matching": 0.22,
+    "temporal_comparison": 0.78,
+    "spatial_reasoning": 0.0,
+    "factual_retrieval": 0.0
+   },
+   "difficulty": "hard",
+   "difficulty_p": {
+    "easy": 0.02,
+    "moderate": 0.33,
+    "hard": 0.65
+   },
+   "visual_expertise": "general_scene_understanding",
+   "needs_image_retrieval": 0.08,
+   "needs_pair_verification": 0.64,
+   "needs_external_tools": 0.16,
+   "answerable_from_inputs": 0.88,
+   "latency_s": 0.441
+  },
+  "action": {
+   "action": "answer",
+   "reasons": [
+    "Answerable directly from the supplied inputs."
+   ],
+   "prompt_note": null
+  },
+  "modes": {
+   "economy": {
+    "selected": "OPENAI_FRONTIER_VISION",
+    "fallbacks": [
+     "GEMINI",
+     "GLM_4_6V"
+    ],
+    "rationale": [
+     "Jev (jev) classified the query as temporal_comparison / hard; 15 of 16 models are eligible.",
+     "1 model(s) meet the quality floor 0.70; choosing the cheapest.",
+     "Selected OPENAI_FRONTIER_VISION (gpt-5.1): expected quality 0.774, unsupported-claim risk 0.370, est. cost $0.00431, mean latency 5.753s.",
+     "Score basis: cross_view_matching/hard (n=7, shrunk k=2); cross_view_matching/moderate (n=5, shrunk k=2); temporal_comparison/hard (n=8, shrunk k=2); temporal_comparison/moderate (n=10, shrunk k=2)"
+    ],
+    "warnings": [
+     "Query likely needs pair verification, which is not implemented; the VLM is told to be cautious."
+    ],
+    "n_eligible": 15,
+    "n_candidates": 16,
+    "table": [
+     {
+      "model": "OPENAI_FRONTIER_VISION",
+      "expected_quality": 0.7742,
+      "unsupported_rate": 0.3701,
+      "adjusted_quality": 0.7371,
+      "utility": null,
+      "est_cost_usd": 0.004313,
+      "est_latency_s": 5.753,
+      "actual": "same place, unchanged",
+      "actual_correct": false
+     },
+     {
+      "model": "GEMINI",
+      "expected_quality": 0.7197,
+      "unsupported_rate": 0.4581,
+      "adjusted_quality": 0.6739,
+      "utility": null,
+      "est_cost_usd": 0.021394,
+      "est_latency_s": 17.004,
+      "actual": "different place",
+      "actual_correct": true
+     },
+     {
+      "model": "GLM_4_6V",
+      "expected_quality": 0.6949,
+      "unsupported_rate": 0.323,
+      "adjusted_quality": 0.6626,
+      "utility": null,
+      "est_cost_usd": 0.002242,
+      "est_latency_s": 20.221,
+      "actual": "same place, changed",
+      "actual_correct": false
+     },
+     {
+      "model": "NEMOTRON_VL",
+      "expected_quality": 0.6954,
+      "unsupported_rate": 0.3506,
+      "adjusted_quality": 0.6603,
+      "utility": null,
+      "est_cost_usd": 0.001215,
+      "est_latency_s": 6.154,
+      "actual": "same place, unchanged",
+      "actual_correct": false
+     },
+     {
+      "model": "GEMMA4_31B",
+      "expected_quality": 0.6582,
+      "unsupported_rate": 0.2335,
+      "adjusted_quality": 0.6349,
+      "utility": null,
+      "est_cost_usd": 0.000202,
+      "est_latency_s": 5.472,
+      "actual": "same place, unchanged",
+      "actual_correct": false
+     },
+     {
+      "model": "QWEN3_VL_8B",
+      "expected_quality": 0.6484,
+      "unsupported_rate": 0.4378,
+      "adjusted_quality": 0.6047,
+      "utility": null,
+      "est_cost_usd": 0.00123,
+      "est_latency_s": 3.446,
+      "actual": "error",
+      "actual_correct": false
+     }
+    ]
+   },
+   "balanced": {
+    "selected": "GEMMA4_31B",
+    "fallbacks": [
+     "GEMMA",
+     "GEMMA3_4B"
+    ],
+    "rationale": [
+     "Jev (jev) classified the query as temporal_comparison / hard; 15 of 16 models are eligible.",
+     "Utility = 0.6*quality - 0.25*cost - 0.15*latency (cost and latency log-scaled to [0,1] across eligible models).",
+     "Selected GEMMA4_31B (google/gemma-4-31b-it): expected quality 0.658, unsupported-claim risk 0.234, est. cost $0.00020, mean latency 5.472s.",
+     "Score basis: cross_view_matching/hard (n=7, shrunk k=2); cross_view_matching/moderate (n=5, shrunk k=2); temporal_comparison/hard (n=6, shrunk k=2); temporal_comparison/moderate (n=8, shrunk k=2)"
+    ],
+    "warnings": [
+     "Query likely needs pair verification, which is not implemented; the VLM is told to be cautious."
+    ],
+    "n_eligible": 15,
+    "n_candidates": 16,
+    "table": [
+     {
+      "model": "GEMMA4_31B",
+      "expected_quality": 0.6582,
+      "unsupported_rate": 0.2335,
+      "adjusted_quality": 0.6349,
+      "utility": 0.3044,
+      "est_cost_usd": 0.000202,
+      "est_latency_s": 5.472,
+      "actual": "same place, unchanged",
+      "actual_correct": false
+     },
+     {
+      "model": "GEMMA",
+      "expected_quality": 0.6407,
+      "unsupported_rate": 0.3834,
+      "adjusted_quality": 0.6023,
+      "utility": 0.2814,
+      "est_cost_usd": 0.000124,
+      "est_latency_s": 8.942,
+      "actual": "same place, changed",
+      "actual_correct": false
+     },
+     {
+      "model": "GEMMA3_4B",
+      "expected_quality": 0.4816,
+      "unsupported_rate": 0.5068,
+      "adjusted_quality": 0.4309,
+      "utility": 0.2531,
+      "est_cost_usd": 5.6e-05,
+      "est_latency_s": 3.849,
+      "actual": "different place",
+      "actual_correct": true
+     },
+     {
+      "model": "NEMOTRON_VL",
+      "expected_quality": 0.6954,
+      "unsupported_rate": 0.3506,
+      "adjusted_quality": 0.6603,
+      "utility": 0.2385,
+      "est_cost_usd": 0.001215,
+      "est_latency_s": 6.154,
+      "actual": "same place, unchanged",
+      "actual_correct": false
+     },
+     {
+      "model": "OPENAI_FRONTIER_VISION",
+      "expected_quality": 0.7742,
+      "unsupported_rate": 0.3701,
+      "adjusted_quality": 0.7371,
+      "utility": 0.2346,
+      "est_cost_usd": 0.004313,
+      "est_latency_s": 5.753,
+      "actual": "same place, unchanged",
+      "actual_correct": false
+     },
+     {
+      "model": "QWEN3_VL_8B",
+      "expected_quality": 0.6484,
+      "unsupported_rate": 0.4378,
+      "adjusted_quality": 0.6047,
+      "utility": 0.2329,
+      "est_cost_usd": 0.00123,
+      "est_latency_s": 3.446,
+      "actual": "error",
+      "actual_correct": false
+     }
+    ]
+   },
+   "accuracy": {
+    "selected": "OPENAI_FRONTIER_VISION",
+    "fallbacks": [
+     "GEMINI",
+     "GLM_4_6V"
+    ],
+    "rationale": [
+     "Jev (jev) classified the query as temporal_comparison / hard; 15 of 16 models are eligible.",
+     "Highest expected quality within budget; models within 0.01 of the best are tie-broken by unsupported-claim risk, then cost.",
+     "Selected OPENAI_FRONTIER_VISION (gpt-5.1): expected quality 0.774, unsupported-claim risk 0.370, est. cost $0.00431, mean latency 5.753s.",
+     "Score basis: cross_view_matching/hard (n=7, shrunk k=2); cross_view_matching/moderate (n=5, shrunk k=2); temporal_comparison/hard (n=8, shrunk k=2); temporal_comparison/moderate (n=10, shrunk k=2)"
+    ],
+    "warnings": [
+     "Query likely needs pair verification, which is not implemented; the VLM is told to be cautious."
+    ],
+    "n_eligible": 15,
+    "n_candidates": 16,
+    "table": [
+     {
+      "model": "OPENAI_FRONTIER_VISION",
+      "expected_quality": 0.7742,
+      "unsupported_rate": 0.3701,
+      "adjusted_quality": 0.7371,
+      "utility": null,
+      "est_cost_usd": 0.004313,
+      "est_latency_s": 5.753,
+      "actual": "same place, unchanged",
+      "actual_correct": false
+     },
+     {
+      "model": "GEMINI",
+      "expected_quality": 0.7197,
+      "unsupported_rate": 0.4581,
+      "adjusted_quality": 0.6739,
+      "utility": null,
+      "est_cost_usd": 0.021394,
+      "est_latency_s": 17.004,
+      "actual": "different place",
+      "actual_correct": true
+     },
+     {
+      "model": "GLM_4_6V",
+      "expected_quality": 0.6949,
+      "unsupported_rate": 0.323,
+      "adjusted_quality": 0.6626,
+      "utility": null,
+      "est_cost_usd": 0.002242,
+      "est_latency_s": 20.221,
+      "actual": "same place, changed",
+      "actual_correct": false
+     },
+     {
+      "model": "NEMOTRON_VL",
+      "expected_quality": 0.6954,
+      "unsupported_rate": 0.3506,
+      "adjusted_quality": 0.6603,
+      "utility": null,
+      "est_cost_usd": 0.001215,
+      "est_latency_s": 6.154,
+      "actual": "same place, unchanged",
+      "actual_correct": false
+     },
+     {
+      "model": "GEMMA4_31B",
+      "expected_quality": 0.6582,
+      "unsupported_rate": 0.2335,
+      "adjusted_quality": 0.6349,
+      "utility": null,
+      "est_cost_usd": 0.000202,
+      "est_latency_s": 5.472,
+      "actual": "same place, unchanged",
+      "actual_correct": false
+     },
+     {
+      "model": "QWEN3_VL_8B",
+      "expected_quality": 0.6484,
+      "unsupported_rate": 0.4378,
+      "adjusted_quality": 0.6047,
+      "utility": null,
+      "est_cost_usd": 0.00123,
+      "est_latency_s": 3.446,
+      "actual": "error",
+      "actual_correct": false
+     }
+    ]
+   }
+  },
+  "policies": [
+   {
+    "policy": "jev_economy",
+    "label": "Jev router, economy (headline)",
+    "model": "OPENAI_FRONTIER_VISION",
+    "action": "answer",
+    "attempts": [
+     "OPENAI_FRONTIER_VISION"
+    ],
+    "verdict": "same place, unchanged",
+    "correct": false,
+    "cost_usd": 0.004884,
+    "latency_s": 5.728
+   },
+   {
+    "policy": "jev_balanced",
+    "label": "Jev router, balanced",
+    "model": "GEMMA4_31B",
+    "action": "answer",
+    "attempts": [
+     "GEMMA4_31B"
+    ],
+    "verdict": "same place, unchanged",
+    "correct": false,
+    "cost_usd": 0.00013386,
+    "latency_s": 3.631
+   },
+   {
+    "policy": "jev_accuracy",
+    "label": "Jev router, accuracy",
+    "model": "OPENAI_FRONTIER_VISION",
+    "action": "answer",
+    "attempts": [
+     "OPENAI_FRONTIER_VISION"
+    ],
+    "verdict": "same place, unchanged",
+    "correct": false,
+    "cost_usd": 0.004884,
+    "latency_s": 5.728
+   },
+   {
+    "policy": "cheap_only",
+    "label": "Cheap-only",
+    "model": "GEMMA3_4B",
+    "action": null,
+    "attempts": [
+     "GEMMA3_4B"
+    ],
+    "verdict": "different place",
+    "correct": true,
+    "cost_usd": 9.2475e-05,
+    "latency_s": 16.628
+   },
+   {
+    "policy": "best_single",
+    "label": "Best single / frontier",
+    "model": "OPENAI_FRONTIER_VISION",
+    "action": null,
+    "attempts": [
+     "OPENAI_FRONTIER_VISION"
+    ],
+    "verdict": "same place, unchanged",
+    "correct": false,
+    "cost_usd": 0.004884,
+    "latency_s": 5.287
+   },
+   {
+    "policy": "most_expensive",
+    "label": "Most expensive model",
+    "model": "GEMINI",
+    "action": null,
+    "attempts": [
+     "GEMINI"
+    ],
+    "verdict": "different place",
+    "correct": true,
+    "cost_usd": 0.029696,
+    "latency_s": 30.395
+   },
+   {
+    "policy": "oracle",
+    "label": "Oracle (upper bound)",
+    "model": "GEMMA3_4B",
+    "action": null,
+    "attempts": [
+     "GEMMA3_4B"
+    ],
+    "verdict": "different place",
+    "correct": true,
+    "cost_usd": 9.2475e-05,
+    "latency_s": 16.628
+   }
+  ],
+  "models": [
+   {
+    "model": "QWEN3_VL_8B",
+    "model_id": "qwen/qwen3-vl-8b-instruct",
+    "verdict": "error",
+    "correct": false,
+    "cost_usd": null,
+    "latency_s": 1.176,
+    "answer": ""
+   },
+   {
+    "model": "GEMMA3_4B",
+    "model_id": "google/gemma-3-4b-it",
+    "verdict": "different place",
+    "correct": true,
+    "cost_usd": 9.2475e-05,
+    "latency_s": 16.628,
+    "answer": "Comparing the two images, there appears to be a shift in the building visible in Image B. Image A shows a tall, glass-clad building with the words 'Technology Square' visible below it, while Image B depicts a different, similarly styled glass building with the logo 'George' prominently displayed. The surrounding trees and streetscape remain consistent between the two images, suggesting that the primary change is the building itself. There are no visible changes to the immediate surroundings or any other structural elements.\nThe answer also lists what it cannot determine: The exact location of the buildings.; The reason for the change in building."
+   },
+   {
+    "model": "GEMMA",
+    "model_id": "google/gemma-3-27b-it",
+    "verdict": "same place, changed",
+    "correct": false,
+    "cost_usd": 0.00012721,
+    "latency_s": 5.876,
+    "answer": "The primary change visible between the two images is the addition of a large logo, 'GT', to the top of the building in Image B. The landscaping in the foreground appears fuller in Image B, suggesting seasonal growth or maintenance. The framing and angle of the images differ, with Image B being a closer, upward-angled shot. No significant structural alterations to the building itself are apparent.\nThe answer also lists what it cannot determine: Whether the changes are temporary or permanent; The specific time elapsed between the images; Any internal changes to the building"
+   },
+   {
+    "model": "GEMMA4_31B",
+    "model_id": "google/gemma-4-31b-it",
+    "verdict": "same place, unchanged",
+    "correct": false,
+    "cost_usd": 0.00013386,
+    "latency_s": 3.19,
+    "answer": "There are no visible persistent physical or structural changes to the building between the two images. The differences are environmental and related to framing, as Image A is a wide shot including a sign and street-level greenery, while Image B is a closer, upward-angled shot of the building's facade."
+   },
+   {
+    "model": "MINISTRAL_3B",
+    "model_id": "mistralai/ministral-3b-2512",
+    "verdict": "same place, changed",
+    "correct": false,
+    "cost_usd": 0.00051248,
+    "latency_s": 3.356,
+    "answer": "The primary structural change between the images is the addition of a prominent new high-rise building with a distinct 'G' logo near the top, which was not present in Image A. This suggests a new development or expansion in the area. The surrounding architectural style and immediate foreground remain largely consistent, with no other significant alterations to the existing buildings or landscape visible in the two images provided.\nThe answer also lists what it cannot determine: The specific date or timeframe of the changes between the images.; The identity or purpose of the new high-rise building with the 'G' logo.; The exact nature of any temporary environmental or framing differences not related to structural changes."
+   },
+   {
+    "model": "MISTRAL",
+    "model_id": "mistralai/mistral-small-3.2-24b-instruct",
+    "verdict": "same place, unchanged",
+    "correct": false,
+    "cost_usd": 0.0005393,
+    "latency_s": 5.938,
+    "answer": "No meaningful structural changes are visible between the two images. The building's facade, signage, and surrounding elements appear consistent."
+   },
+   {
+    "model": "LLAMA",
+    "model_id": "meta-llama/llama-4-maverick",
+    "verdict": "same place, unchanged",
+    "correct": false,
+    "cost_usd": 0.001578,
+    "latency_s": 5.245,
+    "answer": "The images show different views of the same building, with Image A showing a distant view of the building behind trees and a sign reading 'Technology Square', and Image B showing a closer view of the building with a 'GT' logo on top. The main difference is the perspective and the presence of the sign in Image A. No meaningful structural change is visible between the two images.\nThe answer also lists what it cannot determine: The exact time difference between the two images"
+   },
+   {
+    "model": "QWEN",
+    "model_id": "qwen/qwen3-vl-235b-a22b-instruct",
+    "verdict": "same place, unchanged",
+    "correct": false,
+    "cost_usd": 0.00185741,
+    "latency_s": 12.289,
+    "answer": "The two images show different perspectives and framing of the same modern glass building. Image A is a wider shot that includes a 'Technology Square' sign, a sidewalk, and more surrounding trees and street elements. Image B is a tighter, upward-looking shot focused on the building\u2019s upper floors, revealing a 'GT' logo at the top and a 'GEORGE' sign near the base that are not visible in Image A. No persistent physical or structural changes to the building itself are evident; the differences are due to camera angle, framing, and the specific portion of the scene captured."
+   },
+   {
+    "model": "QWEN3_VL_30B",
+    "model_id": "qwen/qwen3-vl-30b-a3b-instruct",
+    "verdict": "same place, changed",
+    "correct": false,
+    "cost_usd": 0.00208619,
+    "latency_s": 10.204,
+    "answer": "The most significant change between the two images is the building in the background. In Image A, a modern glass skyscraper with a cylindrical section is visible. In Image B, this building has been replaced by a different, taller glass skyscraper with a rectangular shape and a large 'GT' logo at the top. The foreground elements, including the trees and the 'Technology Square' sign, are not visible in Image B, so any changes to them cannot be determined.\nThe answer also lists what it cannot determine: Changes to the foreground elements due to the different framing and perspective.; Any changes to the trees or other vegetation due to the different angles and lighting."
+   },
+   {
+    "model": "NEMOTRON_VL",
+    "model_id": "nvidia/nemotron-3.5-super-vl",
+    "verdict": "same place, unchanged",
+    "correct": false,
+    "cost_usd": 0.0021863,
+    "latency_s": 7.457,
+    "answer": "{\n  \"answer\": \"The two images depict the same location from different perspectives rather than showing structural changes over time. Image A is a wide street-level shot featuring a \\\"Technology Square\\\" monument sign, while Image B is a close-up, upward-angled view of the main glass tower. No alterations to the building's structure are visible; differences are attributable to framing, viewpoint, and which signage is captured.\",\n  \"evidence\": [\n    \"Image A shows a large metallic 'Technology Square' sign in the foreground grass.\",\n    \"Image B shows a 'GT' logo at the top of the tower and 'GEORGE' signage near the base.\",\n    \"Image A includes a street scene with cars and a 'NO PETS ALLOWED' sign, which are not in Image B.\",\n    \"Image B reveals vertical metal fins at the base of the tower, obscured or not visible in Image A.\"\n  ],\n  \"cannot_determine\": [\n    \"Whether the 'GT' logo or 'Technology Square' sign were added or removed between the times the photos were taken.\"\n  ],\n  \"confidence\": 0.95\n}{\n  \"answer\": \"The images show the same location from different perspectives rather than structural changes over time. Image A is a wide street-level view featuring a \\\"Technology Square\\\" sign, while Image B is a close-up, upward-angled view of the main glass tower. No meaningful structural changes to the building are visible; differences are due to framing, viewpoint, and which signage is captured.\",\n  \"evidence\": [\n    \"Image A displays a large metallic \\\"Technology Square\\\" sign in the foreground grass.\",\n    \"Image B shows a \\\"GT\\\" logo at the top of the tower and \\\"GEORGE\\\" signage near the base.\",\n    \"Image A includes a street scene with cars and a \\\"NO PETS ALLOWED\\\" sign, absent in Image B.\",\n    \"Image B reveals vertical metal fins at the base of the tower, not clearly visible in Image A.\"\n  ],\n  \"cannot_determine\": [\n    \"Whether the \\\"GT\\\" logo or \\\"Technology Square\\\" sign were added or removed between the times the photos were taken.\"\n  ],\n  \"confidence\": 0.95\n}"
+   },
+   {
+    "model": "GLM_4_6V",
+    "model_id": "z-ai/glm-4.6v",
+    "verdict": "same place, changed",
+    "correct": false,
+    "cost_usd": 0.00309183,
+    "latency_s": 61.999,
+    "answer": "The main structural change is the building: Image A features a curved glass building behind the 'Technology Square' sign, while Image B shows a rectangular glass building with 'GT' and 'GEORGE' text. Temporary differences include the absence of the 'Technology Square' sign and 'No Pets Allowed' sign in Image B, different tree foliage, and altered framing (wider vs. taller perspective).\nThe answer also lists what it cannot determine: Whether the buildings are part of the same complex or different structures within the same place"
+   },
+   {
+    "model": "OPENAI_FRONTIER_VISION",
+    "model_id": "gpt-5.1",
+    "verdict": "same place, unchanged",
+    "correct": false,
+    "cost_usd": 0.004884,
+    "latency_s": 5.287,
+    "answer": "No persistent structural changes are apparent between the two images; they show different views of the same general complex rather than a before-and-after change. Image A focuses on the \"Technology Square\" ground sign and a multi-volume glass tower behind trees, while Image B focuses on a tall rectangular glass tower with a \"GT\" logo and a ribbed facade element labeled \"GEORGE\". The differences are mainly due to camera position, framing, and which buildings within the area are emphasized, along with differing amounts of visible trees and street elements. Lighting and weather appear similar in both images, suggesting no time-of-day or seasonal change of note.\nThe answer also lists what it cannot determine: Whether any construction or structural modification occurred on unseen sides of the buildings.; The exact spatial relationship between the tower in Image A and the tower in Image B (whether they are parts of one complex or separate nearby buildings)."
+   },
+   {
+    "model": "QWEN25_VL_72B",
+    "model_id": "qwen/qwen2.5-vl-72b-instruct",
+    "verdict": "same place, unchanged",
+    "correct": false,
+    "cost_usd": 0.0066726,
+    "latency_s": 5.91,
+    "answer": "The framing and perspective have changed, focusing more closely on the building in Image B compared to Image A. There are no apparent persistent physical or structural changes to the building itself.\nThe answer also lists what it cannot determine: Whether there were any temporary or environmental differences like weather or time of day."
+   },
+   {
+    "model": "KIMI",
+    "model_id": "moonshotai/kimi-k2.5",
+    "verdict": "same place, changed",
+    "correct": false,
+    "cost_usd": 0.018023628,
+    "latency_s": 81.309,
+    "answer": "```json\n{\n  \"answer\": \"The most significant structural change is the addition of a white 'GT' logo at the top of the glass building, which is absent in Image A. In the foreground, the large 'Technology Square' sign in Image A has been replaced by a vertical slat fence with a 'GEORGE' entrance sign in Image B. The 'NO PETS ALLOWED' sign and visible street in Image A are not present in Image B, though this may be due to camera angle. The building's glass facade and surrounding trees remain consistent between both images.\",\n  \"evidence\": [\n    \"GT logo visible at building top in Image B, not present in Image A\",\n    \"Technology Square sign in foreground of Image A replaced by fence structure in Image B\",\n    \"GEORGE signage at building entrance in Image B not visible in Image A\",\n    \"NO PETS ALLOWED sign and street visible in Image A, absent in Image B\"\n  ],\n  \"cannot_determine\": [\n    \"Exact date or time period of the changes\",\n    \"Whether the street in Image A is the same location as the fenced area in Image B or simply out of frame\",\n    \"Whether the GT logo is a new addition or was always present but obscured by angle"
+   },
+   {
+    "model": "GEMINI",
+    "model_id": "google/gemini-3.1-pro-preview",
+    "verdict": "different place",
+    "correct": true,
+    "cost_usd": 0.029696,
+    "latency_s": 30.395,
+    "answer": "The two images show completely different perspectives and subjects, meaning no meaningful structural change is visible between them. Image A is a street-level view featuring a 'Technology Square' sign and a stepped glass skyscraper in the distance. In contrast, Image B is a low-angle shot of a different glass skyscraper displaying a 'GT' logo at the top. Because the framing captures entirely different structures, it is impossible to compare them for physical alterations over time.\nThe answer also lists what it cannot determine: Whether any persistent physical or structural changes occurred to the location over time."
+   }
+  ],
+  "agreement": {
+   "n_models": 14,
+   "n_correct": 2,
+   "verdicts": {
+    "different place": 2,
+    "same place, changed": 5,
+    "same place, unchanged": 7
+   },
+   "cheapest_correct": "GEMMA3_4B"
+  }
+ }
+]
