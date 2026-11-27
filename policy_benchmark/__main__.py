@@ -1,6 +1,7 @@
 """python -m policy_benchmark <command> [options]
 
   validate   check the manifest (and, with an image folder, files and hashes)
+  split      check the dev / held-out split shared with the frozen MEI cases (--build to rebuild)
   prepare    make the upright, GPS-free copies that are sent to models
   collect    classify every case with Jev and run every pool model on it (cached; costs money)
   read       fill in the verdict form for each answer (cached; costs a little)
@@ -20,6 +21,8 @@ def main() -> int:
     cmd, rest = sys.argv[1], sys.argv[2:]
     if cmd == "validate":
         from policy_benchmark.validate import main as run
+    elif cmd == "split":
+        from policy_benchmark.final_split import main as run
     elif cmd == "prepare":
         from policy_benchmark.prepare import main as run
     elif cmd == "collect":

@@ -126,6 +126,24 @@ def test_committed_manifest_is_valid():
     assert validate(load_cases(cfg), load_images(cfg)) == []
 
 
+def test_final_split_has_no_leakage():
+    from policy_benchmark.final_split import check, load
+    rows = load()
+    assert check(rows) == []
+    assert {r["dataset"] for r in rows} == {"pairs", "mei_frozen_v1"}
+
+
+def test_final_split_catches_a_photo_in_both_splits():
+    from policy_benchmark.final_split import check
+    rows = [
+        {"case_id": "P1", "dataset": "x", "query_type": "q", "split": "dev", "buildings": "a",
+         "images": "A/1.jpg", "assigned_by": "building", "note": ""},
+        {"case_id": "M1", "dataset": "x", "query_type": "q", "split": "heldout", "buildings": "b",
+         "images": "MapEvolve_Images/a/1.JPG", "assigned_by": "image", "note": ""},
+    ]
+    assert any("a/1.jpg is in both splits" in e for e in check(rows))
+
+
 # ------------------------------------------------------------------ end to end (offline)
 @pytest.mark.skipif(not load_config().get("images_dir"), reason="needs MAPEVOLVE_IMAGES_DIR or config.local.yaml")
 def test_end_to_end_offline(tmp_path, monkeypatch):

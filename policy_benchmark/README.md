@@ -133,6 +133,12 @@ Computed only on cases with `in_metrics = true`.
 * Bootstrap and hand-check sampling use `seed` in `config.yaml`.
 * Splits are fixed per building in `manifest/building_splits.csv` and were set
   before any result was seen. `validate` rejects a building or image in both splits.
+* `manifest/final_split.csv` is the one split for tuning the router: these 97
+  image-pair cases plus the 100 frozen landmark / factual cases (`MEI-*`), 197 in
+  all (112 dev, 85 held-out). The MEI cases follow the same building split; a case
+  whose photo is already in the other split follows the photo instead (one case,
+  `MEI-LI-031`). Tune on `dev` only. `python -m policy_benchmark split` checks it;
+  `--build --mei <cases.json>` rebuilds it.
 * `PB_WORKDIR=/tmp/x` redirects caches and results (and reads
   `/tmp/x/config.override.yaml`) for experiments that should not touch the committed caches.
 
