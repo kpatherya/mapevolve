@@ -1,0 +1,1066 @@
+[
+  {
+    "comparison": "best_vs_best_overall",
+    "split": "all",
+    "query_type": "all",
+    "n_cases": 192,
+    "same_model": 164,
+    "different_model": 28,
+    "different_model_rate": 0.14583333333333334,
+    "same_binary_outcome": 192,
+    "different_binary_outcome": 0,
+    "router_correct": 140,
+    "fixed_correct": 140,
+    "router_accuracy": 0.7291666666666666,
+    "fixed_accuracy": 0.7291666666666666,
+    "router_only_correct": 0,
+    "fixed_only_correct": 0,
+    "both_correct": 140,
+    "both_wrong": 52,
+    "different_model_same_outcome": 28,
+    "different_model_both_correct": 28,
+    "different_model_both_wrong": 0,
+    "same_model_different_outcome": 0,
+    "model_transitions": [
+      {
+        "router_model": "GEMINI",
+        "fixed_model": "OPENAI_FRONTIER_VISION",
+        "n": 10
+      },
+      {
+        "router_model": "GEMMA",
+        "fixed_model": "OPENAI_FRONTIER_VISION",
+        "n": 3
+      },
+      {
+        "router_model": "GEMMA4_31B",
+        "fixed_model": "OPENAI_FRONTIER_VISION",
+        "n": 6
+      },
+      {
+        "router_model": "GLM_4_6V",
+        "fixed_model": "OPENAI_FRONTIER_VISION",
+        "n": 1
+      },
+      {
+        "router_model": "LLAMA",
+        "fixed_model": "OPENAI_FRONTIER_VISION",
+        "n": 8
+      }
+    ]
+  },
+  {
+    "comparison": "best_vs_best_overall",
+    "split": "all",
+    "query_type": "cross_view_matching",
+    "n_cases": 50,
+    "same_model": 28,
+    "different_model": 22,
+    "different_model_rate": 0.44,
+    "same_binary_outcome": 50,
+    "different_binary_outcome": 0,
+    "router_correct": 47,
+    "fixed_correct": 47,
+    "router_accuracy": 0.94,
+    "fixed_accuracy": 0.94,
+    "router_only_correct": 0,
+    "fixed_only_correct": 0,
+    "both_correct": 47,
+    "both_wrong": 3,
+    "different_model_same_outcome": 22,
+    "different_model_both_correct": 22,
+    "different_model_both_wrong": 0,
+    "same_model_different_outcome": 0,
+    "model_transitions": [
+      {
+        "router_model": "GEMINI",
+        "fixed_model": "OPENAI_FRONTIER_VISION",
+        "n": 10
+      },
+      {
+        "router_model": "GEMMA4_31B",
+        "fixed_model": "OPENAI_FRONTIER_VISION",
+        "n": 6
+      },
+      {
+        "router_model": "GLM_4_6V",
+        "fixed_model": "OPENAI_FRONTIER_VISION",
+        "n": 1
+      },
+      {
+        "router_model": "LLAMA",
+        "fixed_model": "OPENAI_FRONTIER_VISION",
+        "n": 5
+      }
+    ]
+  },
+  {
+    "comparison": "best_vs_best_overall",
+    "split": "all",
+    "query_type": "temporal_comparison",
+    "n_cases": 42,
+    "same_model": 36,
+    "different_model": 6,
+    "different_model_rate": 0.14285714285714285,
+    "same_binary_outcome": 42,
+    "different_binary_outcome": 0,
+    "router_correct": 27,
+    "fixed_correct": 27,
+    "router_accuracy": 0.6428571428571429,
+    "fixed_accuracy": 0.6428571428571429,
+    "router_only_correct": 0,
+    "fixed_only_correct": 0,
+    "both_correct": 27,
+    "both_wrong": 15,
+    "different_model_same_outcome": 6,
+    "different_model_both_correct": 6,
+    "different_model_both_wrong": 0,
+    "same_model_different_outcome": 0,
+    "model_transitions": [
+      {
+        "router_model": "GEMMA",
+        "fixed_model": "OPENAI_FRONTIER_VISION",
+        "n": 3
+      },
+      {
+        "router_model": "LLAMA",
+        "fixed_model": "OPENAI_FRONTIER_VISION",
+        "n": 3
+      }
+    ]
+  },
+  {
+    "comparison": "best_vs_best_overall",
+    "split": "all",
+    "query_type": "landmark_identification",
+    "n_cases": 50,
+    "same_model": 50,
+    "different_model": 0,
+    "different_model_rate": 0.0,
+    "same_binary_outcome": 50,
+    "different_binary_outcome": 0,
+    "router_correct": 16,
+    "fixed_correct": 16,
+    "router_accuracy": 0.32,
+    "fixed_accuracy": 0.32,
+    "router_only_correct": 0,
+    "fixed_only_correct": 0,
+    "both_correct": 16,
+    "both_wrong": 34,
+    "different_model_same_outcome": 0,
+    "different_model_both_correct": 0,
+    "different_model_both_wrong": 0,
+    "same_model_different_outcome": 0,
+    "model_transitions": []
+  },
+  {
+    "comparison": "best_vs_best_overall",
+    "split": "all",
+    "query_type": "factual_retrieval",
+    "n_cases": 50,
+    "same_model": 50,
+    "different_model": 0,
+    "different_model_rate": 0.0,
+    "same_binary_outcome": 50,
+    "different_binary_outcome": 0,
+    "router_correct": 50,
+    "fixed_correct": 50,
+    "router_accuracy": 1,
+    "fixed_accuracy": 1,
+    "router_only_correct": 0,
+    "fixed_only_correct": 0,
+    "both_correct": 50,
+    "both_wrong": 0,
+    "different_model_same_outcome": 0,
+    "different_model_both_correct": 0,
+    "different_model_both_wrong": 0,
+    "same_model_different_outcome": 0,
+    "model_transitions": []
+  },
+  {
+    "comparison": "best_vs_best_overall",
+    "split": "dev",
+    "query_type": "all",
+    "n_cases": 109,
+    "same_model": 92,
+    "different_model": 17,
+    "different_model_rate": 0.1559633027522936,
+    "same_binary_outcome": 109,
+    "different_binary_outcome": 0,
+    "router_correct": 83,
+    "fixed_correct": 83,
+    "router_accuracy": 0.7614678899082569,
+    "fixed_accuracy": 0.7614678899082569,
+    "router_only_correct": 0,
+    "fixed_only_correct": 0,
+    "both_correct": 83,
+    "both_wrong": 26,
+    "different_model_same_outcome": 17,
+    "different_model_both_correct": 17,
+    "different_model_both_wrong": 0,
+    "same_model_different_outcome": 0,
+    "model_transitions": [
+      {
+        "router_model": "GEMINI",
+        "fixed_model": "OPENAI_FRONTIER_VISION",
+        "n": 7
+      },
+      {
+        "router_model": "GEMMA",
+        "fixed_model": "OPENAI_FRONTIER_VISION",
+        "n": 3
+      },
+      {
+        "router_model": "GEMMA4_31B",
+        "fixed_model": "OPENAI_FRONTIER_VISION",
+        "n": 5
+      },
+      {
+        "router_model": "LLAMA",
+        "fixed_model": "OPENAI_FRONTIER_VISION",
+        "n": 2
+      }
+    ]
+  },
+  {
+    "comparison": "best_vs_best_overall",
+    "split": "dev",
+    "query_type": "cross_view_matching",
+    "n_cases": 28,
+    "same_model": 15,
+    "different_model": 13,
+    "different_model_rate": 0.4642857142857143,
+    "same_binary_outcome": 28,
+    "different_binary_outcome": 0,
+    "router_correct": 26,
+    "fixed_correct": 26,
+    "router_accuracy": 0.9285714285714286,
+    "fixed_accuracy": 0.9285714285714286,
+    "router_only_correct": 0,
+    "fixed_only_correct": 0,
+    "both_correct": 26,
+    "both_wrong": 2,
+    "different_model_same_outcome": 13,
+    "different_model_both_correct": 13,
+    "different_model_both_wrong": 0,
+    "same_model_different_outcome": 0,
+    "model_transitions": [
+      {
+        "router_model": "GEMINI",
+        "fixed_model": "OPENAI_FRONTIER_VISION",
+        "n": 7
+      },
+      {
+        "router_model": "GEMMA4_31B",
+        "fixed_model": "OPENAI_FRONTIER_VISION",
+        "n": 5
+      },
+      {
+        "router_model": "LLAMA",
+        "fixed_model": "OPENAI_FRONTIER_VISION",
+        "n": 1
+      }
+    ]
+  },
+  {
+    "comparison": "best_vs_best_overall",
+    "split": "dev",
+    "query_type": "temporal_comparison",
+    "n_cases": 25,
+    "same_model": 21,
+    "different_model": 4,
+    "different_model_rate": 0.16,
+    "same_binary_outcome": 25,
+    "different_binary_outcome": 0,
+    "router_correct": 17,
+    "fixed_correct": 17,
+    "router_accuracy": 0.68,
+    "fixed_accuracy": 0.68,
+    "router_only_correct": 0,
+    "fixed_only_correct": 0,
+    "both_correct": 17,
+    "both_wrong": 8,
+    "different_model_same_outcome": 4,
+    "different_model_both_correct": 4,
+    "different_model_both_wrong": 0,
+    "same_model_different_outcome": 0,
+    "model_transitions": [
+      {
+        "router_model": "GEMMA",
+        "fixed_model": "OPENAI_FRONTIER_VISION",
+        "n": 3
+      },
+      {
+        "router_model": "LLAMA",
+        "fixed_model": "OPENAI_FRONTIER_VISION",
+        "n": 1
+      }
+    ]
+  },
+  {
+    "comparison": "best_vs_best_overall",
+    "split": "dev",
+    "query_type": "landmark_identification",
+    "n_cases": 30,
+    "same_model": 30,
+    "different_model": 0,
+    "different_model_rate": 0.0,
+    "same_binary_outcome": 30,
+    "different_binary_outcome": 0,
+    "router_correct": 14,
+    "fixed_correct": 14,
+    "router_accuracy": 0.4666666666666667,
+    "fixed_accuracy": 0.4666666666666667,
+    "router_only_correct": 0,
+    "fixed_only_correct": 0,
+    "both_correct": 14,
+    "both_wrong": 16,
+    "different_model_same_outcome": 0,
+    "different_model_both_correct": 0,
+    "different_model_both_wrong": 0,
+    "same_model_different_outcome": 0,
+    "model_transitions": []
+  },
+  {
+    "comparison": "best_vs_best_overall",
+    "split": "dev",
+    "query_type": "factual_retrieval",
+    "n_cases": 26,
+    "same_model": 26,
+    "different_model": 0,
+    "different_model_rate": 0.0,
+    "same_binary_outcome": 26,
+    "different_binary_outcome": 0,
+    "router_correct": 26,
+    "fixed_correct": 26,
+    "router_accuracy": 1,
+    "fixed_accuracy": 1,
+    "router_only_correct": 0,
+    "fixed_only_correct": 0,
+    "both_correct": 26,
+    "both_wrong": 0,
+    "different_model_same_outcome": 0,
+    "different_model_both_correct": 0,
+    "different_model_both_wrong": 0,
+    "same_model_different_outcome": 0,
+    "model_transitions": []
+  },
+  {
+    "comparison": "best_vs_best_overall",
+    "split": "heldout",
+    "query_type": "all",
+    "n_cases": 83,
+    "same_model": 72,
+    "different_model": 11,
+    "different_model_rate": 0.13253012048192772,
+    "same_binary_outcome": 83,
+    "different_binary_outcome": 0,
+    "router_correct": 57,
+    "fixed_correct": 57,
+    "router_accuracy": 0.6867469879518072,
+    "fixed_accuracy": 0.6867469879518072,
+    "router_only_correct": 0,
+    "fixed_only_correct": 0,
+    "both_correct": 57,
+    "both_wrong": 26,
+    "different_model_same_outcome": 11,
+    "different_model_both_correct": 11,
+    "different_model_both_wrong": 0,
+    "same_model_different_outcome": 0,
+    "model_transitions": [
+      {
+        "router_model": "GEMINI",
+        "fixed_model": "OPENAI_FRONTIER_VISION",
+        "n": 3
+      },
+      {
+        "router_model": "GEMMA4_31B",
+        "fixed_model": "OPENAI_FRONTIER_VISION",
+        "n": 1
+      },
+      {
+        "router_model": "GLM_4_6V",
+        "fixed_model": "OPENAI_FRONTIER_VISION",
+        "n": 1
+      },
+      {
+        "router_model": "LLAMA",
+        "fixed_model": "OPENAI_FRONTIER_VISION",
+        "n": 6
+      }
+    ]
+  },
+  {
+    "comparison": "best_vs_best_overall",
+    "split": "heldout",
+    "query_type": "cross_view_matching",
+    "n_cases": 22,
+    "same_model": 13,
+    "different_model": 9,
+    "different_model_rate": 0.4090909090909091,
+    "same_binary_outcome": 22,
+    "different_binary_outcome": 0,
+    "router_correct": 21,
+    "fixed_correct": 21,
+    "router_accuracy": 0.9545454545454546,
+    "fixed_accuracy": 0.9545454545454546,
+    "router_only_correct": 0,
+    "fixed_only_correct": 0,
+    "both_correct": 21,
+    "both_wrong": 1,
+    "different_model_same_outcome": 9,
+    "different_model_both_correct": 9,
+    "different_model_both_wrong": 0,
+    "same_model_different_outcome": 0,
+    "model_transitions": [
+      {
+        "router_model": "GEMINI",
+        "fixed_model": "OPENAI_FRONTIER_VISION",
+        "n": 3
+      },
+      {
+        "router_model": "GEMMA4_31B",
+        "fixed_model": "OPENAI_FRONTIER_VISION",
+        "n": 1
+      },
+      {
+        "router_model": "GLM_4_6V",
+        "fixed_model": "OPENAI_FRONTIER_VISION",
+        "n": 1
+      },
+      {
+        "router_model": "LLAMA",
+        "fixed_model": "OPENAI_FRONTIER_VISION",
+        "n": 4
+      }
+    ]
+  },
+  {
+    "comparison": "best_vs_best_overall",
+    "split": "heldout",
+    "query_type": "temporal_comparison",
+    "n_cases": 17,
+    "same_model": 15,
+    "different_model": 2,
+    "different_model_rate": 0.11764705882352941,
+    "same_binary_outcome": 17,
+    "different_binary_outcome": 0,
+    "router_correct": 10,
+    "fixed_correct": 10,
+    "router_accuracy": 0.5882352941176471,
+    "fixed_accuracy": 0.5882352941176471,
+    "router_only_correct": 0,
+    "fixed_only_correct": 0,
+    "both_correct": 10,
+    "both_wrong": 7,
+    "different_model_same_outcome": 2,
+    "different_model_both_correct": 2,
+    "different_model_both_wrong": 0,
+    "same_model_different_outcome": 0,
+    "model_transitions": [
+      {
+        "router_model": "LLAMA",
+        "fixed_model": "OPENAI_FRONTIER_VISION",
+        "n": 2
+      }
+    ]
+  },
+  {
+    "comparison": "best_vs_best_overall",
+    "split": "heldout",
+    "query_type": "landmark_identification",
+    "n_cases": 20,
+    "same_model": 20,
+    "different_model": 0,
+    "different_model_rate": 0.0,
+    "same_binary_outcome": 20,
+    "different_binary_outcome": 0,
+    "router_correct": 2,
+    "fixed_correct": 2,
+    "router_accuracy": 0.1,
+    "fixed_accuracy": 0.1,
+    "router_only_correct": 0,
+    "fixed_only_correct": 0,
+    "both_correct": 2,
+    "both_wrong": 18,
+    "different_model_same_outcome": 0,
+    "different_model_both_correct": 0,
+    "different_model_both_wrong": 0,
+    "same_model_different_outcome": 0,
+    "model_transitions": []
+  },
+  {
+    "comparison": "best_vs_best_overall",
+    "split": "heldout",
+    "query_type": "factual_retrieval",
+    "n_cases": 24,
+    "same_model": 24,
+    "different_model": 0,
+    "different_model_rate": 0.0,
+    "same_binary_outcome": 24,
+    "different_binary_outcome": 0,
+    "router_correct": 24,
+    "fixed_correct": 24,
+    "router_accuracy": 1,
+    "fixed_accuracy": 1,
+    "router_only_correct": 0,
+    "fixed_only_correct": 0,
+    "both_correct": 24,
+    "both_wrong": 0,
+    "different_model_same_outcome": 0,
+    "different_model_both_correct": 0,
+    "different_model_both_wrong": 0,
+    "same_model_different_outcome": 0,
+    "model_transitions": []
+  },
+  {
+    "comparison": "cheap_vs_cheapest_overall",
+    "split": "all",
+    "query_type": "all",
+    "n_cases": 192,
+    "same_model": 67,
+    "different_model": 125,
+    "different_model_rate": 0.6510416666666666,
+    "same_binary_outcome": 163,
+    "different_binary_outcome": 29,
+    "router_correct": 116,
+    "fixed_correct": 97,
+    "router_accuracy": 0.6041666666666666,
+    "fixed_accuracy": 0.5052083333333334,
+    "router_only_correct": 24,
+    "fixed_only_correct": 5,
+    "both_correct": 92,
+    "both_wrong": 71,
+    "different_model_same_outcome": 96,
+    "different_model_both_correct": 37,
+    "different_model_both_wrong": 59,
+    "same_model_different_outcome": 0,
+    "model_transitions": [
+      {
+        "router_model": "GEMMA",
+        "fixed_model": "GEMMA3_4B",
+        "n": 95
+      },
+      {
+        "router_model": "GEMMA4_31B",
+        "fixed_model": "GEMMA3_4B",
+        "n": 2
+      },
+      {
+        "router_model": "NEMOTRON_VL",
+        "fixed_model": "GEMMA3_4B",
+        "n": 4
+      },
+      {
+        "router_model": "OPENAI_FRONTIER_VISION",
+        "fixed_model": "GEMMA3_4B",
+        "n": 24
+      }
+    ]
+  },
+  {
+    "comparison": "cheap_vs_cheapest_overall",
+    "split": "all",
+    "query_type": "cross_view_matching",
+    "n_cases": 50,
+    "same_model": 16,
+    "different_model": 34,
+    "different_model_rate": 0.68,
+    "same_binary_outcome": 39,
+    "different_binary_outcome": 11,
+    "router_correct": 36,
+    "fixed_correct": 29,
+    "router_accuracy": 0.72,
+    "fixed_accuracy": 0.58,
+    "router_only_correct": 9,
+    "fixed_only_correct": 2,
+    "both_correct": 27,
+    "both_wrong": 12,
+    "different_model_same_outcome": 23,
+    "different_model_both_correct": 12,
+    "different_model_both_wrong": 11,
+    "same_model_different_outcome": 0,
+    "model_transitions": [
+      {
+        "router_model": "GEMMA",
+        "fixed_model": "GEMMA3_4B",
+        "n": 29
+      },
+      {
+        "router_model": "GEMMA4_31B",
+        "fixed_model": "GEMMA3_4B",
+        "n": 2
+      },
+      {
+        "router_model": "NEMOTRON_VL",
+        "fixed_model": "GEMMA3_4B",
+        "n": 3
+      }
+    ]
+  },
+  {
+    "comparison": "cheap_vs_cheapest_overall",
+    "split": "all",
+    "query_type": "temporal_comparison",
+    "n_cases": 42,
+    "same_model": 2,
+    "different_model": 40,
+    "different_model_rate": 0.9523809523809523,
+    "same_binary_outcome": 27,
+    "different_binary_outcome": 15,
+    "router_correct": 24,
+    "fixed_correct": 15,
+    "router_accuracy": 0.5714285714285714,
+    "fixed_accuracy": 0.35714285714285715,
+    "router_only_correct": 12,
+    "fixed_only_correct": 3,
+    "both_correct": 12,
+    "both_wrong": 15,
+    "different_model_same_outcome": 25,
+    "different_model_both_correct": 10,
+    "different_model_both_wrong": 15,
+    "same_model_different_outcome": 0,
+    "model_transitions": [
+      {
+        "router_model": "GEMMA",
+        "fixed_model": "GEMMA3_4B",
+        "n": 15
+      },
+      {
+        "router_model": "NEMOTRON_VL",
+        "fixed_model": "GEMMA3_4B",
+        "n": 1
+      },
+      {
+        "router_model": "OPENAI_FRONTIER_VISION",
+        "fixed_model": "GEMMA3_4B",
+        "n": 24
+      }
+    ]
+  },
+  {
+    "comparison": "cheap_vs_cheapest_overall",
+    "split": "all",
+    "query_type": "landmark_identification",
+    "n_cases": 50,
+    "same_model": 18,
+    "different_model": 32,
+    "different_model_rate": 0.64,
+    "same_binary_outcome": 50,
+    "different_binary_outcome": 0,
+    "router_correct": 10,
+    "fixed_correct": 10,
+    "router_accuracy": 0.2,
+    "fixed_accuracy": 0.2,
+    "router_only_correct": 0,
+    "fixed_only_correct": 0,
+    "both_correct": 10,
+    "both_wrong": 40,
+    "different_model_same_outcome": 32,
+    "different_model_both_correct": 2,
+    "different_model_both_wrong": 30,
+    "same_model_different_outcome": 0,
+    "model_transitions": [
+      {
+        "router_model": "GEMMA",
+        "fixed_model": "GEMMA3_4B",
+        "n": 32
+      }
+    ]
+  },
+  {
+    "comparison": "cheap_vs_cheapest_overall",
+    "split": "all",
+    "query_type": "factual_retrieval",
+    "n_cases": 50,
+    "same_model": 31,
+    "different_model": 19,
+    "different_model_rate": 0.38,
+    "same_binary_outcome": 47,
+    "different_binary_outcome": 3,
+    "router_correct": 46,
+    "fixed_correct": 43,
+    "router_accuracy": 0.92,
+    "fixed_accuracy": 0.86,
+    "router_only_correct": 3,
+    "fixed_only_correct": 0,
+    "both_correct": 43,
+    "both_wrong": 4,
+    "different_model_same_outcome": 16,
+    "different_model_both_correct": 13,
+    "different_model_both_wrong": 3,
+    "same_model_different_outcome": 0,
+    "model_transitions": [
+      {
+        "router_model": "GEMMA",
+        "fixed_model": "GEMMA3_4B",
+        "n": 19
+      }
+    ]
+  },
+  {
+    "comparison": "cheap_vs_cheapest_overall",
+    "split": "dev",
+    "query_type": "all",
+    "n_cases": 109,
+    "same_model": 39,
+    "different_model": 70,
+    "different_model_rate": 0.6422018348623854,
+    "same_binary_outcome": 93,
+    "different_binary_outcome": 16,
+    "router_correct": 68,
+    "fixed_correct": 58,
+    "router_accuracy": 0.6238532110091743,
+    "fixed_accuracy": 0.5321100917431193,
+    "router_only_correct": 13,
+    "fixed_only_correct": 3,
+    "both_correct": 55,
+    "both_wrong": 38,
+    "different_model_same_outcome": 54,
+    "different_model_both_correct": 24,
+    "different_model_both_wrong": 30,
+    "same_model_different_outcome": 0,
+    "model_transitions": [
+      {
+        "router_model": "GEMMA",
+        "fixed_model": "GEMMA3_4B",
+        "n": 56
+      },
+      {
+        "router_model": "GEMMA4_31B",
+        "fixed_model": "GEMMA3_4B",
+        "n": 1
+      },
+      {
+        "router_model": "NEMOTRON_VL",
+        "fixed_model": "GEMMA3_4B",
+        "n": 2
+      },
+      {
+        "router_model": "OPENAI_FRONTIER_VISION",
+        "fixed_model": "GEMMA3_4B",
+        "n": 11
+      }
+    ]
+  },
+  {
+    "comparison": "cheap_vs_cheapest_overall",
+    "split": "dev",
+    "query_type": "cross_view_matching",
+    "n_cases": 28,
+    "same_model": 9,
+    "different_model": 19,
+    "different_model_rate": 0.6785714285714286,
+    "same_binary_outcome": 23,
+    "different_binary_outcome": 5,
+    "router_correct": 23,
+    "fixed_correct": 18,
+    "router_accuracy": 0.8214285714285714,
+    "fixed_accuracy": 0.6428571428571429,
+    "router_only_correct": 5,
+    "fixed_only_correct": 0,
+    "both_correct": 18,
+    "both_wrong": 5,
+    "different_model_same_outcome": 14,
+    "different_model_both_correct": 9,
+    "different_model_both_wrong": 5,
+    "same_model_different_outcome": 0,
+    "model_transitions": [
+      {
+        "router_model": "GEMMA",
+        "fixed_model": "GEMMA3_4B",
+        "n": 17
+      },
+      {
+        "router_model": "GEMMA4_31B",
+        "fixed_model": "GEMMA3_4B",
+        "n": 1
+      },
+      {
+        "router_model": "NEMOTRON_VL",
+        "fixed_model": "GEMMA3_4B",
+        "n": 1
+      }
+    ]
+  },
+  {
+    "comparison": "cheap_vs_cheapest_overall",
+    "split": "dev",
+    "query_type": "temporal_comparison",
+    "n_cases": 25,
+    "same_model": 1,
+    "different_model": 24,
+    "different_model_rate": 0.96,
+    "same_binary_outcome": 16,
+    "different_binary_outcome": 9,
+    "router_correct": 14,
+    "fixed_correct": 11,
+    "router_accuracy": 0.56,
+    "fixed_accuracy": 0.44,
+    "router_only_correct": 6,
+    "fixed_only_correct": 3,
+    "both_correct": 8,
+    "both_wrong": 8,
+    "different_model_same_outcome": 15,
+    "different_model_both_correct": 7,
+    "different_model_both_wrong": 8,
+    "same_model_different_outcome": 0,
+    "model_transitions": [
+      {
+        "router_model": "GEMMA",
+        "fixed_model": "GEMMA3_4B",
+        "n": 12
+      },
+      {
+        "router_model": "NEMOTRON_VL",
+        "fixed_model": "GEMMA3_4B",
+        "n": 1
+      },
+      {
+        "router_model": "OPENAI_FRONTIER_VISION",
+        "fixed_model": "GEMMA3_4B",
+        "n": 11
+      }
+    ]
+  },
+  {
+    "comparison": "cheap_vs_cheapest_overall",
+    "split": "dev",
+    "query_type": "landmark_identification",
+    "n_cases": 30,
+    "same_model": 14,
+    "different_model": 16,
+    "different_model_rate": 0.5333333333333333,
+    "same_binary_outcome": 30,
+    "different_binary_outcome": 0,
+    "router_correct": 8,
+    "fixed_correct": 8,
+    "router_accuracy": 0.26666666666666666,
+    "fixed_accuracy": 0.26666666666666666,
+    "router_only_correct": 0,
+    "fixed_only_correct": 0,
+    "both_correct": 8,
+    "both_wrong": 22,
+    "different_model_same_outcome": 16,
+    "different_model_both_correct": 2,
+    "different_model_both_wrong": 14,
+    "same_model_different_outcome": 0,
+    "model_transitions": [
+      {
+        "router_model": "GEMMA",
+        "fixed_model": "GEMMA3_4B",
+        "n": 16
+      }
+    ]
+  },
+  {
+    "comparison": "cheap_vs_cheapest_overall",
+    "split": "dev",
+    "query_type": "factual_retrieval",
+    "n_cases": 26,
+    "same_model": 15,
+    "different_model": 11,
+    "different_model_rate": 0.4230769230769231,
+    "same_binary_outcome": 24,
+    "different_binary_outcome": 2,
+    "router_correct": 23,
+    "fixed_correct": 21,
+    "router_accuracy": 0.8846153846153846,
+    "fixed_accuracy": 0.8076923076923077,
+    "router_only_correct": 2,
+    "fixed_only_correct": 0,
+    "both_correct": 21,
+    "both_wrong": 3,
+    "different_model_same_outcome": 9,
+    "different_model_both_correct": 6,
+    "different_model_both_wrong": 3,
+    "same_model_different_outcome": 0,
+    "model_transitions": [
+      {
+        "router_model": "GEMMA",
+        "fixed_model": "GEMMA3_4B",
+        "n": 11
+      }
+    ]
+  },
+  {
+    "comparison": "cheap_vs_cheapest_overall",
+    "split": "heldout",
+    "query_type": "all",
+    "n_cases": 83,
+    "same_model": 28,
+    "different_model": 55,
+    "different_model_rate": 0.6626506024096386,
+    "same_binary_outcome": 70,
+    "different_binary_outcome": 13,
+    "router_correct": 48,
+    "fixed_correct": 39,
+    "router_accuracy": 0.5783132530120482,
+    "fixed_accuracy": 0.46987951807228917,
+    "router_only_correct": 11,
+    "fixed_only_correct": 2,
+    "both_correct": 37,
+    "both_wrong": 33,
+    "different_model_same_outcome": 42,
+    "different_model_both_correct": 13,
+    "different_model_both_wrong": 29,
+    "same_model_different_outcome": 0,
+    "model_transitions": [
+      {
+        "router_model": "GEMMA",
+        "fixed_model": "GEMMA3_4B",
+        "n": 39
+      },
+      {
+        "router_model": "GEMMA4_31B",
+        "fixed_model": "GEMMA3_4B",
+        "n": 1
+      },
+      {
+        "router_model": "NEMOTRON_VL",
+        "fixed_model": "GEMMA3_4B",
+        "n": 2
+      },
+      {
+        "router_model": "OPENAI_FRONTIER_VISION",
+        "fixed_model": "GEMMA3_4B",
+        "n": 13
+      }
+    ]
+  },
+  {
+    "comparison": "cheap_vs_cheapest_overall",
+    "split": "heldout",
+    "query_type": "cross_view_matching",
+    "n_cases": 22,
+    "same_model": 7,
+    "different_model": 15,
+    "different_model_rate": 0.6818181818181818,
+    "same_binary_outcome": 16,
+    "different_binary_outcome": 6,
+    "router_correct": 13,
+    "fixed_correct": 11,
+    "router_accuracy": 0.5909090909090909,
+    "fixed_accuracy": 0.5,
+    "router_only_correct": 4,
+    "fixed_only_correct": 2,
+    "both_correct": 9,
+    "both_wrong": 7,
+    "different_model_same_outcome": 9,
+    "different_model_both_correct": 3,
+    "different_model_both_wrong": 6,
+    "same_model_different_outcome": 0,
+    "model_transitions": [
+      {
+        "router_model": "GEMMA",
+        "fixed_model": "GEMMA3_4B",
+        "n": 12
+      },
+      {
+        "router_model": "GEMMA4_31B",
+        "fixed_model": "GEMMA3_4B",
+        "n": 1
+      },
+      {
+        "router_model": "NEMOTRON_VL",
+        "fixed_model": "GEMMA3_4B",
+        "n": 2
+      }
+    ]
+  },
+  {
+    "comparison": "cheap_vs_cheapest_overall",
+    "split": "heldout",
+    "query_type": "temporal_comparison",
+    "n_cases": 17,
+    "same_model": 1,
+    "different_model": 16,
+    "different_model_rate": 0.9411764705882353,
+    "same_binary_outcome": 11,
+    "different_binary_outcome": 6,
+    "router_correct": 10,
+    "fixed_correct": 4,
+    "router_accuracy": 0.5882352941176471,
+    "fixed_accuracy": 0.23529411764705882,
+    "router_only_correct": 6,
+    "fixed_only_correct": 0,
+    "both_correct": 4,
+    "both_wrong": 7,
+    "different_model_same_outcome": 10,
+    "different_model_both_correct": 3,
+    "different_model_both_wrong": 7,
+    "same_model_different_outcome": 0,
+    "model_transitions": [
+      {
+        "router_model": "GEMMA",
+        "fixed_model": "GEMMA3_4B",
+        "n": 3
+      },
+      {
+        "router_model": "OPENAI_FRONTIER_VISION",
+        "fixed_model": "GEMMA3_4B",
+        "n": 13
+      }
+    ]
+  },
+  {
+    "comparison": "cheap_vs_cheapest_overall",
+    "split": "heldout",
+    "query_type": "landmark_identification",
+    "n_cases": 20,
+    "same_model": 4,
+    "different_model": 16,
+    "different_model_rate": 0.8,
+    "same_binary_outcome": 20,
+    "different_binary_outcome": 0,
+    "router_correct": 2,
+    "fixed_correct": 2,
+    "router_accuracy": 0.1,
+    "fixed_accuracy": 0.1,
+    "router_only_correct": 0,
+    "fixed_only_correct": 0,
+    "both_correct": 2,
+    "both_wrong": 18,
+    "different_model_same_outcome": 16,
+    "different_model_both_correct": 0,
+    "different_model_both_wrong": 16,
+    "same_model_different_outcome": 0,
+    "model_transitions": [
+      {
+        "router_model": "GEMMA",
+        "fixed_model": "GEMMA3_4B",
+        "n": 16
+      }
+    ]
+  },
+  {
+    "comparison": "cheap_vs_cheapest_overall",
+    "split": "heldout",
+    "query_type": "factual_retrieval",
+    "n_cases": 24,
+    "same_model": 16,
+    "different_model": 8,
+    "different_model_rate": 0.3333333333333333,
+    "same_binary_outcome": 23,
+    "different_binary_outcome": 1,
+    "router_correct": 23,
+    "fixed_correct": 22,
+    "router_accuracy": 0.9583333333333334,
+    "fixed_accuracy": 0.9166666666666666,
+    "router_only_correct": 1,
+    "fixed_only_correct": 0,
+    "both_correct": 22,
+    "both_wrong": 1,
+    "different_model_same_outcome": 7,
+    "different_model_both_correct": 7,
+    "different_model_both_wrong": 0,
+    "same_model_different_outcome": 0,
+    "model_transitions": [
+      {
+        "router_model": "GEMMA",
+        "fixed_model": "GEMMA3_4B",
+        "n": 8
+      }
+    ]
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "score": 4.0,
+  "label": "correct",
+  "unsupported_claim": false,
+  "reason": "Gives the correct EXIF-based date and correctly treats the filename prefix as not establishing the capture year, without overclaiming about metadata authenticity.",
+  "unsupported_points": [],
+  "judge_model": "openai/gpt-5.1",
+  "usage": {
+    "input_tokens": 452,
+    "output_tokens": 67,
+    "total_tokens": 519,
+    "input_token_details": {
+      "cache_read": 0,
+      "cache_creation": 0
+    },
+    "output_token_details": {
+      "reasoning": 0
+    }
+  },
+  "cost_usd": 0.001235,
+  "cost_source": "provider_reported"
+}

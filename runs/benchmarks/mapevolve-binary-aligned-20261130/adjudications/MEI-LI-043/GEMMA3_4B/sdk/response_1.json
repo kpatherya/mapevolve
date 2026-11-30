@@ -1,0 +1,40 @@
+{
+  "finished_at": "2026-11-30T08:53:43.767178+00:00",
+  "elapsed_seconds": 0.8411556249993737,
+  "response": {
+    "content": "{\"answered\": false, \"point_matches\": [false], \"contradicts_requested_fact\": false, \"reason\": \"The response never names Tech Tower or its aliases and says the building's identity is uncertain, so the required point is not met.\"}",
+    "additional_kwargs": {},
+    "response_metadata": {
+      "model_name": "anthropic/claude-sonnet-5.5",
+      "id": "gen-1796028823-BijtvnYb5updnbsvSwyD",
+      "created": 1796028823,
+      "object": "chat.completion",
+      "finish_reason": "stop",
+      "logprobs": null,
+      "model_provider": "openrouter",
+      "cost": 0.00347,
+      "cost_details": {
+        "upstream_inference_completions_cost": 0.00074,
+        "upstream_inference_prompt_cost": 0.00273,
+        "upstream_inference_cost": 0.00347
+      }
+    },
+    "type": "ai",
+    "name": null,
+    "id": "lc_run--01a22ba8-f58e-743b-821f-5554c902db7b-0",
+    "tool_calls": [],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+      "input_tokens": 1365,
+      "output_tokens": 74,
+      "total_tokens": 1439,
+      "input_token_details": {
+        "cache_read": 0,
+        "cache_creation": 0
+      },
+      "output_token_details": {
+        "reasoning": 0
+      }
+    }
+  }
+}

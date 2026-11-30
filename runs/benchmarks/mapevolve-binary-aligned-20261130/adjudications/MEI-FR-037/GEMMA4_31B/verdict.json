@@ -1,0 +1,46 @@
+{
+  "cache_key": "cfc34e41b4a803761385399459e369856d03a75319cc3ba0219315f961e1a074",
+  "form": {
+    "answered": true,
+    "point_matches": [
+      true,
+      true
+    ],
+    "contradicts_requested_fact": false,
+    "reason": "The response gives 2012-10-30 from DateTimeOriginal and says the filename prefix does not establish the capture year, matching both required points."
+  },
+  "outcome": {
+    "status": "answered",
+    "answered": true,
+    "correct": true
+  },
+  "cost_usd": 0.00344,
+  "usage": {
+    "input_tokens": 1295,
+    "output_tokens": 85,
+    "total_tokens": 1380,
+    "input_token_details": {
+      "cache_read": 0,
+      "cache_creation": 0
+    },
+    "output_token_details": {
+      "reasoning": 0
+    }
+  },
+  "response_metadata": {
+    "model_name": "anthropic/claude-sonnet-5.5",
+    "id": "gen-1796028768-Bxm98YSG0XKSwGE3yRiK",
+    "created": 1796028768,
+    "object": "chat.completion",
+    "finish_reason": "stop",
+    "logprobs": null,
+    "model_provider": "openrouter",
+    "cost": 0.00344,
+    "cost_details": {
+      "upstream_inference_completions_cost": 0.00085,
+      "upstream_inference_prompt_cost": 0.00259,
+      "upstream_inference_cost": 0.00344
+    }
+  },
+  "evaluated_at": "2026-11-30T08:52:49.042290+00:00"
+}

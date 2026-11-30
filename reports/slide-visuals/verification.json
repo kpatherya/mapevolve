@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "data_counts_verified": true,
+  "source_inputs_unchanged": true,
+  "figure_count": 6,
+  "slide_count": 6,
+  "size_pixels": [
+    3200,
+    1800
+  ],
+  "text_inside_slide_bounds": true,
+  "configured_credential_scan": "passed"
+}

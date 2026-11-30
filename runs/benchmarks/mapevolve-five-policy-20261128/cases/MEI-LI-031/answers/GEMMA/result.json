@@ -1,0 +1,31 @@
+{
+  "key": "GEMMA",
+  "model_id": "google/gemma-3-27b-it",
+  "backend": "openrouter",
+  "status": "ok",
+  "answer": "The building houses a Barnes & Noble bookstore specifically affiliated with Georgia Tech, as indicated by the signage which reads \"BARNES & NOBLE @ GeorgiaTech\". The building is a multi-story structure with a brick and glass facade. It appears to be a prominent corner building with pedestrian access. It is not possible to determine which specific college within Georgia Tech might occupy space in this building based on the image alone.",
+  "latency_seconds": 6.805,
+  "input_tokens": 550,
+  "output_tokens": 194,
+  "total_tokens": 744,
+  "cost_usd": 0.0001313,
+  "cost_source": "provider_reported",
+  "provider": "openrouter",
+  "finish_reason": "stop",
+  "error": null,
+  "raw_text": "```json\n{\n  \"answer\": \"The building houses a Barnes & Noble bookstore specifically affiliated with Georgia Tech, as indicated by the signage which reads \\\"BARNES & NOBLE @ GeorgiaTech\\\". The building is a multi-story structure with a brick and glass facade. It appears to be a prominent corner building with pedestrian access. It is not possible to determine which specific college within Georgia Tech might occupy space in this building based on the image alone.\",\n  \"evidence\": [\n    \"Signage reading \\\"BARNES & NOBLE @ GeorgiaTech\\\"\",\n    \"Multi-story brick and glass facade\",\n    \"Corner building location\",\n    \"Pedestrian access\"\n  ],\n  \"cannot_determine\": [\n    \"Which Georgia Tech college occupies the building beyond the bookstore\",\n    \"The building's internal layout or tenant distribution\"\n  ],\n  \"confidence\": 0.8\n}\n```",
+  "structured": {
+    "answer": "The building houses a Barnes & Noble bookstore specifically affiliated with Georgia Tech, as indicated by the signage which reads \"BARNES & NOBLE @ GeorgiaTech\". The building is a multi-story structure with a brick and glass facade. It appears to be a prominent corner building with pedestrian access. It is not possible to determine which specific college within Georgia Tech might occupy space in this building based on the image alone.",
+    "evidence": [
+      "Signage reading \"BARNES & NOBLE @ GeorgiaTech\"",
+      "Multi-story brick and glass facade",
+      "Corner building location",
+      "Pedestrian access"
+    ],
+    "cannot_determine": [
+      "Which Georgia Tech college occupies the building beyond the bookstore",
+      "The building's internal layout or tenant distribution"
+    ],
+    "confidence": 0.8
+  }
+}

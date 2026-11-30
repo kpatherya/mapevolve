@@ -1,0 +1,32 @@
+{
+  "key": "GEMMA",
+  "model_id": "google/gemma-3-27b-it",
+  "backend": "openrouter",
+  "status": "ok",
+  "answer": "The landmark is named the Kessler Campanile. According to the supplied record, it is constructed of stainless steel and is 80 feet in height. The image shows a tall, slender, pointed structure rising above a plaza with a fountain, consistent with the description of a campanile. The surrounding buildings suggest a university campus setting.",
+  "latency_seconds": 5.785,
+  "input_tokens": 595,
+  "output_tokens": 202,
+  "total_tokens": 797,
+  "cost_usd": 7.992e-05,
+  "cost_source": "provider_reported",
+  "provider": "openrouter",
+  "finish_reason": "stop",
+  "error": null,
+  "raw_text": "```json\n{\n  \"answer\": \"The landmark is named the Kessler Campanile. According to the supplied record, it is constructed of stainless steel and is 80 feet in height. The image shows a tall, slender, pointed structure rising above a plaza with a fountain, consistent with the description of a campanile. The surrounding buildings suggest a university campus setting.\",\n  \"evidence\": [\n    \"The image shows a tall, pointed, metallic structure.\",\n    \"The record states the landmark is named the Kessler Campanile.\",\n    \"The record states the material is stainless steel.\",\n    \"The record states the height is 80 feet.\"\n  ],\n  \"cannot_determine\": [\n    \"The designer's other works\",\n    \"The specific context of the 1996 Olympics\",\n    \"The architectural style beyond 'campanile'\"\n  ],\n  \"confidence\": 1.0\n}\n```",
+  "structured": {
+    "answer": "The landmark is named the Kessler Campanile. According to the supplied record, it is constructed of stainless steel and is 80 feet in height. The image shows a tall, slender, pointed structure rising above a plaza with a fountain, consistent with the description of a campanile. The surrounding buildings suggest a university campus setting.",
+    "evidence": [
+      "The image shows a tall, pointed, metallic structure.",
+      "The record states the landmark is named the Kessler Campanile.",
+      "The record states the material is stainless steel.",
+      "The record states the height is 80 feet."
+    ],
+    "cannot_determine": [
+      "The designer's other works",
+      "The specific context of the 1996 Olympics",
+      "The architectural style beyond 'campanile'"
+    ],
+    "confidence": 1.0
+  }
+}

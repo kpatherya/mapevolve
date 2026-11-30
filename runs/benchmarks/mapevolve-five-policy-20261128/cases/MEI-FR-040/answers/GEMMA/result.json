@@ -1,0 +1,28 @@
+{
+  "key": "GEMMA",
+  "model_id": "google/gemma-3-27b-it",
+  "backend": "openrouter",
+  "status": "ok",
+  "answer": "The capture date, according to the image's EXIF data, is 2006-03-21. The filename prefix '0624103' does appear to relate to the capture year, with '06' likely representing 2006, and '24' potentially the day of the month. However, this is an inference based on filename convention and is not explicitly stated.",
+  "latency_seconds": 4.544,
+  "input_tokens": 587,
+  "output_tokens": 206,
+  "total_tokens": 793,
+  "cost_usd": 0.0001307,
+  "cost_source": "provider_reported",
+  "provider": "openrouter",
+  "finish_reason": "stop",
+  "error": null,
+  "raw_text": "```json\n{\n  \"answer\": \"The capture date, according to the image's EXIF data, is 2006-03-21. The filename prefix '0624103' does appear to relate to the capture year, with '06' likely representing 2006, and '24' potentially the day of the month. However, this is an inference based on filename convention and is not explicitly stated.\",\n  \"evidence\": [\n    \"EXIF DateTimeOriginal=2006:03:21 16:54:35\",\n    \"Original asset filename: 0624103-P27_63.jpg\",\n    \"The filename begins with '06'\",\n    \"The image shows a sign reading 'TECH'\"\n  ],\n  \"cannot_determine\": [],\n  \"confidence\": 0.9\n}\n```",
+  "structured": {
+    "answer": "The capture date, according to the image's EXIF data, is 2006-03-21. The filename prefix '0624103' does appear to relate to the capture year, with '06' likely representing 2006, and '24' potentially the day of the month. However, this is an inference based on filename convention and is not explicitly stated.",
+    "evidence": [
+      "EXIF DateTimeOriginal=2006:03:21 16:54:35",
+      "Original asset filename: 0624103-P27_63.jpg",
+      "The filename begins with '06'",
+      "The image shows a sign reading 'TECH'"
+    ],
+    "cannot_determine": [],
+    "confidence": 0.9
+  }
+}

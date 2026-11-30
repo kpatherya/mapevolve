@@ -1,0 +1,45 @@
+{
+  "cache_key": "aa60306993f4a8ac3e1590a3b623430cc70db9f53f7799560261135599d8ba03",
+  "form": {
+    "answered": false,
+    "point_matches": [
+      false
+    ],
+    "contradicts_requested_fact": false,
+    "reason": "The response declines to name the building and gives only a generic description, so it does not identify the Kendeda Building."
+  },
+  "outcome": {
+    "status": "abstained",
+    "answered": false,
+    "correct": false
+  },
+  "cost_usd": 0.003348,
+  "usage": {
+    "input_tokens": 1324,
+    "output_tokens": 70,
+    "total_tokens": 1394,
+    "input_token_details": {
+      "cache_read": 0,
+      "cache_creation": 0
+    },
+    "output_token_details": {
+      "reasoning": 0
+    }
+  },
+  "response_metadata": {
+    "model_name": "anthropic/claude-sonnet-5.5",
+    "id": "gen-1796028797-Dy0umdJ4XmDO3YKWOTiC",
+    "created": 1796028797,
+    "object": "chat.completion",
+    "finish_reason": "stop",
+    "logprobs": null,
+    "model_provider": "openrouter",
+    "cost": 0.003348,
+    "cost_details": {
+      "upstream_inference_completions_cost": 0.0007,
+      "upstream_inference_prompt_cost": 0.002648,
+      "upstream_inference_cost": 0.003348
+    }
+  },
+  "evaluated_at": "2026-11-30T08:53:17.858447+00:00"
+}

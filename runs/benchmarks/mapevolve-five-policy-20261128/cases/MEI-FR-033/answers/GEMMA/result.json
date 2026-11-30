@@ -1,0 +1,25 @@
+{
+  "key": "GEMMA",
+  "model_id": "google/gemma-3-27b-it",
+  "backend": "openrouter",
+  "status": "ok",
+  "answer": "The picture was taken in 2019, according to the EXIF data extracted from the image. The full date and time recorded in the metadata is 2019:09:13 19:28:15. It is important to note that this is camera metadata and has not been independently verified.",
+  "latency_seconds": 6.447,
+  "input_tokens": 563,
+  "output_tokens": 137,
+  "total_tokens": 700,
+  "cost_usd": 9.773e-05,
+  "cost_source": "provider_reported",
+  "provider": "openrouter",
+  "finish_reason": "stop",
+  "error": null,
+  "raw_text": "```json\n{\n  \"answer\": \"The picture was taken in 2019, according to the EXIF data extracted from the image. The full date and time recorded in the metadata is 2019:09:13 19:28:15. It is important to note that this is camera metadata and has not been independently verified.\",\n  \"evidence\": [\n    \"DateTimeOriginal=2019:09:13 19:28:15\"\n  ],\n  \"cannot_determine\": [],\n  \"confidence\": 1.0\n}\n```",
+  "structured": {
+    "answer": "The picture was taken in 2019, according to the EXIF data extracted from the image. The full date and time recorded in the metadata is 2019:09:13 19:28:15. It is important to note that this is camera metadata and has not been independently verified.",
+    "evidence": [
+      "DateTimeOriginal=2019:09:13 19:28:15"
+    ],
+    "cannot_determine": [],
+    "confidence": 1.0
+  }
+}

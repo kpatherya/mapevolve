@@ -1,0 +1,45 @@
+{
+  "cache_key": "10cace05b687ae73cf18b265df7c206a2384cb1775046e715e038e4175214641",
+  "form": {
+    "answered": false,
+    "point_matches": [
+      false
+    ],
+    "contradicts_requested_fact": false,
+    "reason": "The response only describes the building and guesses at a library or community center; it explicitly says it cannot determine the name and never identifies the Kendeda Building."
+  },
+  "outcome": {
+    "status": "abstained",
+    "answered": false,
+    "correct": false
+  },
+  "cost_usd": 0.003462,
+  "usage": {
+    "input_tokens": 1311,
+    "output_tokens": 84,
+    "total_tokens": 1395,
+    "input_token_details": {
+      "cache_read": 0,
+      "cache_creation": 0
+    },
+    "output_token_details": {
+      "reasoning": 0
+    }
+  },
+  "response_metadata": {
+    "model_name": "anthropic/claude-sonnet-5.5",
+    "id": "gen-1796028795-lnKeiTd9tXvCdTpFkXNc",
+    "created": 1796028795,
+    "object": "chat.completion",
+    "finish_reason": "stop",
+    "logprobs": null,
+    "model_provider": "openrouter",
+    "cost": 0.003462,
+    "cost_details": {
+      "upstream_inference_completions_cost": 0.00084,
+      "upstream_inference_prompt_cost": 0.002622,
+      "upstream_inference_cost": 0.003462
+    }
+  },
+  "evaluated_at": "2026-11-30T08:53:16.069117+00:00"
+}

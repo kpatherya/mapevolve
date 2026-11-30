@@ -1,0 +1,45 @@
+{
+  "cache_key": "b4a993caf24964d166b89eebd9d01a2d5cb6a0b364436a5a3ecb3fa44a3885fd",
+  "form": {
+    "answered": true,
+    "point_matches": [
+      false
+    ],
+    "contradicts_requested_fact": false,
+    "reason": "The response only notes 'SCHELLER' signage and hedges that it may be a tenant, without clearly identifying Scheller Tower."
+  },
+  "outcome": {
+    "status": "answered",
+    "answered": true,
+    "correct": false
+  },
+  "cost_usd": 0.00511,
+  "usage": {
+    "input_tokens": 1315,
+    "output_tokens": 248,
+    "total_tokens": 1563,
+    "input_token_details": {
+      "cache_read": 0,
+      "cache_creation": 0
+    },
+    "output_token_details": {
+      "reasoning": 0
+    }
+  },
+  "response_metadata": {
+    "model_name": "anthropic/claude-sonnet-5.5",
+    "id": "gen-1796028810-aIHZ8YYNFP8Ki5YujLPF",
+    "created": 1796028810,
+    "object": "chat.completion",
+    "finish_reason": "stop",
+    "logprobs": null,
+    "model_provider": "openrouter",
+    "cost": 0.00511,
+    "cost_details": {
+      "upstream_inference_completions_cost": 0.00248,
+      "upstream_inference_prompt_cost": 0.00263,
+      "upstream_inference_cost": 0.00511
+    }
+  },
+  "evaluated_at": "2026-11-30T08:53:32.963780+00:00"
+}

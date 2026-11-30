@@ -1,0 +1,40 @@
+{
+  "finished_at": "2026-11-30T08:52:27.949759+00:00",
+  "elapsed_seconds": 0.8513240419997601,
+  "response": {
+    "content": "{\"answered\": true, \"point_matches\": [true, true], \"contradicts_requested_fact\": false, \"reason\": \"The response names Christopher Klaus as the donor and robotics as a supported research field, matching both required points.\"}",
+    "additional_kwargs": {},
+    "response_metadata": {
+      "model_name": "anthropic/claude-sonnet-5.5",
+      "id": "gen-1796028747-BTxa92J0treoi1QUquw5",
+      "created": 1796028747,
+      "object": "chat.completion",
+      "finish_reason": "stop",
+      "logprobs": null,
+      "model_provider": "openrouter",
+      "cost": 0.003312,
+      "cost_details": {
+        "upstream_inference_completions_cost": 0.00072,
+        "upstream_inference_prompt_cost": 0.002592,
+        "upstream_inference_cost": 0.003312
+      }
+    },
+    "type": "ai",
+    "name": null,
+    "id": "lc_run--01a22ba7-cd5a-76db-b2d0-6d9ef9dbd9af-0",
+    "tool_calls": [],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+      "input_tokens": 1296,
+      "output_tokens": 72,
+      "total_tokens": 1368,
+      "input_token_details": {
+        "cache_read": 0,
+        "cache_creation": 0
+      },
+      "output_token_details": {
+        "reasoning": 0
+      }
+    }
+  }
+}

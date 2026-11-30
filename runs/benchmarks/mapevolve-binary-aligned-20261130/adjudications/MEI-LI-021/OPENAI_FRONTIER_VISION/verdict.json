@@ -1,0 +1,45 @@
+{
+  "cache_key": "2ef4b2fff71f5786c9bb4737e29dd49c92cc66a28a7626a1fbea4fb4eb7d99be",
+  "form": {
+    "answered": false,
+    "point_matches": [
+      false
+    ],
+    "contradicts_requested_fact": false,
+    "reason": "The response declines to name the building and gives no identification, so it does not match the Klaus Advanced Computing Building."
+  },
+  "outcome": {
+    "status": "abstained",
+    "answered": false,
+    "correct": false
+  },
+  "cost_usd": 0.003344,
+  "usage": {
+    "input_tokens": 1307,
+    "output_tokens": 73,
+    "total_tokens": 1380,
+    "input_token_details": {
+      "cache_read": 0,
+      "cache_creation": 0
+    },
+    "output_token_details": {
+      "reasoning": 0
+    }
+  },
+  "response_metadata": {
+    "model_name": "anthropic/claude-sonnet-5.5",
+    "id": "gen-1796028801-uyZLbUt9bNSfSTK3gZjk",
+    "created": 1796028801,
+    "object": "chat.completion",
+    "finish_reason": "stop",
+    "logprobs": null,
+    "model_provider": "openrouter",
+    "cost": 0.003344,
+    "cost_details": {
+      "upstream_inference_completions_cost": 0.00073,
+      "upstream_inference_prompt_cost": 0.002614,
+      "upstream_inference_cost": 0.003344
+    }
+  },
+  "evaluated_at": "2026-11-30T08:53:22.162771+00:00"
+}

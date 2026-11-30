@@ -1,0 +1,29 @@
+{
+  "OPENAI_FRONTIER_VISION": {
+    "directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-048/answers/OPENAI_FRONTIER_VISION",
+    "sha256": {
+      "result.json": "6eb01ffd25353f5fb8ad5922a718ac446184ec0ca681c765da8f39ec7349e81b",
+      "grade.json": "3ebea00d971520ab713456411951e7034b4a4c8ace8059bd6567acb123f0c826",
+      "check.json": "ecfc6771529983941f5873771653682933f2f9c59373eb2b45647f8173640ddb",
+      "model_config.json": "78ea9db43baa768b931919241aa7b2ae149110ac79aa51c674279bdb9c66dca0"
+    }
+  },
+  "GEMMA4_31B": {
+    "directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-048/answers/GEMMA4_31B",
+    "sha256": {
+      "result.json": "ba37252934ff881b207afd8cc812c0956f00d5b1d637f02fa73835e889ce7f47",
+      "grade.json": "ce3aab8d93c29d98b1e7f3dae52e4ccdc71286de5c6e40d8335b3fad9da90c40",
+      "check.json": "fb830427bcece6b5e7d924c2ab9d621bb0c5194514e6b98a11da3cde46e0f243",
+      "model_config.json": "71d9e69df643d9ed671e58498b22db2824001f2fb2f6fe298adc902183f69f78"
+    }
+  },
+  "GEMMA3_4B": {
+    "directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-048/answers/GEMMA3_4B",
+    "sha256": {
+      "result.json": "b82fda1a00dd0473b1f8f6d7c8dd5890e32375016878cc15b31db7b70c7c704a",
+      "grade.json": "9175b466a3fbbd3524c4bdf75c2b101c921c91b188b7883ecd560196bb016f1a",
+      "check.json": "cee35307e9e9d3424a2d7a567420360059f2ad75024e36f9d9cd8f7ed1039c76",
+      "model_config.json": "f172662edd5ec7291462d36aba2a67ae47fbece3c542b7f42a90d6b02b080d77"
+    }
+  }
+}

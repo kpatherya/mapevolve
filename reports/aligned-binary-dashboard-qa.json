@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "checks": [
+    "Five policies across four tasks; correct micro denominators and totals",
+    "Split, task and macro/micro filters update metrics",
+    "Model-choice comparisons separate matching models, equal scores and differing outcomes",
+    "Case browser exposes binary/rubric disagreement, reference, five answers and filtered CSV",
+    "Imported pair answers and both photos are available offline",
+    "Deep links, navigation, no-match state, methods and mobile views"
+  ],
+  "javascript_errors": [],
+  "external_requests": [],
+  "html_sha256": "cfd568dd8ede0c41b6fd60fe0b03df77140bd4ee72f243879b723d951ff8af16"
+}

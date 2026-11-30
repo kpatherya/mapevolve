@@ -1,0 +1,45 @@
+{
+  "cache_key": "ea474abea567bd7f868445fdfe132138d38f94fe89d159842de681f987af26e5",
+  "form": {
+    "answered": false,
+    "point_matches": [
+      false
+    ],
+    "contradicts_requested_fact": false,
+    "reason": "The response describes a circular fountain with a central column but explicitly declines to name the landmark, so it never identifies Kessler Campanile."
+  },
+  "outcome": {
+    "status": "abstained",
+    "answered": false,
+    "correct": false
+  },
+  "cost_usd": 0.003362,
+  "usage": {
+    "input_tokens": 1276,
+    "output_tokens": 81,
+    "total_tokens": 1357,
+    "input_token_details": {
+      "cache_read": 0,
+      "cache_creation": 0
+    },
+    "output_token_details": {
+      "reasoning": 0
+    }
+  },
+  "response_metadata": {
+    "model_name": "anthropic/claude-sonnet-5.5",
+    "id": "gen-1796028800-zsguT0wVNLC1Bxp2jmaz",
+    "created": 1796028800,
+    "object": "chat.completion",
+    "finish_reason": "stop",
+    "logprobs": null,
+    "model_provider": "openrouter",
+    "cost": 0.003362,
+    "cost_details": {
+      "upstream_inference_completions_cost": 0.00081,
+      "upstream_inference_prompt_cost": 0.002552,
+      "upstream_inference_cost": 0.003362
+    }
+  },
+  "evaluated_at": "2026-11-30T08:53:21.285727+00:00"
+}

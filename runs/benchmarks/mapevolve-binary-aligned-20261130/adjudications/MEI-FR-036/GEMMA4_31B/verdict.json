@@ -1,0 +1,45 @@
+{
+  "cache_key": "dc233d8aa94131f86bd1816d11dbf48febda6d3b35158a5c73182af29f48e82c",
+  "form": {
+    "answered": true,
+    "point_matches": [
+      true
+    ],
+    "contradicts_requested_fact": false,
+    "reason": "The response states 2024, matching the EXIF DateTimeOriginal value."
+  },
+  "outcome": {
+    "status": "answered",
+    "answered": true,
+    "correct": true
+  },
+  "cost_usd": 0.002934,
+  "usage": {
+    "input_tokens": 1152,
+    "output_tokens": 63,
+    "total_tokens": 1215,
+    "input_token_details": {
+      "cache_read": 0,
+      "cache_creation": 0
+    },
+    "output_token_details": {
+      "reasoning": 0
+    }
+  },
+  "response_metadata": {
+    "model_name": "anthropic/claude-sonnet-5.5",
+    "id": "gen-1796028764-bbDe1HFbxcyGZVbKxCPW",
+    "created": 1796028764,
+    "object": "chat.completion",
+    "finish_reason": "stop",
+    "logprobs": null,
+    "model_provider": "openrouter",
+    "cost": 0.002934,
+    "cost_details": {
+      "upstream_inference_completions_cost": 0.00063,
+      "upstream_inference_prompt_cost": 0.002304,
+      "upstream_inference_cost": 0.002934
+    }
+  },
+  "evaluated_at": "2026-11-30T08:52:45.039260+00:00"
+}

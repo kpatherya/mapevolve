@@ -1,0 +1,40 @@
+{
+  "finished_at": "2026-11-28T20:38:54.666694+00:00",
+  "elapsed_seconds": 6.450080583003,
+  "response": {
+    "content": "```json\n{\"answer\": \"The image capture metadata indicates the picture was taken in 2012. The full date and time recorded in the metadata is 2012:10:24 09:08:21. It is important to note that this is camera metadata and has not been independently verified.\",\n \"evidence\": [\"DateTimeOriginal=2012:10:24 09:08:21\"],\n \"cannot_determine\": [],\n \"confidence\": 1.0}\n```",
+    "additional_kwargs": {},
+    "response_metadata": {
+      "model_name": "google/gemma-3-27b-it",
+      "id": "gen-1795898328-tNgWiWsnN3uIWZ9Khpt3",
+      "created": 1795898328,
+      "object": "chat.completion",
+      "finish_reason": "stop",
+      "logprobs": null,
+      "model_provider": "openrouter",
+      "cost": 7.826e-05,
+      "cost_details": {
+        "upstream_inference_completions_cost": 3.54e-05,
+        "upstream_inference_prompt_cost": 4.286e-05,
+        "upstream_inference_cost": 7.826e-05
+      }
+    },
+    "type": "ai",
+    "name": null,
+    "id": "lc_run--01a223e1-c498-7712-b52b-f1362f0e72e3-0",
+    "tool_calls": [],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+      "input_tokens": 563,
+      "output_tokens": 118,
+      "total_tokens": 681,
+      "input_token_details": {
+        "cache_read": 224,
+        "cache_creation": 0
+      },
+      "output_token_details": {
+        "reasoning": 0
+      }
+    }
+  }
+}

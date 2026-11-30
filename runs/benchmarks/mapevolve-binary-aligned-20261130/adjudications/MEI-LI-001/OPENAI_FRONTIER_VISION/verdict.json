@@ -1,0 +1,45 @@
+{
+  "cache_key": "ab560bcfb5fe67e83dcab4af09cf77ceaa3af10fd6f20184ca4bdc39593968cb",
+  "form": {
+    "answered": false,
+    "point_matches": [
+      false
+    ],
+    "contradicts_requested_fact": false,
+    "reason": "The response describes the hall but explicitly says it cannot determine which dining hall it is, so it never names Brittain."
+  },
+  "outcome": {
+    "status": "abstained",
+    "answered": false,
+    "correct": false
+  },
+  "cost_usd": 0.00334,
+  "usage": {
+    "input_tokens": 1300,
+    "output_tokens": 74,
+    "total_tokens": 1374,
+    "input_token_details": {
+      "cache_read": 0,
+      "cache_creation": 0
+    },
+    "output_token_details": {
+      "reasoning": 0
+    }
+  },
+  "response_metadata": {
+    "model_name": "anthropic/claude-sonnet-5.5",
+    "id": "gen-1796028786-VY5llR9m7Sv8n5dlVbDB",
+    "created": 1796028786,
+    "object": "chat.completion",
+    "finish_reason": "stop",
+    "logprobs": null,
+    "model_provider": "openrouter",
+    "cost": 0.00334,
+    "cost_details": {
+      "upstream_inference_completions_cost": 0.00074,
+      "upstream_inference_prompt_cost": 0.0026,
+      "upstream_inference_cost": 0.00334
+    }
+  },
+  "evaluated_at": "2026-11-30T08:53:07.060684+00:00"
+}

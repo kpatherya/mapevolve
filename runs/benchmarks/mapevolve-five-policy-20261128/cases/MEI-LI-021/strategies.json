@@ -1,0 +1,7 @@
+{
+  "best": "OPENAI_FRONTIER_VISION",
+  "adaptive": "GEMMA3_4B",
+  "cheap": "GEMMA3_4B",
+  "best_overall": "OPENAI_FRONTIER_VISION",
+  "cheapest_overall": "GEMMA3_4B"
+}

@@ -1,0 +1,29 @@
+{
+  "status": "passed",
+  "cases_per_policy": {
+    "jev_accuracy": 192,
+    "jev_balanced": 192,
+    "jev_economy": 192,
+    "best_single": 192,
+    "cheap_only": 192
+  },
+  "unique_scored_cases": 192,
+  "case_count_by_type": {
+    "landmark_identification": 50,
+    "factual_retrieval": 50,
+    "cross_view_matching": 50,
+    "temporal_comparison": 42
+  },
+  "rows": 960,
+  "unique_mei_adjudications": 310,
+  "excluded_pair_cases": 5,
+  "changed_policy_rows_vs_strict": 75,
+  "pair_point_estimates_reproduced": true,
+  "known_new_evaluation_cost_usd": 1.092658,
+  "source_comparison_unchanged": true,
+  "shared_split_cases": 197,
+  "scored_split_cases": {
+    "dev": 109,
+    "heldout": 83
+  }
+}

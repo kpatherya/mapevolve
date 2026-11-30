@@ -1,0 +1,26 @@
+{
+  "key": "GEMMA",
+  "model_id": "google/gemma-3-27b-it",
+  "backend": "openrouter",
+  "status": "ok",
+  "answer": "The capture date, according to the image's metadata, is 2026-09-18. The filename prefix 'IMG_0108' does not establish the capture year; the EXIF data provides that information. The filename only indicates a sequence of images taken by the camera.",
+  "latency_seconds": 3.727,
+  "input_tokens": 578,
+  "output_tokens": 149,
+  "total_tokens": 727,
+  "cost_usd": 0.00010433,
+  "cost_source": "provider_reported",
+  "provider": "openrouter",
+  "finish_reason": "stop",
+  "error": null,
+  "raw_text": "```json\n{\n  \"answer\": \"The capture date, according to the image's metadata, is 2026-09-18. The filename prefix 'IMG_0108' does not establish the capture year; the EXIF data provides that information. The filename only indicates a sequence of images taken by the camera.\",\n  \"evidence\": [\n    \"EXIF DateTimeOriginal=2026:09:18 13:01:51\",\n    \"Original asset filename: IMG_0108.jpeg\"\n  ],\n  \"cannot_determine\": [],\n  \"confidence\": 1.0\n}\n```",
+  "structured": {
+    "answer": "The capture date, according to the image's metadata, is 2026-09-18. The filename prefix 'IMG_0108' does not establish the capture year; the EXIF data provides that information. The filename only indicates a sequence of images taken by the camera.",
+    "evidence": [
+      "EXIF DateTimeOriginal=2026:09:18 13:01:51",
+      "Original asset filename: IMG_0108.jpeg"
+    ],
+    "cannot_determine": [],
+    "confidence": 1.0
+  }
+}

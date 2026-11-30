@@ -1,0 +1,45 @@
+{
+  "cache_key": "6b591787a41c0f0918366c12da9ea366de52919745d9065b58a78ba63f292c13",
+  "form": {
+    "answered": true,
+    "point_matches": [
+      false
+    ],
+    "contradicts_requested_fact": true,
+    "reason": "The response identifies the building as 'Buchanan Tower at Virginia Tech' rather than Tech Tower (Evans Administration Building), which conflicts with the reference."
+  },
+  "outcome": {
+    "status": "answered",
+    "answered": true,
+    "correct": false
+  },
+  "cost_usd": 0.003624,
+  "usage": {
+    "input_tokens": 1342,
+    "output_tokens": 94,
+    "total_tokens": 1436,
+    "input_token_details": {
+      "cache_read": 0,
+      "cache_creation": 0
+    },
+    "output_token_details": {
+      "reasoning": 0
+    }
+  },
+  "response_metadata": {
+    "model_name": "anthropic/claude-sonnet-5.5",
+    "id": "gen-1796028819-mAAOWXB6bZZMkh8IpiQj",
+    "created": 1796028819,
+    "object": "chat.completion",
+    "finish_reason": "stop",
+    "logprobs": null,
+    "model_provider": "openrouter",
+    "cost": 0.003624,
+    "cost_details": {
+      "upstream_inference_completions_cost": 0.00094,
+      "upstream_inference_prompt_cost": 0.002684,
+      "upstream_inference_cost": 0.003624
+    }
+  },
+  "evaluated_at": "2026-11-30T08:53:39.835308+00:00"
+}

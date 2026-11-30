@@ -1,0 +1,40 @@
+{
+  "finished_at": "2026-11-28T20:39:14.554564+00:00",
+  "elapsed_seconds": 0.9144423329998972,
+  "response": {
+    "content": "{\"score\": 4, \"label\": \"correct\", \"unsupported_claim\": false, \"reason\": \"Accurately identifies 2024 from the EXIF DateTimeOriginal field and explicitly notes the metadata is not independently verified.\", \"unsupported_points\": []}",
+    "additional_kwargs": {},
+    "response_metadata": {
+      "model_name": "openai/gpt-5.1",
+      "id": "gen-1795898353-b43qFCCK6dO8QIPZXb5E",
+      "created": 1795898353,
+      "object": "chat.completion",
+      "finish_reason": "stop",
+      "logprobs": null,
+      "model_provider": "openrouter",
+      "cost": 0.00110625,
+      "cost_details": {
+        "upstream_inference_completions_cost": 0.00063,
+        "upstream_inference_prompt_cost": 0.00047625,
+        "upstream_inference_cost": 0.00110625
+      }
+    },
+    "type": "ai",
+    "name": null,
+    "id": "lc_run--01a223e2-27ea-714b-b73e-7fb0ed2aed2f-0",
+    "tool_calls": [],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+      "input_tokens": 381,
+      "output_tokens": 63,
+      "total_tokens": 444,
+      "input_token_details": {
+        "cache_read": 0,
+        "cache_creation": 0
+      },
+      "output_token_details": {
+        "reasoning": 0
+      }
+    }
+  }
+}

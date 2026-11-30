@@ -1,0 +1,12 @@
+{
+  "risk": 0.17,
+  "source": "jev_answer_check",
+  "signals": {
+    "unsupported_visual_claim": 0.08,
+    "unsupported_fact": 0.17,
+    "answers_question": 0.94,
+    "request_id": "req_01a223e235677706914c23c6bb61272a"
+  },
+  "error": null,
+  "wall_seconds": 0.2959405840083491
+}

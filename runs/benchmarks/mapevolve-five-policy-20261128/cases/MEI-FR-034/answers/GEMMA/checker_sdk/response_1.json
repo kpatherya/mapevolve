@@ -1,0 +1,27 @@
+{
+  "finished_at": "2026-11-28T20:39:06.833280+00:00",
+  "elapsed_seconds": 0.28956874999857973,
+  "response": {
+    "model": "jev-1.14.0",
+    "answers": {
+      "unsupported_visual_claim": {
+        "type": "noul",
+        "noul": 0.1
+      },
+      "unsupported_fact": {
+        "type": "noul",
+        "noul": 0.21
+      },
+      "answers_question": {
+        "type": "noul",
+        "noul": 0.98
+      }
+    },
+    "usage": {
+      "input_tokens": 2077,
+      "output_tokens": 56,
+      "total_tokens": 2133
+    },
+    "request_id": "req_01a223e20d0f7b56b563e0774de4dc14"
+  }
+}

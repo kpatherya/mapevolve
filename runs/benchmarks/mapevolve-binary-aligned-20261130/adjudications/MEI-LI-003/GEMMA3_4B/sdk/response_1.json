@@ -1,0 +1,40 @@
+{
+  "finished_at": "2026-11-30T08:53:08.084851+00:00",
+  "elapsed_seconds": 0.9287633340027242,
+  "response": {
+    "content": "{\"answered\": false, \"point_matches\": [false], \"contradicts_requested_fact\": false, \"reason\": \"The response only describes the building and says it cannot determine the full name; it mentions signage 'GOWAN' but never identifies Clough Commons.\"}",
+    "additional_kwargs": {},
+    "response_metadata": {
+      "model_name": "anthropic/claude-sonnet-5.5",
+      "id": "gen-1796028787-o5uX4EHlllGtcrckxvfk",
+      "created": 1796028787,
+      "object": "chat.completion",
+      "finish_reason": "stop",
+      "logprobs": null,
+      "model_provider": "openrouter",
+      "cost": 0.003422,
+      "cost_details": {
+        "upstream_inference_completions_cost": 0.00083,
+        "upstream_inference_prompt_cost": 0.002592,
+        "upstream_inference_cost": 0.003422
+      }
+    },
+    "type": "ai",
+    "name": null,
+    "id": "lc_run--01a22ba8-69d4-77e1-9463-b7a722379b87-0",
+    "tool_calls": [],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+      "input_tokens": 1296,
+      "output_tokens": 83,
+      "total_tokens": 1379,
+      "input_token_details": {
+        "cache_read": 0,
+        "cache_creation": 0
+      },
+      "output_token_details": {
+        "reasoning": 0
+      }
+    }
+  }
+}

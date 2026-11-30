@@ -1,0 +1,22 @@
+{
+  "score": 1.0,
+  "label": "incorrect",
+  "unsupported_claim": false,
+  "reason": "Answer fails to identify the Scheller College of Business and incorrectly concludes the college cannot be determined, though it is answerable from the image per the reference.",
+  "unsupported_points": [],
+  "judge_model": "openai/gpt-5.1",
+  "usage": {
+    "input_tokens": 411,
+    "output_tokens": 69,
+    "total_tokens": 480,
+    "input_token_details": {
+      "cache_read": 0,
+      "cache_creation": 0
+    },
+    "output_token_details": {
+      "reasoning": 0
+    }
+  },
+  "cost_usd": 0.00120375,
+  "cost_source": "provider_reported"
+}

@@ -1,0 +1,1366 @@
+[
+  {
+    "case_id": "TC-P-M1",
+    "query_type": "temporal_comparison",
+    "split": "heldout",
+    "in_metrics": false,
+    "expected_behavior": "answer",
+    "same_building": "yes",
+    "changed": "yes",
+    "policy": "jev_economy",
+    "model": "NEMOTRON_VL",
+    "action": "answer",
+    "attempts": "NEMOTRON_VL",
+    "status": "answered",
+    "pred_same": "True",
+    "pred_changed": "True",
+    "correct": true,
+    "cost_usd": 0.001322,
+    "cost_estimated": false,
+    "latency_s": 5.464,
+    "form": {
+      "same_place": "not_stated",
+      "changed": "yes"
+    },
+    "answered": true,
+    "dataset": "pairs",
+    "label": "Cheap · Jev Economy",
+    "difficulty": "moderate",
+    "question": "What changed between these two images?",
+    "answer": "The primary structural change is that the stairs were painted with rainbow-colored stripes (red, orange, yellow, green, blue, purple) in the second image, whereas they were plain concrete in the first. The second image is also a tighter, cropped framing of the entrance, excluding most of the upper glass facade visible in the first. All other differences are temporary or environmental: the second image shows winter conditions with snow, bare tree branches, and a person shoveling, while the first shows summer with green foliage, blue sky, and pedestrians.",
+    "answer_details": {
+      "answer": "The primary structural change is that the stairs were painted with rainbow-colored stripes (red, orange, yellow, green, blue, purple) in the second image, whereas they were plain concrete in the first. The second image is also a tighter, cropped framing of the entrance, excluding most of the upper glass facade visible in the first. All other differences are temporary or environmental: the second image shows winter conditions with snow, bare tree branches, and a person shoveling, while the first shows summer with green foliage, blue sky, and pedestrians.",
+      "evidence": [
+        "Image A shows plain concrete stairs; Image B shows stairs painted in rainbow stripes.",
+        "Image A displays the full glass facade and sky; Image B is cropped to the entrance level with only the top edge of glass visible.",
+        "Image A has green trees and people walking; Image B has snow cover, bare branches, and a person shoveling snow."
+      ],
+      "cannot_determine": []
+    },
+    "reference": {
+      "same_building": "yes",
+      "changed": "yes",
+      "true_change": "Klaus front stairs painted in rainbow colours",
+      "rationale": "Pilot GT-M1 (human reference). Deliberate change."
+    },
+    "label_review": "human_label",
+    "images": [
+      "Pilot_Pairs/M1_A.jpg",
+      "Pilot_Pairs/M1_B.jpg"
+    ],
+    "source_url": "https://github.com/kpatherya/mapevolve/tree/eaa16aaa86ae4c867adc343863fa08c35ae55711/policy_benchmark/results/per_case.csv"
+  },
+  {
+    "case_id": "TC-P-M1",
+    "query_type": "temporal_comparison",
+    "split": "heldout",
+    "in_metrics": false,
+    "expected_behavior": "answer",
+    "same_building": "yes",
+    "changed": "yes",
+    "policy": "jev_balanced",
+    "model": "GEMMA",
+    "action": "answer",
+    "attempts": "GEMMA",
+    "status": "answered",
+    "pred_same": "True",
+    "pred_changed": "True",
+    "correct": true,
+    "cost_usd": 0.00013,
+    "cost_estimated": false,
+    "latency_s": 30.246,
+    "form": {
+      "same_place": "not_stated",
+      "changed": "yes"
+    },
+    "answered": true,
+    "dataset": "pairs",
+    "label": "Adaptive · Jev Balanced",
+    "difficulty": "moderate",
+    "question": "What changed between these two images?",
+    "answer": "The most prominent change is the presence of snow covering the stairs and surrounding landscape in Image B. Additionally, the stairs in Image B are painted with a rainbow pattern, which is absent in Image A. The foliage differs between the images, with Image A showing full green trees and Image B showing bare or snow-covered branches. Finally, there are people present in Image A, while Image B features a person clearing snow.",
+    "answer_details": {
+      "answer": "The most prominent change is the presence of snow covering the stairs and surrounding landscape in Image B. Additionally, the stairs in Image B are painted with a rainbow pattern, which is absent in Image A. The foliage differs between the images, with Image A showing full green trees and Image B showing bare or snow-covered branches. Finally, there are people present in Image A, while Image B features a person clearing snow.",
+      "evidence": [
+        "Snow on stairs and ground in Image B",
+        "Rainbow paint on stairs in Image B",
+        "Full green foliage in Image A vs. bare branches in Image B",
+        "Presence of people in Image A vs. one person in Image B"
+      ],
+      "cannot_determine": [
+        "The time elapsed between the images",
+        "The reason for the rainbow paint",
+        "Whether any structural changes to the building occurred"
+      ]
+    },
+    "reference": {
+      "same_building": "yes",
+      "changed": "yes",
+      "true_change": "Klaus front stairs painted in rainbow colours",
+      "rationale": "Pilot GT-M1 (human reference). Deliberate change."
+    },
+    "label_review": "human_label",
+    "images": [
+      "Pilot_Pairs/M1_A.jpg",
+      "Pilot_Pairs/M1_B.jpg"
+    ],
+    "source_url": "https://github.com/kpatherya/mapevolve/tree/eaa16aaa86ae4c867adc343863fa08c35ae55711/policy_benchmark/results/per_case.csv"
+  },
+  {
+    "case_id": "TC-P-M1",
+    "query_type": "temporal_comparison",
+    "split": "heldout",
+    "in_metrics": false,
+    "expected_behavior": "answer",
+    "same_building": "yes",
+    "changed": "yes",
+    "policy": "jev_accuracy",
+    "model": "OPENAI_FRONTIER_VISION",
+    "action": "answer",
+    "attempts": "OPENAI_FRONTIER_VISION",
+    "status": "answered",
+    "pred_same": "True",
+    "pred_changed": "True",
+    "correct": true,
+    "cost_usd": 0.004654,
+    "cost_estimated": true,
+    "latency_s": 4.709,
+    "form": {
+      "same_place": "yes",
+      "changed": "yes"
+    },
+    "answered": true,
+    "dataset": "pairs",
+    "label": "Best · Jev Accuracy",
+    "difficulty": "moderate",
+    "question": "What changed between these two images?",
+    "answer": "The building structure and entrance canopy appear unchanged between the two images. A persistent physical change is that the staircase has been painted in rainbow colors in Image B, whereas it is a plain neutral color in Image A. Temporary or environmental differences include the presence of snow and a person shoveling in Image B versus clear weather and multiple pedestrians in Image A, as well as different vegetation appearance due to season and a closer framing in Image B. No other structural modifications to the building or railings are evident from these views.",
+    "answer_details": {
+      "answer": "The building structure and entrance canopy appear unchanged between the two images. A persistent physical change is that the staircase has been painted in rainbow colors in Image B, whereas it is a plain neutral color in Image A. Temporary or environmental differences include the presence of snow and a person shoveling in Image B versus clear weather and multiple pedestrians in Image A, as well as different vegetation appearance due to season and a closer framing in Image B. No other structural modifications to the building or railings are evident from these views.",
+      "evidence": [
+        "Image A shows plain, unpainted steps leading up to the entrance.",
+        "Image B shows the same steps painted in horizontal rainbow stripes.",
+        "The building sign 'KLAUS ADVANCED COMPUTING BUILDING' and supporting columns look identical in both images.",
+        "Image B has snow covering parts of the steps and a person shoveling, while Image A shows dry steps and leafy trees."
+      ],
+      "cannot_determine": [
+        "Whether any internal or non-visible structural changes to the building occurred.",
+        "Exact timing or reason for the staircase being painted."
+      ]
+    },
+    "reference": {
+      "same_building": "yes",
+      "changed": "yes",
+      "true_change": "Klaus front stairs painted in rainbow colours",
+      "rationale": "Pilot GT-M1 (human reference). Deliberate change."
+    },
+    "label_review": "human_label",
+    "images": [
+      "Pilot_Pairs/M1_A.jpg",
+      "Pilot_Pairs/M1_B.jpg"
+    ],
+    "source_url": "https://github.com/kpatherya/mapevolve/tree/eaa16aaa86ae4c867adc343863fa08c35ae55711/policy_benchmark/results/per_case.csv"
+  },
+  {
+    "case_id": "TC-P-M1",
+    "query_type": "temporal_comparison",
+    "split": "heldout",
+    "in_metrics": false,
+    "expected_behavior": "answer",
+    "same_building": "yes",
+    "changed": "yes",
+    "policy": "cheap_only",
+    "model": "GEMMA3_4B",
+    "action": "",
+    "attempts": "GEMMA3_4B",
+    "status": "answered",
+    "pred_same": "True",
+    "pred_changed": "True",
+    "correct": true,
+    "cost_usd": 9.1e-05,
+    "cost_estimated": false,
+    "latency_s": 14.336,
+    "form": {
+      "same_place": "yes",
+      "changed": "yes"
+    },
+    "answered": true,
+    "dataset": "pairs",
+    "label": "Cheapest overall · Gemma 3 4B",
+    "difficulty": "moderate",
+    "question": "What changed between these two images?",
+    "answer": "The most notable change between the two images is the presence of snow on the steps of the building in Image B. Image A shows the steps clear of snow and with people walking on them. Image B also shows a rainbow design painted on the steps, which is not visible in Image A. The building itself appears unchanged, with the signage and architectural features consistent between the two views.",
+    "answer_details": {
+      "answer": "The most notable change between the two images is the presence of snow on the steps of the building in Image B. Image A shows the steps clear of snow and with people walking on them. Image B also shows a rainbow design painted on the steps, which is not visible in Image A. The building itself appears unchanged, with the signage and architectural features consistent between the two views.",
+      "evidence": [
+        "The steps are covered in snow in Image B.",
+        "A rainbow design is painted on the steps in Image B.",
+        "The building signage ‘KLAUS ADVANCED COMPUTING BUILDING’ is present in both images.",
+        "The architectural style and general appearance of the building are consistent between the two images."
+      ],
+      "cannot_determine": [
+        "The exact date of each image.",
+        "The reason for the snow accumulation."
+      ]
+    },
+    "reference": {
+      "same_building": "yes",
+      "changed": "yes",
+      "true_change": "Klaus front stairs painted in rainbow colours",
+      "rationale": "Pilot GT-M1 (human reference). Deliberate change."
+    },
+    "label_review": "human_label",
+    "images": [
+      "Pilot_Pairs/M1_A.jpg",
+      "Pilot_Pairs/M1_B.jpg"
+    ],
+    "source_url": "https://github.com/kpatherya/mapevolve/tree/eaa16aaa86ae4c867adc343863fa08c35ae55711/policy_benchmark/results/per_case.csv"
+  },
+  {
+    "case_id": "TC-P-M1",
+    "query_type": "temporal_comparison",
+    "split": "heldout",
+    "in_metrics": false,
+    "expected_behavior": "answer",
+    "same_building": "yes",
+    "changed": "yes",
+    "policy": "best_single",
+    "model": "OPENAI_FRONTIER_VISION",
+    "action": "",
+    "attempts": "OPENAI_FRONTIER_VISION",
+    "status": "answered",
+    "pred_same": "True",
+    "pred_changed": "True",
+    "correct": true,
+    "cost_usd": 0.004654,
+    "cost_estimated": true,
+    "latency_s": 4.263,
+    "form": {
+      "same_place": "yes",
+      "changed": "yes"
+    },
+    "answered": true,
+    "dataset": "pairs",
+    "label": "Best overall · GPT-5.1",
+    "difficulty": "moderate",
+    "question": "What changed between these two images?",
+    "answer": "The building structure and entrance canopy appear unchanged between the two images. A persistent physical change is that the staircase has been painted in rainbow colors in Image B, whereas it is a plain neutral color in Image A. Temporary or environmental differences include the presence of snow and a person shoveling in Image B versus clear weather and multiple pedestrians in Image A, as well as different vegetation appearance due to season and a closer framing in Image B. No other structural modifications to the building or railings are evident from these views.",
+    "answer_details": {
+      "answer": "The building structure and entrance canopy appear unchanged between the two images. A persistent physical change is that the staircase has been painted in rainbow colors in Image B, whereas it is a plain neutral color in Image A. Temporary or environmental differences include the presence of snow and a person shoveling in Image B versus clear weather and multiple pedestrians in Image A, as well as different vegetation appearance due to season and a closer framing in Image B. No other structural modifications to the building or railings are evident from these views.",
+      "evidence": [
+        "Image A shows plain, unpainted steps leading up to the entrance.",
+        "Image B shows the same steps painted in horizontal rainbow stripes.",
+        "The building sign 'KLAUS ADVANCED COMPUTING BUILDING' and supporting columns look identical in both images.",
+        "Image B has snow covering parts of the steps and a person shoveling, while Image A shows dry steps and leafy trees."
+      ],
+      "cannot_determine": [
+        "Whether any internal or non-visible structural changes to the building occurred.",
+        "Exact timing or reason for the staircase being painted."
+      ]
+    },
+    "reference": {
+      "same_building": "yes",
+      "changed": "yes",
+      "true_change": "Klaus front stairs painted in rainbow colours",
+      "rationale": "Pilot GT-M1 (human reference). Deliberate change."
+    },
+    "label_review": "human_label",
+    "images": [
+      "Pilot_Pairs/M1_A.jpg",
+      "Pilot_Pairs/M1_B.jpg"
+    ],
+    "source_url": "https://github.com/kpatherya/mapevolve/tree/eaa16aaa86ae4c867adc343863fa08c35ae55711/policy_benchmark/results/per_case.csv"
+  },
+  {
+    "case_id": "TC-P-M2",
+    "query_type": "temporal_comparison",
+    "split": "dev",
+    "in_metrics": false,
+    "expected_behavior": "answer",
+    "same_building": "yes",
+    "changed": "no",
+    "policy": "jev_economy",
+    "model": "GEMMA",
+    "action": "answer",
+    "attempts": "GEMMA",
+    "status": "answered",
+    "pred_same": "True",
+    "pred_changed": "False",
+    "correct": true,
+    "cost_usd": 9.6e-05,
+    "cost_estimated": false,
+    "latency_s": 8.227,
+    "form": {
+      "same_place": "not_stated",
+      "changed": "no"
+    },
+    "answered": true,
+    "dataset": "pairs",
+    "label": "Cheap · Jev Economy",
+    "difficulty": "moderate",
+    "question": "What changed between these two images?",
+    "answer": "The most significant change is the presence of a large group of people gathered around the base of the monument in Image B, which are absent in Image A. The fountain is operating in Image A, with water actively spraying, while it is turned off in Image B. The trees in the background appear to have less foliage in Image B, suggesting a different season or time of year. ",
+    "answer_details": {
+      "answer": "The most significant change is the presence of a large group of people gathered around the base of the monument in Image B, which are absent in Image A. The fountain is operating in Image A, with water actively spraying, while it is turned off in Image B. The trees in the background appear to have less foliage in Image B, suggesting a different season or time of year. ",
+      "evidence": [
+        "Large crowd of people in Image B",
+        "Fountain active in Image A, inactive in Image B",
+        "Difference in foliage density of trees",
+        "Presence of people walking around the monument in Image B"
+      ],
+      "cannot_determine": [
+        "The reason for the gathering of people",
+        "The exact time difference between the images",
+        "Whether any structural modifications were made to the monument itself"
+      ]
+    },
+    "reference": {
+      "same_building": "yes",
+      "changed": "no",
+      "true_change": "",
+      "rationale": "Pilot GT-M2 (human reference): no structural change to Campanile or fountain."
+    },
+    "label_review": "human_label",
+    "images": [
+      "Pilot_Pairs/M2_A.jpg",
+      "Pilot_Pairs/M2_B.jpg"
+    ],
+    "source_url": "https://github.com/kpatherya/mapevolve/tree/eaa16aaa86ae4c867adc343863fa08c35ae55711/policy_benchmark/results/per_case.csv"
+  },
+  {
+    "case_id": "TC-P-M2",
+    "query_type": "temporal_comparison",
+    "split": "dev",
+    "in_metrics": false,
+    "expected_behavior": "answer",
+    "same_building": "yes",
+    "changed": "no",
+    "policy": "jev_balanced",
+    "model": "GEMMA",
+    "action": "answer",
+    "attempts": "GEMMA",
+    "status": "answered",
+    "pred_same": "True",
+    "pred_changed": "False",
+    "correct": true,
+    "cost_usd": 9.6e-05,
+    "cost_estimated": false,
+    "latency_s": 8.227,
+    "form": {
+      "same_place": "not_stated",
+      "changed": "no"
+    },
+    "answered": true,
+    "dataset": "pairs",
+    "label": "Adaptive · Jev Balanced",
+    "difficulty": "moderate",
+    "question": "What changed between these two images?",
+    "answer": "The most significant change is the presence of a large group of people gathered around the base of the monument in Image B, which are absent in Image A. The fountain is operating in Image A, with water actively spraying, while it is turned off in Image B. The trees in the background appear to have less foliage in Image B, suggesting a different season or time of year. ",
+    "answer_details": {
+      "answer": "The most significant change is the presence of a large group of people gathered around the base of the monument in Image B, which are absent in Image A. The fountain is operating in Image A, with water actively spraying, while it is turned off in Image B. The trees in the background appear to have less foliage in Image B, suggesting a different season or time of year. ",
+      "evidence": [
+        "Large crowd of people in Image B",
+        "Fountain active in Image A, inactive in Image B",
+        "Difference in foliage density of trees",
+        "Presence of people walking around the monument in Image B"
+      ],
+      "cannot_determine": [
+        "The reason for the gathering of people",
+        "The exact time difference between the images",
+        "Whether any structural modifications were made to the monument itself"
+      ]
+    },
+    "reference": {
+      "same_building": "yes",
+      "changed": "no",
+      "true_change": "",
+      "rationale": "Pilot GT-M2 (human reference): no structural change to Campanile or fountain."
+    },
+    "label_review": "human_label",
+    "images": [
+      "Pilot_Pairs/M2_A.jpg",
+      "Pilot_Pairs/M2_B.jpg"
+    ],
+    "source_url": "https://github.com/kpatherya/mapevolve/tree/eaa16aaa86ae4c867adc343863fa08c35ae55711/policy_benchmark/results/per_case.csv"
+  },
+  {
+    "case_id": "TC-P-M2",
+    "query_type": "temporal_comparison",
+    "split": "dev",
+    "in_metrics": false,
+    "expected_behavior": "answer",
+    "same_building": "yes",
+    "changed": "no",
+    "policy": "jev_accuracy",
+    "model": "OPENAI_FRONTIER_VISION",
+    "action": "answer",
+    "attempts": "OPENAI_FRONTIER_VISION",
+    "status": "answered",
+    "pred_same": "True",
+    "pred_changed": "False",
+    "correct": true,
+    "cost_usd": 0.004144,
+    "cost_estimated": true,
+    "latency_s": 4.807,
+    "form": {
+      "same_place": "not_stated",
+      "changed": "no"
+    },
+    "answered": true,
+    "dataset": "pairs",
+    "label": "Best · Jev Accuracy",
+    "difficulty": "moderate",
+    "question": "What changed between these two images?",
+    "answer": "There is no clear permanent structural change to the monument, fountain basin, or surrounding buildings between the two images. The main difference is that in Image A the fountain is filled with water and operating with multiple jets, while in Image B the basin is empty and dry. Image B also shows a large crowd of people around the fountain, whereas Image A has no visible crowd. Vegetation and lighting differ slightly, but the built environment appears the same.",
+    "answer_details": {
+      "answer": "There is no clear permanent structural change to the monument, fountain basin, or surrounding buildings between the two images. The main difference is that in Image A the fountain is filled with water and operating with multiple jets, while in Image B the basin is empty and dry. Image B also shows a large crowd of people around the fountain, whereas Image A has no visible crowd. Vegetation and lighting differ slightly, but the built environment appears the same.",
+      "evidence": [
+        "Image A shows water in the circular basin with several active water jets; Image B shows a dry, dark basin surface with no water.",
+        "The tall central spire and circular white fountain structure appear identical in both images.",
+        "Image B contains many people gathered around the fountain; Image A shows an empty plaza.",
+        "The multi-story glass-and-brick building in the background looks the same in both images."
+      ],
+      "cannot_determine": [
+        "Any long-term modifications to materials or internal systems of the fountain or buildings that are not externally visible."
+      ]
+    },
+    "reference": {
+      "same_building": "yes",
+      "changed": "no",
+      "true_change": "",
+      "rationale": "Pilot GT-M2 (human reference): no structural change to Campanile or fountain."
+    },
+    "label_review": "human_label",
+    "images": [
+      "Pilot_Pairs/M2_A.jpg",
+      "Pilot_Pairs/M2_B.jpg"
+    ],
+    "source_url": "https://github.com/kpatherya/mapevolve/tree/eaa16aaa86ae4c867adc343863fa08c35ae55711/policy_benchmark/results/per_case.csv"
+  },
+  {
+    "case_id": "TC-P-M2",
+    "query_type": "temporal_comparison",
+    "split": "dev",
+    "in_metrics": false,
+    "expected_behavior": "answer",
+    "same_building": "yes",
+    "changed": "no",
+    "policy": "cheap_only",
+    "model": "GEMMA3_4B",
+    "action": "",
+    "attempts": "GEMMA3_4B",
+    "status": "answered",
+    "pred_same": "True",
+    "pred_changed": "True",
+    "correct": false,
+    "cost_usd": 9e-05,
+    "cost_estimated": false,
+    "latency_s": 14.111,
+    "form": {
+      "same_place": "not_stated",
+      "changed": "yes"
+    },
+    "answered": true,
+    "dataset": "pairs",
+    "label": "Cheapest overall · Gemma 3 4B",
+    "difficulty": "moderate",
+    "question": "What changed between these two images?",
+    "answer": "Comparing the two images, there appears to be a significant increase in the number of people present at the fountain in Image B. The surrounding landscaping also shows some changes, with new plantings visible in the foreground. The fountain’s base appears to have been resurfaced, and the area around the fountain has been re-paved.  There is no apparent change to the central spire of the monument itself.",
+    "answer_details": {
+      "answer": "Comparing the two images, there appears to be a significant increase in the number of people present at the fountain in Image B. The surrounding landscaping also shows some changes, with new plantings visible in the foreground. The fountain’s base appears to have been resurfaced, and the area around the fountain has been re-paved.  There is no apparent change to the central spire of the monument itself.",
+      "evidence": [
+        "A large crowd of people is visible in Image B.",
+        "New plantings are present in the foreground of Image B.",
+        "The fountain’s base appears to be a different color in Image B.",
+        "The paving around the fountain has been replaced in Image B."
+      ],
+      "cannot_determine": [
+        "The specific reason for the changes to the fountain's base and surrounding area."
+      ]
+    },
+    "reference": {
+      "same_building": "yes",
+      "changed": "no",
+      "true_change": "",
+      "rationale": "Pilot GT-M2 (human reference): no structural change to Campanile or fountain."
+    },
+    "label_review": "human_label",
+    "images": [
+      "Pilot_Pairs/M2_A.jpg",
+      "Pilot_Pairs/M2_B.jpg"
+    ],
+    "source_url": "https://github.com/kpatherya/mapevolve/tree/eaa16aaa86ae4c867adc343863fa08c35ae55711/policy_benchmark/results/per_case.csv"
+  },
+  {
+    "case_id": "TC-P-M2",
+    "query_type": "temporal_comparison",
+    "split": "dev",
+    "in_metrics": false,
+    "expected_behavior": "answer",
+    "same_building": "yes",
+    "changed": "no",
+    "policy": "best_single",
+    "model": "OPENAI_FRONTIER_VISION",
+    "action": "",
+    "attempts": "OPENAI_FRONTIER_VISION",
+    "status": "answered",
+    "pred_same": "True",
+    "pred_changed": "False",
+    "correct": true,
+    "cost_usd": 0.004144,
+    "cost_estimated": true,
+    "latency_s": 4.397,
+    "form": {
+      "same_place": "not_stated",
+      "changed": "no"
+    },
+    "answered": true,
+    "dataset": "pairs",
+    "label": "Best overall · GPT-5.1",
+    "difficulty": "moderate",
+    "question": "What changed between these two images?",
+    "answer": "There is no clear permanent structural change to the monument, fountain basin, or surrounding buildings between the two images. The main difference is that in Image A the fountain is filled with water and operating with multiple jets, while in Image B the basin is empty and dry. Image B also shows a large crowd of people around the fountain, whereas Image A has no visible crowd. Vegetation and lighting differ slightly, but the built environment appears the same.",
+    "answer_details": {
+      "answer": "There is no clear permanent structural change to the monument, fountain basin, or surrounding buildings between the two images. The main difference is that in Image A the fountain is filled with water and operating with multiple jets, while in Image B the basin is empty and dry. Image B also shows a large crowd of people around the fountain, whereas Image A has no visible crowd. Vegetation and lighting differ slightly, but the built environment appears the same.",
+      "evidence": [
+        "Image A shows water in the circular basin with several active water jets; Image B shows a dry, dark basin surface with no water.",
+        "The tall central spire and circular white fountain structure appear identical in both images.",
+        "Image B contains many people gathered around the fountain; Image A shows an empty plaza.",
+        "The multi-story glass-and-brick building in the background looks the same in both images."
+      ],
+      "cannot_determine": [
+        "Any long-term modifications to materials or internal systems of the fountain or buildings that are not externally visible."
+      ]
+    },
+    "reference": {
+      "same_building": "yes",
+      "changed": "no",
+      "true_change": "",
+      "rationale": "Pilot GT-M2 (human reference): no structural change to Campanile or fountain."
+    },
+    "label_review": "human_label",
+    "images": [
+      "Pilot_Pairs/M2_A.jpg",
+      "Pilot_Pairs/M2_B.jpg"
+    ],
+    "source_url": "https://github.com/kpatherya/mapevolve/tree/eaa16aaa86ae4c867adc343863fa08c35ae55711/policy_benchmark/results/per_case.csv"
+  },
+  {
+    "case_id": "TC-P-H1",
+    "query_type": "temporal_comparison",
+    "split": "dev",
+    "in_metrics": false,
+    "expected_behavior": "answer",
+    "same_building": "yes",
+    "changed": "yes",
+    "policy": "jev_economy",
+    "model": "OPENAI_FRONTIER_VISION",
+    "action": "answer",
+    "attempts": "OPENAI_FRONTIER_VISION",
+    "status": "answered",
+    "pred_same": "True",
+    "pred_changed": "True",
+    "correct": true,
+    "cost_usd": 0.004604,
+    "cost_estimated": true,
+    "latency_s": 4.785,
+    "form": {
+      "same_place": "yes",
+      "changed": "yes"
+    },
+    "answered": true,
+    "dataset": "pairs",
+    "label": "Cheap · Jev Economy",
+    "difficulty": "hard",
+    "question": "What changed between these two images?",
+    "answer": "The main building and the smaller columned structure to its right appear structurally the same in both images, with no obvious additions or removals to their forms. A tall cylindrical smokestack or chimney is visible behind the right-hand building in Image B that is not apparent in Image A, suggesting a later structural addition or something previously out of frame. The landscaping and grounds have changed: Image B shows paved walkways, flower beds, benches, and more developed vegetation where Image A shows a simpler, more open slope. Temporary or environmental differences include color vs. sepia tone, clearer image quality, different tree growth, and the presence of people in Image B.",
+    "answer_details": {
+      "answer": "The main building and the smaller columned structure to its right appear structurally the same in both images, with no obvious additions or removals to their forms. A tall cylindrical smokestack or chimney is visible behind the right-hand building in Image B that is not apparent in Image A, suggesting a later structural addition or something previously out of frame. The landscaping and grounds have changed: Image B shows paved walkways, flower beds, benches, and more developed vegetation where Image A shows a simpler, more open slope. Temporary or environmental differences include color vs. sepia tone, clearer image quality, different tree growth, and the presence of people in Image B.",
+      "evidence": [
+        "Main central tower and roofline match between images, indicating no major change to the primary building",
+        "Columned entrance building on the right appears in both images with similar proportions",
+        "Tall brick smokestack behind the right-hand building is visible only in Image B",
+        "Image B shows paved paths, flower beds, benches, and more mature landscaping not visible in Image A"
+      ],
+      "cannot_determine": [
+        "Whether the smokestack existed in Image A but was obscured or outside the frame",
+        "Any interior or non-visible structural changes to the buildings"
+      ]
+    },
+    "reference": {
+      "same_building": "yes",
+      "changed": "yes",
+      "true_change": "Surroundings of Tech Tower changed: landscaping and paths differ; some surrounding structures gone, newer ones present",
+      "rationale": "Pilot GT-H1 (human reference). Order swapped so A = 1918."
+    },
+    "label_review": "human_label",
+    "images": [
+      "Pilot_Pairs/H1_B.jpg",
+      "Pilot_Pairs/H1_A.jpg"
+    ],
+    "source_url": "https://github.com/kpatherya/mapevolve/tree/eaa16aaa86ae4c867adc343863fa08c35ae55711/policy_benchmark/results/per_case.csv"
+  },
+  {
+    "case_id": "TC-P-H1",
+    "query_type": "temporal_comparison",
+    "split": "dev",
+    "in_metrics": false,
+    "expected_behavior": "answer",
+    "same_building": "yes",
+    "changed": "yes",
+    "policy": "jev_balanced",
+    "model": "GEMMA4_31B",
+    "action": "answer",
+    "attempts": "GEMMA4_31B",
+    "status": "answered",
+    "pred_same": "True",
+    "pred_changed": "True",
+    "correct": true,
+    "cost_usd": 0.000159,
+    "cost_estimated": false,
+    "latency_s": 3.873,
+    "form": {
+      "same_place": "yes",
+      "changed": "yes"
+    },
+    "answered": true,
+    "dataset": "pairs",
+    "label": "Adaptive · Jev Balanced",
+    "difficulty": "hard",
+    "question": "What changed between these two images?",
+    "answer": "The main building and the smaller structure to the right remain structurally consistent across both images. A tall brick chimney is visible in Image B, which is not present in Image A. Other differences are environmental, including the growth of trees and the presence of people and flowers in Image B.",
+    "answer_details": {
+      "answer": "The main building and the smaller structure to the right remain structurally consistent across both images. A tall brick chimney is visible in Image B, which is not present in Image A. Other differences are environmental, including the growth of trees and the presence of people and flowers in Image B.",
+      "evidence": [
+        "The main building's tower and window patterns are identical in both images",
+        "A tall brick chimney is visible behind the right-hand building in Image B",
+        "Image B shows people and yellow flowers in the foreground",
+        "Image B has larger, more developed trees obscuring more of the building facade"
+      ],
+      "cannot_determine": []
+    },
+    "reference": {
+      "same_building": "yes",
+      "changed": "yes",
+      "true_change": "Surroundings of Tech Tower changed: landscaping and paths differ; some surrounding structures gone, newer ones present",
+      "rationale": "Pilot GT-H1 (human reference). Order swapped so A = 1918."
+    },
+    "label_review": "human_label",
+    "images": [
+      "Pilot_Pairs/H1_B.jpg",
+      "Pilot_Pairs/H1_A.jpg"
+    ],
+    "source_url": "https://github.com/kpatherya/mapevolve/tree/eaa16aaa86ae4c867adc343863fa08c35ae55711/policy_benchmark/results/per_case.csv"
+  },
+  {
+    "case_id": "TC-P-H1",
+    "query_type": "temporal_comparison",
+    "split": "dev",
+    "in_metrics": false,
+    "expected_behavior": "answer",
+    "same_building": "yes",
+    "changed": "yes",
+    "policy": "jev_accuracy",
+    "model": "OPENAI_FRONTIER_VISION",
+    "action": "answer",
+    "attempts": "OPENAI_FRONTIER_VISION",
+    "status": "answered",
+    "pred_same": "True",
+    "pred_changed": "True",
+    "correct": true,
+    "cost_usd": 0.004604,
+    "cost_estimated": true,
+    "latency_s": 4.785,
+    "form": {
+      "same_place": "yes",
+      "changed": "yes"
+    },
+    "answered": true,
+    "dataset": "pairs",
+    "label": "Best · Jev Accuracy",
+    "difficulty": "hard",
+    "question": "What changed between these two images?",
+    "answer": "The main building and the smaller columned structure to its right appear structurally the same in both images, with no obvious additions or removals to their forms. A tall cylindrical smokestack or chimney is visible behind the right-hand building in Image B that is not apparent in Image A, suggesting a later structural addition or something previously out of frame. The landscaping and grounds have changed: Image B shows paved walkways, flower beds, benches, and more developed vegetation where Image A shows a simpler, more open slope. Temporary or environmental differences include color vs. sepia tone, clearer image quality, different tree growth, and the presence of people in Image B.",
+    "answer_details": {
+      "answer": "The main building and the smaller columned structure to its right appear structurally the same in both images, with no obvious additions or removals to their forms. A tall cylindrical smokestack or chimney is visible behind the right-hand building in Image B that is not apparent in Image A, suggesting a later structural addition or something previously out of frame. The landscaping and grounds have changed: Image B shows paved walkways, flower beds, benches, and more developed vegetation where Image A shows a simpler, more open slope. Temporary or environmental differences include color vs. sepia tone, clearer image quality, different tree growth, and the presence of people in Image B.",
+      "evidence": [
+        "Main central tower and roofline match between images, indicating no major change to the primary building",
+        "Columned entrance building on the right appears in both images with similar proportions",
+        "Tall brick smokestack behind the right-hand building is visible only in Image B",
+        "Image B shows paved paths, flower beds, benches, and more mature landscaping not visible in Image A"
+      ],
+      "cannot_determine": [
+        "Whether the smokestack existed in Image A but was obscured or outside the frame",
+        "Any interior or non-visible structural changes to the buildings"
+      ]
+    },
+    "reference": {
+      "same_building": "yes",
+      "changed": "yes",
+      "true_change": "Surroundings of Tech Tower changed: landscaping and paths differ; some surrounding structures gone, newer ones present",
+      "rationale": "Pilot GT-H1 (human reference). Order swapped so A = 1918."
+    },
+    "label_review": "human_label",
+    "images": [
+      "Pilot_Pairs/H1_B.jpg",
+      "Pilot_Pairs/H1_A.jpg"
+    ],
+    "source_url": "https://github.com/kpatherya/mapevolve/tree/eaa16aaa86ae4c867adc343863fa08c35ae55711/policy_benchmark/results/per_case.csv"
+  },
+  {
+    "case_id": "TC-P-H1",
+    "query_type": "temporal_comparison",
+    "split": "dev",
+    "in_metrics": false,
+    "expected_behavior": "answer",
+    "same_building": "yes",
+    "changed": "yes",
+    "policy": "cheap_only",
+    "model": "GEMMA3_4B",
+    "action": "",
+    "attempts": "GEMMA3_4B",
+    "status": "answered",
+    "pred_same": "True",
+    "pred_changed": "False",
+    "correct": false,
+    "cost_usd": 9e-05,
+    "cost_estimated": false,
+    "latency_s": 13.622,
+    "form": {
+      "same_place": "yes",
+      "changed": "no"
+    },
+    "answered": true,
+    "dataset": "pairs",
+    "label": "Cheapest overall · Gemma 3 4B",
+    "difficulty": "hard",
+    "question": "What changed between these two images?",
+    "answer": "Comparing the two images, there are noticeable differences in the surrounding vegetation and the overall lighting conditions. Image A shows bare trees, suggesting winter or early spring, while Image B depicts trees with foliage, indicating a later season, likely spring. The lighting in Image B is brighter and clearer, suggesting a sunny day, whereas Image A appears to have a softer, more muted light.  The building itself appears unchanged in terms of its physical structure.",
+    "answer_details": {
+      "answer": "Comparing the two images, there are noticeable differences in the surrounding vegetation and the overall lighting conditions. Image A shows bare trees, suggesting winter or early spring, while Image B depicts trees with foliage, indicating a later season, likely spring. The lighting in Image B is brighter and clearer, suggesting a sunny day, whereas Image A appears to have a softer, more muted light.  The building itself appears unchanged in terms of its physical structure.",
+      "evidence": [
+        "Bare trees in Image A",
+        "Trees with foliage in Image B",
+        "Bright, clear lighting in Image B",
+        "The building's brick facade and tower remain consistent between the two images"
+      ],
+      "cannot_determine": [
+        "The exact date of the photographs",
+        "Any changes to the building's exterior beyond the vegetation"
+      ]
+    },
+    "reference": {
+      "same_building": "yes",
+      "changed": "yes",
+      "true_change": "Surroundings of Tech Tower changed: landscaping and paths differ; some surrounding structures gone, newer ones present",
+      "rationale": "Pilot GT-H1 (human reference). Order swapped so A = 1918."
+    },
+    "label_review": "human_label",
+    "images": [
+      "Pilot_Pairs/H1_B.jpg",
+      "Pilot_Pairs/H1_A.jpg"
+    ],
+    "source_url": "https://github.com/kpatherya/mapevolve/tree/eaa16aaa86ae4c867adc343863fa08c35ae55711/policy_benchmark/results/per_case.csv"
+  },
+  {
+    "case_id": "TC-P-H1",
+    "query_type": "temporal_comparison",
+    "split": "dev",
+    "in_metrics": false,
+    "expected_behavior": "answer",
+    "same_building": "yes",
+    "changed": "yes",
+    "policy": "best_single",
+    "model": "OPENAI_FRONTIER_VISION",
+    "action": "",
+    "attempts": "OPENAI_FRONTIER_VISION",
+    "status": "answered",
+    "pred_same": "True",
+    "pred_changed": "True",
+    "correct": true,
+    "cost_usd": 0.004604,
+    "cost_estimated": true,
+    "latency_s": 4.496,
+    "form": {
+      "same_place": "yes",
+      "changed": "yes"
+    },
+    "answered": true,
+    "dataset": "pairs",
+    "label": "Best overall · GPT-5.1",
+    "difficulty": "hard",
+    "question": "What changed between these two images?",
+    "answer": "The main building and the smaller columned structure to its right appear structurally the same in both images, with no obvious additions or removals to their forms. A tall cylindrical smokestack or chimney is visible behind the right-hand building in Image B that is not apparent in Image A, suggesting a later structural addition or something previously out of frame. The landscaping and grounds have changed: Image B shows paved walkways, flower beds, benches, and more developed vegetation where Image A shows a simpler, more open slope. Temporary or environmental differences include color vs. sepia tone, clearer image quality, different tree growth, and the presence of people in Image B.",
+    "answer_details": {
+      "answer": "The main building and the smaller columned structure to its right appear structurally the same in both images, with no obvious additions or removals to their forms. A tall cylindrical smokestack or chimney is visible behind the right-hand building in Image B that is not apparent in Image A, suggesting a later structural addition or something previously out of frame. The landscaping and grounds have changed: Image B shows paved walkways, flower beds, benches, and more developed vegetation where Image A shows a simpler, more open slope. Temporary or environmental differences include color vs. sepia tone, clearer image quality, different tree growth, and the presence of people in Image B.",
+      "evidence": [
+        "Main central tower and roofline match between images, indicating no major change to the primary building",
+        "Columned entrance building on the right appears in both images with similar proportions",
+        "Tall brick smokestack behind the right-hand building is visible only in Image B",
+        "Image B shows paved paths, flower beds, benches, and more mature landscaping not visible in Image A"
+      ],
+      "cannot_determine": [
+        "Whether the smokestack existed in Image A but was obscured or outside the frame",
+        "Any interior or non-visible structural changes to the buildings"
+      ]
+    },
+    "reference": {
+      "same_building": "yes",
+      "changed": "yes",
+      "true_change": "Surroundings of Tech Tower changed: landscaping and paths differ; some surrounding structures gone, newer ones present",
+      "rationale": "Pilot GT-H1 (human reference). Order swapped so A = 1918."
+    },
+    "label_review": "human_label",
+    "images": [
+      "Pilot_Pairs/H1_B.jpg",
+      "Pilot_Pairs/H1_A.jpg"
+    ],
+    "source_url": "https://github.com/kpatherya/mapevolve/tree/eaa16aaa86ae4c867adc343863fa08c35ae55711/policy_benchmark/results/per_case.csv"
+  },
+  {
+    "case_id": "TC-P-H2",
+    "query_type": "temporal_comparison",
+    "split": "dev",
+    "in_metrics": false,
+    "expected_behavior": "answer",
+    "same_building": "yes",
+    "changed": "yes",
+    "policy": "jev_economy",
+    "model": "GEMMA",
+    "action": "answer",
+    "attempts": "GEMMA",
+    "status": "answered",
+    "pred_same": "True",
+    "pred_changed": "True",
+    "correct": true,
+    "cost_usd": 0.000167,
+    "cost_estimated": false,
+    "latency_s": 6.608,
+    "form": {
+      "same_place": "yes",
+      "changed": "yes"
+    },
+    "answered": true,
+    "dataset": "pairs",
+    "label": "Cheap · Jev Economy",
+    "difficulty": "hard",
+    "question": "What changed between these two images?",
+    "answer": "The most noticeable change is the addition of a set of stairs leading to the main entrance in Image B, which were not present in Image A. The windows in the building have also been altered; Image A shows large, undivided panes, while Image B displays windows divided into smaller panes. The vegetation around the building appears fuller and more mature in Image B, suggesting a difference in season or time elapsed. Otherwise, the core structure of the building remains consistent between the two images.",
+    "answer_details": {
+      "answer": "The most noticeable change is the addition of a set of stairs leading to the main entrance in Image B, which were not present in Image A. The windows in the building have also been altered; Image A shows large, undivided panes, while Image B displays windows divided into smaller panes. The vegetation around the building appears fuller and more mature in Image B, suggesting a difference in season or time elapsed. Otherwise, the core structure of the building remains consistent between the two images.",
+      "evidence": [
+        "Presence of stairs in Image B, absent in Image A.",
+        "Window pane configuration differs between Image A and Image B.",
+        "Vegetation density is greater in Image B.",
+        "The building's overall structure and facade are consistent in both images."
+      ],
+      "cannot_determine": [
+        "The exact time elapsed between the images.",
+        "Whether the window changes are renovations or original design.",
+        "The reason for the stair addition."
+      ]
+    },
+    "reference": {
+      "same_building": "yes",
+      "changed": "yes",
+      "true_change": "Carnegie Building restored: windows and doors changed, masonry cleaned",
+      "rationale": "Pilot GT-H2 (human reference). Order swapped so A = older (PLEASE CONFIRM H2_2 is the older photo)."
+    },
+    "label_review": "human_label",
+    "images": [
+      "Pilot_Pairs/H2_B.jpg",
+      "Pilot_Pairs/H2_A.jpg"
+    ],
+    "source_url": "https://github.com/kpatherya/mapevolve/tree/eaa16aaa86ae4c867adc343863fa08c35ae55711/policy_benchmark/results/per_case.csv"
+  },
+  {
+    "case_id": "TC-P-H2",
+    "query_type": "temporal_comparison",
+    "split": "dev",
+    "in_metrics": false,
+    "expected_behavior": "answer",
+    "same_building": "yes",
+    "changed": "yes",
+    "policy": "jev_balanced",
+    "model": "GEMMA",
+    "action": "answer",
+    "attempts": "GEMMA",
+    "status": "answered",
+    "pred_same": "True",
+    "pred_changed": "True",
+    "correct": true,
+    "cost_usd": 0.000167,
+    "cost_estimated": false,
+    "latency_s": 6.608,
+    "form": {
+      "same_place": "yes",
+      "changed": "yes"
+    },
+    "answered": true,
+    "dataset": "pairs",
+    "label": "Adaptive · Jev Balanced",
+    "difficulty": "hard",
+    "question": "What changed between these two images?",
+    "answer": "The most noticeable change is the addition of a set of stairs leading to the main entrance in Image B, which were not present in Image A. The windows in the building have also been altered; Image A shows large, undivided panes, while Image B displays windows divided into smaller panes. The vegetation around the building appears fuller and more mature in Image B, suggesting a difference in season or time elapsed. Otherwise, the core structure of the building remains consistent between the two images.",
+    "answer_details": {
+      "answer": "The most noticeable change is the addition of a set of stairs leading to the main entrance in Image B, which were not present in Image A. The windows in the building have also been altered; Image A shows large, undivided panes, while Image B displays windows divided into smaller panes. The vegetation around the building appears fuller and more mature in Image B, suggesting a difference in season or time elapsed. Otherwise, the core structure of the building remains consistent between the two images.",
+      "evidence": [
+        "Presence of stairs in Image B, absent in Image A.",
+        "Window pane configuration differs between Image A and Image B.",
+        "Vegetation density is greater in Image B.",
+        "The building's overall structure and facade are consistent in both images."
+      ],
+      "cannot_determine": [
+        "The exact time elapsed between the images.",
+        "Whether the window changes are renovations or original design.",
+        "The reason for the stair addition."
+      ]
+    },
+    "reference": {
+      "same_building": "yes",
+      "changed": "yes",
+      "true_change": "Carnegie Building restored: windows and doors changed, masonry cleaned",
+      "rationale": "Pilot GT-H2 (human reference). Order swapped so A = older (PLEASE CONFIRM H2_2 is the older photo)."
+    },
+    "label_review": "human_label",
+    "images": [
+      "Pilot_Pairs/H2_B.jpg",
+      "Pilot_Pairs/H2_A.jpg"
+    ],
+    "source_url": "https://github.com/kpatherya/mapevolve/tree/eaa16aaa86ae4c867adc343863fa08c35ae55711/policy_benchmark/results/per_case.csv"
+  },
+  {
+    "case_id": "TC-P-H2",
+    "query_type": "temporal_comparison",
+    "split": "dev",
+    "in_metrics": false,
+    "expected_behavior": "answer",
+    "same_building": "yes",
+    "changed": "yes",
+    "policy": "jev_accuracy",
+    "model": "OPENAI_FRONTIER_VISION",
+    "action": "answer",
+    "attempts": "OPENAI_FRONTIER_VISION",
+    "status": "answered",
+    "pred_same": "True",
+    "pred_changed": "True",
+    "correct": true,
+    "cost_usd": 0.004774,
+    "cost_estimated": true,
+    "latency_s": 5.093,
+    "form": {
+      "same_place": "yes",
+      "changed": "yes"
+    },
+    "answered": true,
+    "dataset": "pairs",
+    "label": "Best · Jev Accuracy",
+    "difficulty": "hard",
+    "question": "What changed between these two images?",
+    "answer": "The building’s structure appears largely unchanged, but the windows have been significantly altered. In Image A, the large side windows are single tall panes of glass, while in Image B they have been replaced with multiple smaller vertical panes and decorative latticework at the top. The lower-level windows in Image B also show new decorative grilles that are not visible in Image A. Landscaping has matured and differs between the images, but this is an environmental rather than structural change.",
+    "answer_details": {
+      "answer": "The building’s structure appears largely unchanged, but the windows have been significantly altered. In Image A, the large side windows are single tall panes of glass, while in Image B they have been replaced with multiple smaller vertical panes and decorative latticework at the top. The lower-level windows in Image B also show new decorative grilles that are not visible in Image A. Landscaping has matured and differs between the images, but this is an environmental rather than structural change.",
+      "evidence": [
+        "Image A: tall, single-pane windows on both sides of the entrance with no decorative latticework",
+        "Image B: side windows divided into multiple panes with prominent white lattice patterns above",
+        "Image B: lower-level windows with star-like grilles not present in Image A",
+        "Different size and fullness of shrubs and trees around the front of the building between A and B"
+      ],
+      "cannot_determine": [
+        "Exact timing of the window modifications",
+        "Whether any internal structural changes were made that are not visible from the exterior"
+      ]
+    },
+    "reference": {
+      "same_building": "yes",
+      "changed": "yes",
+      "true_change": "Carnegie Building restored: windows and doors changed, masonry cleaned",
+      "rationale": "Pilot GT-H2 (human reference). Order swapped so A = older (PLEASE CONFIRM H2_2 is the older photo)."
+    },
+    "label_review": "human_label",
+    "images": [
+      "Pilot_Pairs/H2_B.jpg",
+      "Pilot_Pairs/H2_A.jpg"
+    ],
+    "source_url": "https://github.com/kpatherya/mapevolve/tree/eaa16aaa86ae4c867adc343863fa08c35ae55711/policy_benchmark/results/per_case.csv"
+  },
+  {
+    "case_id": "TC-P-H2",
+    "query_type": "temporal_comparison",
+    "split": "dev",
+    "in_metrics": false,
+    "expected_behavior": "answer",
+    "same_building": "yes",
+    "changed": "yes",
+    "policy": "cheap_only",
+    "model": "GEMMA3_4B",
+    "action": "",
+    "attempts": "GEMMA3_4B",
+    "status": "answered",
+    "pred_same": "True",
+    "pred_changed": "True",
+    "correct": true,
+    "cost_usd": 8.7e-05,
+    "cost_estimated": false,
+    "latency_s": 13.107,
+    "form": {
+      "same_place": "yes",
+      "changed": "yes"
+    },
+    "answered": true,
+    "dataset": "pairs",
+    "label": "Cheapest overall · Gemma 3 4B",
+    "difficulty": "hard",
+    "question": "What changed between these two images?",
+    "answer": "Comparing the two images, there are noticeable changes to the windows and the overall lighting. Image A shows windows with a more traditional, rectangular design, while Image B displays windows with a lattice pattern. The lighting conditions are also different, with Image A appearing overcast and Image B showing a bright, sunny day. The building’s facade appears consistent, with the same brickwork and architectural details.",
+    "answer_details": {
+      "answer": "Comparing the two images, there are noticeable changes to the windows and the overall lighting. Image A shows windows with a more traditional, rectangular design, while Image B displays windows with a lattice pattern. The lighting conditions are also different, with Image A appearing overcast and Image B showing a bright, sunny day. The building’s facade appears consistent, with the same brickwork and architectural details.",
+      "evidence": [
+        "Windows in Image A are rectangular.",
+        "Windows in Image B have a lattice pattern.",
+        "Image A shows overcast lighting.",
+        "Image B shows bright, sunny lighting."
+      ],
+      "cannot_determine": [
+        "Any changes to the interior of the building.",
+        "Whether the landscaping around the building has changed."
+      ]
+    },
+    "reference": {
+      "same_building": "yes",
+      "changed": "yes",
+      "true_change": "Carnegie Building restored: windows and doors changed, masonry cleaned",
+      "rationale": "Pilot GT-H2 (human reference). Order swapped so A = older (PLEASE CONFIRM H2_2 is the older photo)."
+    },
+    "label_review": "human_label",
+    "images": [
+      "Pilot_Pairs/H2_B.jpg",
+      "Pilot_Pairs/H2_A.jpg"
+    ],
+    "source_url": "https://github.com/kpatherya/mapevolve/tree/eaa16aaa86ae4c867adc343863fa08c35ae55711/policy_benchmark/results/per_case.csv"
+  },
+  {
+    "case_id": "TC-P-H2",
+    "query_type": "temporal_comparison",
+    "split": "dev",
+    "in_metrics": false,
+    "expected_behavior": "answer",
+    "same_building": "yes",
+    "changed": "yes",
+    "policy": "best_single",
+    "model": "OPENAI_FRONTIER_VISION",
+    "action": "",
+    "attempts": "OPENAI_FRONTIER_VISION",
+    "status": "answered",
+    "pred_same": "True",
+    "pred_changed": "True",
+    "correct": true,
+    "cost_usd": 0.004774,
+    "cost_estimated": true,
+    "latency_s": 4.668,
+    "form": {
+      "same_place": "yes",
+      "changed": "yes"
+    },
+    "answered": true,
+    "dataset": "pairs",
+    "label": "Best overall · GPT-5.1",
+    "difficulty": "hard",
+    "question": "What changed between these two images?",
+    "answer": "The building’s structure appears largely unchanged, but the windows have been significantly altered. In Image A, the large side windows are single tall panes of glass, while in Image B they have been replaced with multiple smaller vertical panes and decorative latticework at the top. The lower-level windows in Image B also show new decorative grilles that are not visible in Image A. Landscaping has matured and differs between the images, but this is an environmental rather than structural change.",
+    "answer_details": {
+      "answer": "The building’s structure appears largely unchanged, but the windows have been significantly altered. In Image A, the large side windows are single tall panes of glass, while in Image B they have been replaced with multiple smaller vertical panes and decorative latticework at the top. The lower-level windows in Image B also show new decorative grilles that are not visible in Image A. Landscaping has matured and differs between the images, but this is an environmental rather than structural change.",
+      "evidence": [
+        "Image A: tall, single-pane windows on both sides of the entrance with no decorative latticework",
+        "Image B: side windows divided into multiple panes with prominent white lattice patterns above",
+        "Image B: lower-level windows with star-like grilles not present in Image A",
+        "Different size and fullness of shrubs and trees around the front of the building between A and B"
+      ],
+      "cannot_determine": [
+        "Exact timing of the window modifications",
+        "Whether any internal structural changes were made that are not visible from the exterior"
+      ]
+    },
+    "reference": {
+      "same_building": "yes",
+      "changed": "yes",
+      "true_change": "Carnegie Building restored: windows and doors changed, masonry cleaned",
+      "rationale": "Pilot GT-H2 (human reference). Order swapped so A = older (PLEASE CONFIRM H2_2 is the older photo)."
+    },
+    "label_review": "human_label",
+    "images": [
+      "Pilot_Pairs/H2_B.jpg",
+      "Pilot_Pairs/H2_A.jpg"
+    ],
+    "source_url": "https://github.com/kpatherya/mapevolve/tree/eaa16aaa86ae4c867adc343863fa08c35ae55711/policy_benchmark/results/per_case.csv"
+  },
+  {
+    "case_id": "TC-C02",
+    "query_type": "temporal_comparison",
+    "split": "heldout",
+    "in_metrics": false,
+    "expected_behavior": "answer",
+    "same_building": "yes",
+    "changed": "yes",
+    "policy": "jev_economy",
+    "model": "GEMMA",
+    "action": "answer",
+    "attempts": "GEMMA",
+    "status": "answered",
+    "pred_same": "True",
+    "pred_changed": "True",
+    "correct": true,
+    "cost_usd": 9.1e-05,
+    "cost_estimated": false,
+    "latency_s": 6.615,
+    "form": {
+      "same_place": "yes",
+      "changed": "yes"
+    },
+    "answered": true,
+    "dataset": "pairs",
+    "label": "Cheap · Jev Economy",
+    "difficulty": "moderate",
+    "question": "What changed between these two images?",
+    "answer": "The most noticeable change is the addition of a rainbow-colored paint scheme on the stairs leading up to the building's entrance in Image B. Additionally, there are people present in Image A, while Image B shows fewer people and a scooter. The foliage appears more dense and obscures more of the building in Image B compared to Image A. Otherwise, the building's structure and overall appearance remain consistent between the two images.",
+    "answer_details": {
+      "answer": "The most noticeable change is the addition of a rainbow-colored paint scheme on the stairs leading up to the building's entrance in Image B. Additionally, there are people present in Image A, while Image B shows fewer people and a scooter. The foliage appears more dense and obscures more of the building in Image B compared to Image A. Otherwise, the building's structure and overall appearance remain consistent between the two images.",
+      "evidence": [
+        "Rainbow-colored stairs in Image B",
+        "Presence of people in Image A, fewer in Image B",
+        "Increased foliage obscuring the building in Image B",
+        "Scooter visible in Image B"
+      ],
+      "cannot_determine": []
+    },
+    "reference": {
+      "same_building": "yes",
+      "changed": "yes",
+      "true_change": "Klaus front stairs painted in rainbow colours",
+      "rationale": "New: pilot M1 'before' photo vs your 2026 photo of the rainbow stairs"
+    },
+    "label_review": "draft",
+    "images": [
+      "Pilot_Pairs/M1_A.jpg",
+      "Test Sample/IMG_0216.jpeg"
+    ],
+    "source_url": "https://github.com/kpatherya/mapevolve/tree/eaa16aaa86ae4c867adc343863fa08c35ae55711/policy_benchmark/results/per_case.csv"
+  },
+  {
+    "case_id": "TC-C02",
+    "query_type": "temporal_comparison",
+    "split": "heldout",
+    "in_metrics": false,
+    "expected_behavior": "answer",
+    "same_building": "yes",
+    "changed": "yes",
+    "policy": "jev_balanced",
+    "model": "GEMMA",
+    "action": "answer",
+    "attempts": "GEMMA",
+    "status": "answered",
+    "pred_same": "True",
+    "pred_changed": "True",
+    "correct": true,
+    "cost_usd": 9.1e-05,
+    "cost_estimated": false,
+    "latency_s": 6.615,
+    "form": {
+      "same_place": "yes",
+      "changed": "yes"
+    },
+    "answered": true,
+    "dataset": "pairs",
+    "label": "Adaptive · Jev Balanced",
+    "difficulty": "moderate",
+    "question": "What changed between these two images?",
+    "answer": "The most noticeable change is the addition of a rainbow-colored paint scheme on the stairs leading up to the building's entrance in Image B. Additionally, there are people present in Image A, while Image B shows fewer people and a scooter. The foliage appears more dense and obscures more of the building in Image B compared to Image A. Otherwise, the building's structure and overall appearance remain consistent between the two images.",
+    "answer_details": {
+      "answer": "The most noticeable change is the addition of a rainbow-colored paint scheme on the stairs leading up to the building's entrance in Image B. Additionally, there are people present in Image A, while Image B shows fewer people and a scooter. The foliage appears more dense and obscures more of the building in Image B compared to Image A. Otherwise, the building's structure and overall appearance remain consistent between the two images.",
+      "evidence": [
+        "Rainbow-colored stairs in Image B",
+        "Presence of people in Image A, fewer in Image B",
+        "Increased foliage obscuring the building in Image B",
+        "Scooter visible in Image B"
+      ],
+      "cannot_determine": []
+    },
+    "reference": {
+      "same_building": "yes",
+      "changed": "yes",
+      "true_change": "Klaus front stairs painted in rainbow colours",
+      "rationale": "New: pilot M1 'before' photo vs your 2026 photo of the rainbow stairs"
+    },
+    "label_review": "draft",
+    "images": [
+      "Pilot_Pairs/M1_A.jpg",
+      "Test Sample/IMG_0216.jpeg"
+    ],
+    "source_url": "https://github.com/kpatherya/mapevolve/tree/eaa16aaa86ae4c867adc343863fa08c35ae55711/policy_benchmark/results/per_case.csv"
+  },
+  {
+    "case_id": "TC-C02",
+    "query_type": "temporal_comparison",
+    "split": "heldout",
+    "in_metrics": false,
+    "expected_behavior": "answer",
+    "same_building": "yes",
+    "changed": "yes",
+    "policy": "jev_accuracy",
+    "model": "OPENAI_FRONTIER_VISION",
+    "action": "answer",
+    "attempts": "OPENAI_FRONTIER_VISION",
+    "status": "answered",
+    "pred_same": "True",
+    "pred_changed": "True",
+    "correct": true,
+    "cost_usd": 0.004664,
+    "cost_estimated": true,
+    "latency_s": 5.074,
+    "form": {
+      "same_place": "yes",
+      "changed": "yes"
+    },
+    "answered": true,
+    "dataset": "pairs",
+    "label": "Best · Jev Accuracy",
+    "difficulty": "moderate",
+    "question": "What changed between these two images?",
+    "answer": "The building itself and its main structural elements appear unchanged between the two images. A persistent physical change is that the central staircase has been painted in rainbow colors in Image B, whereas it is plain concrete in Image A. Temporary or environmental differences include different people and vehicles present, a traffic cone and scooter in Image B, and slightly different lighting and shadows. The surrounding trees and landscaping look similar, suggesting no major structural alterations to the site.",
+    "answer_details": {
+      "answer": "The building itself and its main structural elements appear unchanged between the two images. A persistent physical change is that the central staircase has been painted in rainbow colors in Image B, whereas it is plain concrete in Image A. Temporary or environmental differences include different people and vehicles present, a traffic cone and scooter in Image B, and slightly different lighting and shadows. The surrounding trees and landscaping look similar, suggesting no major structural alterations to the site.",
+      "evidence": [
+        "In Image A the staircase is uniform light concrete; in Image B each step is painted a different bright color forming a rainbow pattern.",
+        "The building façade, glass panels, and roof structure look the same in both images.",
+        "Image B shows a traffic cone at the base of the stairs and a scooter on the right, which are absent in Image A.",
+        "Lighting and shadows differ, indicating different times or conditions, but the physical structures match."
+      ],
+      "cannot_determine": [
+        "Whether any internal renovations or non-visible structural changes to the building occurred between the photos.",
+        "Exact timing or reason for the staircase painting."
+      ]
+    },
+    "reference": {
+      "same_building": "yes",
+      "changed": "yes",
+      "true_change": "Klaus front stairs painted in rainbow colours",
+      "rationale": "New: pilot M1 'before' photo vs your 2026 photo of the rainbow stairs"
+    },
+    "label_review": "draft",
+    "images": [
+      "Pilot_Pairs/M1_A.jpg",
+      "Test Sample/IMG_0216.jpeg"
+    ],
+    "source_url": "https://github.com/kpatherya/mapevolve/tree/eaa16aaa86ae4c867adc343863fa08c35ae55711/policy_benchmark/results/per_case.csv"
+  },
+  {
+    "case_id": "TC-C02",
+    "query_type": "temporal_comparison",
+    "split": "heldout",
+    "in_metrics": false,
+    "expected_behavior": "answer",
+    "same_building": "yes",
+    "changed": "yes",
+    "policy": "cheap_only",
+    "model": "GEMMA3_4B",
+    "action": "",
+    "attempts": "GEMMA3_4B",
+    "status": "answered",
+    "pred_same": "True",
+    "pred_changed": "True",
+    "correct": true,
+    "cost_usd": 9.2e-05,
+    "cost_estimated": false,
+    "latency_s": 16.26,
+    "form": {
+      "same_place": "yes",
+      "changed": "yes"
+    },
+    "answered": true,
+    "dataset": "pairs",
+    "label": "Cheapest overall · Gemma 3 4B",
+    "difficulty": "moderate",
+    "question": "What changed between these two images?",
+    "answer": "Comparing the two images, a significant change is the presence of a rainbow-colored staircase in Image B, which is absent in Image A. Additionally, the vegetation surrounding the building appears denser in Image B, partially obscuring the building's facade. The people present in Image A are not visible in Image B, suggesting a change in the scene's activity.  The overall framing and perspective are similar, indicating a change in the immediate environment rather than a fundamental alteration to the building itself.",
+    "answer_details": {
+      "answer": "Comparing the two images, a significant change is the presence of a rainbow-colored staircase in Image B, which is absent in Image A. Additionally, the vegetation surrounding the building appears denser in Image B, partially obscuring the building's facade. The people present in Image A are not visible in Image B, suggesting a change in the scene's activity.  The overall framing and perspective are similar, indicating a change in the immediate environment rather than a fundamental alteration to the building itself.",
+      "evidence": [
+        "Rainbow-colored staircase in Image B",
+        "Denser vegetation surrounding the building in Image B",
+        "Absence of people in Image B",
+        "The text ‘KLAUS ADVANCED COMPUTING BUILDING’ is visible in both images"
+      ],
+      "cannot_determine": [
+        "The exact date of the photographs",
+        "The reason for the rainbow staircase installation"
+      ]
+    },
+    "reference": {
+      "same_building": "yes",
+      "changed": "yes",
+      "true_change": "Klaus front stairs painted in rainbow colours",
+      "rationale": "New: pilot M1 'before' photo vs your 2026 photo of the rainbow stairs"
+    },
+    "label_review": "draft",
+    "images": [
+      "Pilot_Pairs/M1_A.jpg",
+      "Test Sample/IMG_0216.jpeg"
+    ],
+    "source_url": "https://github.com/kpatherya/mapevolve/tree/eaa16aaa86ae4c867adc343863fa08c35ae55711/policy_benchmark/results/per_case.csv"
+  },
+  {
+    "case_id": "TC-C02",
+    "query_type": "temporal_comparison",
+    "split": "heldout",
+    "in_metrics": false,
+    "expected_behavior": "answer",
+    "same_building": "yes",
+    "changed": "yes",
+    "policy": "best_single",
+    "model": "OPENAI_FRONTIER_VISION",
+    "action": "",
+    "attempts": "OPENAI_FRONTIER_VISION",
+    "status": "answered",
+    "pred_same": "True",
+    "pred_changed": "True",
+    "correct": true,
+    "cost_usd": 0.004664,
+    "cost_estimated": true,
+    "latency_s": 4.688,
+    "form": {
+      "same_place": "yes",
+      "changed": "yes"
+    },
+    "answered": true,
+    "dataset": "pairs",
+    "label": "Best overall · GPT-5.1",
+    "difficulty": "moderate",
+    "question": "What changed between these two images?",
+    "answer": "The building itself and its main structural elements appear unchanged between the two images. A persistent physical change is that the central staircase has been painted in rainbow colors in Image B, whereas it is plain concrete in Image A. Temporary or environmental differences include different people and vehicles present, a traffic cone and scooter in Image B, and slightly different lighting and shadows. The surrounding trees and landscaping look similar, suggesting no major structural alterations to the site.",
+    "answer_details": {
+      "answer": "The building itself and its main structural elements appear unchanged between the two images. A persistent physical change is that the central staircase has been painted in rainbow colors in Image B, whereas it is plain concrete in Image A. Temporary or environmental differences include different people and vehicles present, a traffic cone and scooter in Image B, and slightly different lighting and shadows. The surrounding trees and landscaping look similar, suggesting no major structural alterations to the site.",
+      "evidence": [
+        "In Image A the staircase is uniform light concrete; in Image B each step is painted a different bright color forming a rainbow pattern.",
+        "The building façade, glass panels, and roof structure look the same in both images.",
+        "Image B shows a traffic cone at the base of the stairs and a scooter on the right, which are absent in Image A.",
+        "Lighting and shadows differ, indicating different times or conditions, but the physical structures match."
+      ],
+      "cannot_determine": [
+        "Whether any internal renovations or non-visible structural changes to the building occurred between the photos.",
+        "Exact timing or reason for the staircase painting."
+      ]
+    },
+    "reference": {
+      "same_building": "yes",
+      "changed": "yes",
+      "true_change": "Klaus front stairs painted in rainbow colours",
+      "rationale": "New: pilot M1 'before' photo vs your 2026 photo of the rainbow stairs"
+    },
+    "label_review": "draft",
+    "images": [
+      "Pilot_Pairs/M1_A.jpg",
+      "Test Sample/IMG_0216.jpeg"
+    ],
+    "source_url": "https://github.com/kpatherya/mapevolve/tree/eaa16aaa86ae4c867adc343863fa08c35ae55711/policy_benchmark/results/per_case.csv"
+  }
+]

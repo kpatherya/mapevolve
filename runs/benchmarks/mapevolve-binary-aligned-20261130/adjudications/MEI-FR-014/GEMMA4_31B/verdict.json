@@ -1,0 +1,45 @@
+{
+  "cache_key": "28fb13ec81fc212bb25edd324db988e31d323b70b6bdd0b0851a678ad9880e16",
+  "form": {
+    "answered": true,
+    "point_matches": [
+      true
+    ],
+    "contradicts_requested_fact": false,
+    "reason": "The response names Richard Hill as the designer, which matches the reference and the supplied record."
+  },
+  "outcome": {
+    "status": "answered",
+    "answered": true,
+    "correct": true
+  },
+  "cost_usd": 0.002998,
+  "usage": {
+    "input_tokens": 1174,
+    "output_tokens": 65,
+    "total_tokens": 1239,
+    "input_token_details": {
+      "cache_read": 0,
+      "cache_creation": 0
+    },
+    "output_token_details": {
+      "reasoning": 0
+    }
+  },
+  "response_metadata": {
+    "model_name": "anthropic/claude-sonnet-5.5",
+    "id": "gen-1796028742-CbZi7PmGZDQlxHb8UC9C",
+    "created": 1796028742,
+    "object": "chat.completion",
+    "finish_reason": "stop",
+    "logprobs": null,
+    "model_provider": "openrouter",
+    "cost": 0.002998,
+    "cost_details": {
+      "upstream_inference_completions_cost": 0.00065,
+      "upstream_inference_prompt_cost": 0.002348,
+      "upstream_inference_cost": 0.002998
+    }
+  },
+  "evaluated_at": "2026-11-30T08:52:23.545567+00:00"
+}

@@ -1,0 +1,40 @@
+{
+  "finished_at": "2026-11-30T08:52:35.143646+00:00",
+  "elapsed_seconds": 0.90403150000202,
+  "response": {
+    "content": "{\"answered\": true, \"point_matches\": [true, true], \"contradicts_requested_fact\": false, \"reason\": \"The response gives November 9, 2012 and Tulane, matching both required points and the supplied building record.\"}",
+    "additional_kwargs": {},
+    "response_metadata": {
+      "model_name": "anthropic/claude-sonnet-5.5",
+      "id": "gen-1796028754-OGm8iqV5JMFzgRcXHbHY",
+      "created": 1796028754,
+      "object": "chat.completion",
+      "finish_reason": "stop",
+      "logprobs": null,
+      "model_provider": "openrouter",
+      "cost": 0.00349,
+      "cost_details": {
+        "upstream_inference_completions_cost": 0.00071,
+        "upstream_inference_prompt_cost": 0.00278,
+        "upstream_inference_cost": 0.00349
+      }
+    },
+    "type": "ai",
+    "name": null,
+    "id": "lc_run--01a22ba7-e93f-73b3-b99a-b474455e2d85-0",
+    "tool_calls": [],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+      "input_tokens": 1390,
+      "output_tokens": 71,
+      "total_tokens": 1461,
+      "input_token_details": {
+        "cache_read": 0,
+        "cache_creation": 0
+      },
+      "output_token_details": {
+        "reasoning": 0
+      }
+    }
+  }
+}

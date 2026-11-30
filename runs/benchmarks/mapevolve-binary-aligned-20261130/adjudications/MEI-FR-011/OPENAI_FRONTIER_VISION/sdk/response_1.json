@@ -1,0 +1,40 @@
+{
+  "finished_at": "2026-11-30T08:52:21.079369+00:00",
+  "elapsed_seconds": 0.8915619159997732,
+  "response": {
+    "content": "{\"answered\": true, \"point_matches\": [true, true, true], \"contradicts_requested_fact\": false, \"reason\": \"The response names Lord Aeck Sargent, The Miller Hull Partnership, and Skanska USA, which matches all three required points.\"}",
+    "additional_kwargs": {},
+    "response_metadata": {
+      "model_name": "anthropic/claude-sonnet-5.5",
+      "id": "gen-1796028740-sAquxkyFgilQL4hcEt2X",
+      "created": 1796028740,
+      "object": "chat.completion",
+      "finish_reason": "stop",
+      "logprobs": null,
+      "model_provider": "openrouter",
+      "cost": 0.00367,
+      "cost_details": {
+        "upstream_inference_completions_cost": 0.00085,
+        "upstream_inference_prompt_cost": 0.00282,
+        "upstream_inference_cost": 0.00367
+      }
+    },
+    "type": "ai",
+    "name": null,
+    "id": "lc_run--01a22ba7-b25b-7109-8c19-bf862269a62f-0",
+    "tool_calls": [],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+      "input_tokens": 1410,
+      "output_tokens": 85,
+      "total_tokens": 1495,
+      "input_token_details": {
+        "cache_read": 0,
+        "cache_creation": 0
+      },
+      "output_token_details": {
+        "reasoning": 0
+      }
+    }
+  }
+}

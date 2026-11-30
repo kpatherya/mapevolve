@@ -1,0 +1,40 @@
+{
+  "finished_at": "2026-11-28T20:38:42.515701+00:00",
+  "elapsed_seconds": 10.153254999997444,
+  "response": {
+    "content": "```json\n{\n  \"answer\": \"This venue is used for basketball, as stated in the provided building record. The building is named for Hank McCamish, also according to the building record. The sign on the building reads \\\"McCAMISH PAVILION\\\", and the record states it is Georgia Tech's basketball arena.\",\n  \"evidence\": [\n    \"Sign reads \\\"McCAMISH PAVILION\\\"\",\n    \"Building record states it is Georgia Tech's basketball arena\",\n    \"Building record states it is named for Hank McCamish\",\n    \"The building has multiple doors, suggesting a large capacity for spectators\"\n  ],\n  \"cannot_determine\": [],\n  \"confidence\": 1.0\n}\n```",
+    "additional_kwargs": {},
+    "response_metadata": {
+      "model_name": "google/gemma-3-27b-it",
+      "id": "gen-1795898312-lZQwFRJIho9TXFTqb81h",
+      "created": 1795898312,
+      "object": "chat.completion",
+      "finish_reason": "stop",
+      "logprobs": null,
+      "model_provider": "openrouter",
+      "cost": 0.0001081,
+      "cost_details": {
+        "upstream_inference_completions_cost": 4.71e-05,
+        "upstream_inference_prompt_cost": 6.1e-05,
+        "upstream_inference_cost": 0.0001081
+      }
+    },
+    "type": "ai",
+    "name": null,
+    "id": "lc_run--01a223e1-86aa-779d-bb15-20b2a54ec672-0",
+    "tool_calls": [],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+      "input_tokens": 610,
+      "output_tokens": 157,
+      "total_tokens": 767,
+      "input_token_details": {
+        "cache_read": 0,
+        "cache_creation": 0
+      },
+      "output_token_details": {
+        "reasoning": 0
+      }
+    }
+  }
+}

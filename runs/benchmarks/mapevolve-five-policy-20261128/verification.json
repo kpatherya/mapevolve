@@ -1,0 +1,60 @@
+{
+  "status": "passed",
+  "strategy_rows": 500,
+  "all_100_cases_complete": true,
+  "all_500_strategy_rows_present": true,
+  "all_strategy_rows_graded": true,
+  "original_run_unchanged": true,
+  "original_files_verified": 3837,
+  "classification_sources": {
+    "jev": 100
+  },
+  "check_sources": {
+    "jev_answer_check": 500
+  },
+  "answer_statuses_by_strategy": {
+    "best": {
+      "ok": 100
+    },
+    "adaptive": {
+      "ok": 100
+    },
+    "cheap": {
+      "ok": 100
+    },
+    "best_overall": {
+      "ok": 100
+    },
+    "cheapest_overall": {
+      "ok": 100
+    }
+  },
+  "identical_policy_inputs_verified_for_cases": 100,
+  "input_mismatch_cases": [],
+  "forbidden_label_fields_in_classifier_states": [],
+  "best_matches_best_overall": true,
+  "unique_reused_pairs": 291,
+  "new_unique_pairs": 19,
+  "sdk_usage_by_stage": {
+    "vlm": {
+      "calls": 310,
+      "input_tokens": 235133,
+      "output_tokens": 48685
+    },
+    "checker": {
+      "calls": 310,
+      "input_tokens": 743461,
+      "output_tokens": 17360
+    },
+    "judge": {
+      "calls": 310,
+      "input_tokens": 124024,
+      "output_tokens": 21955
+    },
+    "classifier": {
+      "calls": 100,
+      "input_tokens": 298405,
+      "output_tokens": 24967
+    }
+  }
+}

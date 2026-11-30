@@ -1,0 +1,40 @@
+{
+  "finished_at": "2026-11-28T20:38:21.798112+00:00",
+  "elapsed_seconds": 0.81878429200151,
+  "response": {
+    "content": "{\"score\": 4, \"label\": \"correct\", \"unsupported_claim\": false, \"reason\": \"Answer correctly states the building opened in 2011 and does not add unsupported claims.\", \"unsupported_points\": []}",
+    "additional_kwargs": {},
+    "response_metadata": {
+      "model_name": "openai/gpt-5.1",
+      "id": "gen-1795898301-GQXX9cqEspCUTkFuqUDg",
+      "created": 1795898301,
+      "object": "chat.completion",
+      "finish_reason": "stop",
+      "logprobs": null,
+      "model_provider": "openrouter",
+      "cost": 0.0010375,
+      "cost_details": {
+        "upstream_inference_completions_cost": 0.00055,
+        "upstream_inference_prompt_cost": 0.0004875,
+        "upstream_inference_cost": 0.0010375
+      }
+    },
+    "type": "ai",
+    "name": null,
+    "id": "lc_run--01a223e1-5a34-702a-8a01-d0364e90f0e2-0",
+    "tool_calls": [],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+      "input_tokens": 390,
+      "output_tokens": 55,
+      "total_tokens": 445,
+      "input_token_details": {
+        "cache_read": 0,
+        "cache_creation": 0
+      },
+      "output_token_details": {
+        "reasoning": 0
+      }
+    }
+  }
+}

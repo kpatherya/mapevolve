@@ -1,0 +1,31 @@
+{
+  "key": "GEMMA",
+  "model_id": "google/gemma-3-27b-it",
+  "backend": "openrouter",
+  "status": "ok",
+  "answer": "The capture date, according to the image's metadata, is 2021-11-10. The filename prefix '22C10400' does suggest the capture year is 2022, but this conflicts with the DateTimeOriginal metadata. The filename prefix appears to be a different record than the DateTimeOriginal metadata.",
+  "latency_seconds": 11.772,
+  "input_tokens": 588,
+  "output_tokens": 217,
+  "total_tokens": 805,
+  "cost_usd": 0.00011046,
+  "cost_source": "provider_reported",
+  "provider": "openrouter",
+  "finish_reason": "stop",
+  "error": null,
+  "raw_text": "```json\n{\n  \"answer\": \"The capture date, according to the image's metadata, is 2021-11-10. The filename prefix '22C10400' does suggest the capture year is 2022, but this conflicts with the DateTimeOriginal metadata. The filename prefix appears to be a different record than the DateTimeOriginal metadata.\",\n  \"evidence\": [\n    \"\\\"DateTimeOriginal=2021:11:10 10:43:51\\\"\",\n    \"Filename prefix: \\\"22C10400\\\"\",\n    \"Visible text: \\\"Scheller College of Business\\\"\",\n    \"Visible number: \\\"800\\\"\"\n  ],\n  \"cannot_determine\": [\n    \"The meaning of the filename prefix '22C10400'\",\n    \"Why the filename prefix and DateTimeOriginal differ\"\n  ],\n  \"confidence\": 0.9\n}\n```",
+  "structured": {
+    "answer": "The capture date, according to the image's metadata, is 2021-11-10. The filename prefix '22C10400' does suggest the capture year is 2022, but this conflicts with the DateTimeOriginal metadata. The filename prefix appears to be a different record than the DateTimeOriginal metadata.",
+    "evidence": [
+      "\"DateTimeOriginal=2021:11:10 10:43:51\"",
+      "Filename prefix: \"22C10400\"",
+      "Visible text: \"Scheller College of Business\"",
+      "Visible number: \"800\""
+    ],
+    "cannot_determine": [
+      "The meaning of the filename prefix '22C10400'",
+      "Why the filename prefix and DateTimeOriginal differ"
+    ],
+    "confidence": 0.9
+  }
+}

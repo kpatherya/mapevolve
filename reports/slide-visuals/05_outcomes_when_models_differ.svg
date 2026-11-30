@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1152pt" height="648pt" viewBox="0 0 1152 648" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-30T04:25:52.870666</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 648 
+L 1152 648 
+L 1152 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="patch_2">
+   <path d="M 69.12 591.624 
+L 1082.88 591.624 
+Q 1092.096 591.624 1092.096 586.44 
+L 1092.096 535.896 
+Q 1092.096 530.712 1082.88 530.712 
+L 69.12 530.712 
+Q 59.904 530.712 59.904 535.896 
+L 59.904 586.44 
+Q 59.904 591.624 69.12 591.624 
+z
+" style="fill: #eff4fa"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_3">
+    <path d="M 92.16 408.24 
+L 1059.84 408.24 
+L 1059.84 155.52 
+L 92.16 155.52 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 92.16 187.7418 
+L 1059.84 187.7418 
+L 1059.84 249.6582 
+L 92.16 249.6582 
+z
+" clip-path="url(#pbb08178440)" style="fill: #21836f"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 92.16 314.1018 
+L 378.59328 314.1018 
+L 378.59328 376.0182 
+L 92.16 376.0182 
+z
+" clip-path="url(#pbb08178440)" style="fill: #21836f"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 378.59328 314.1018 
+L 835.33824 314.1018 
+L 835.33824 376.0182 
+L 378.59328 376.0182 
+z
+" clip-path="url(#pbb08178440)" style="fill: #dce3ea"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 835.33824 314.1018 
+L 1021.1328 314.1018 
+L 1021.1328 376.0182 
+L 835.33824 376.0182 
+z
+" clip-path="url(#pbb08178440)" style="fill: #315eb5"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 1021.1328 314.1018 
+L 1059.84 314.1018 
+L 1059.84 376.0182 
+L 1021.1328 376.0182 
+z
+" clip-path="url(#pbb08178440)" style="fill: #d47b49"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="font-size: 16px; font-family: 'Arial'; text-anchor: middle; fill: #526579" x="92.16" y="431.888438" transform="rotate(-0 92.16 431.888438)">0%</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="font-size: 16px; font-family: 'Arial'; text-anchor: middle; fill: #526579" x="334.08" y="431.888438" transform="rotate(-0 334.08 431.888438)">25%</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3"/>
+     <g id="text_3">
+      <text style="font-size: 16px; font-family: 'Arial'; text-anchor: middle; fill: #526579" x="576" y="431.888438" transform="rotate(-0 576 431.888438)">50%</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4"/>
+     <g id="text_4">
+      <text style="font-size: 16px; font-family: 'Arial'; text-anchor: middle; fill: #526579" x="817.92" y="431.888438" transform="rotate(-0 817.92 431.888438)">75%</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5"/>
+     <g id="text_5">
+      <text style="font-size: 16px; font-family: 'Arial'; text-anchor: middle; fill: #526579" x="1059.84" y="431.888438" transform="rotate(-0 1059.84 431.888438)">100%</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2"/>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 25px; font-family: 'Arial'; text-anchor: middle; fill: #ffffff" x="576" y="225.169727" transform="rotate(-0 576 225.169727)">28</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 21px; font-family: 'Arial'; text-anchor: start; fill: #142638" x="92.16" y="170.6832" transform="rotate(-0 92.16 170.6832)">Best vs Best overall  ·  n = 28</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 25px; font-family: 'Arial'; text-anchor: middle; fill: #ffffff" x="235.37664" y="351.529727" transform="rotate(-0 235.37664 351.529727)">37</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 25px; font-family: 'Arial'; text-anchor: middle; fill: #142638" x="606.96576" y="351.529727" transform="rotate(-0 606.96576 351.529727)">59</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 25px; font-family: 'Arial'; text-anchor: middle; fill: #ffffff" x="928.23552" y="351.529727" transform="rotate(-0 928.23552 351.529727)">24</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 25px; font-family: 'Arial'; text-anchor: middle; fill: #ffffff" x="1040.4864" y="351.529727" transform="rotate(-0 1040.4864 351.529727)">5</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 21px; font-family: 'Arial'; text-anchor: start; fill: #142638" x="92.16" y="297.0432" transform="rotate(-0 92.16 297.0432)">Cheap vs Cheapest overall  ·  n = 125</text>
+   </g>
+  </g>
+  <g id="patch_9">
+   <path d="M 92.16 474.336 
+L 108.288 474.336 
+L 108.288 462.672 
+L 92.16 462.672 
+z
+" style="fill: #21836f"/>
+  </g>
+  <g id="patch_10">
+   <path d="M 587.52 474.336 
+L 603.648 474.336 
+L 603.648 462.672 
+L 587.52 462.672 
+z
+" style="fill: #dce3ea"/>
+  </g>
+  <g id="patch_11">
+   <path d="M 92.16 503.496 
+L 108.288 503.496 
+L 108.288 491.832 
+L 92.16 491.832 
+z
+" style="fill: #315eb5"/>
+  </g>
+  <g id="patch_12">
+   <path d="M 587.52 503.496 
+L 603.648 503.496 
+L 603.648 491.832 
+L 587.52 491.832 
+z
+" style="fill: #d47b49"/>
+  </g>
+  <g id="text_13">
+   <text style="font-weight: 700; font-size: 12px; font-family: 'Arial'; text-anchor: start; fill: #526579" x="69.12" y="23.976" transform="rotate(-0 69.12 23.976)">MAPEVOLVE  /  BENCHMARK RESULTS</text>
+  </g>
+  <g id="text_14">
+   <text style="font-weight: 700; font-size: 35px; font-family: 'Arial'; text-anchor: start; fill: #142638" x="69.12" y="66.096" transform="rotate(-0 69.12 66.096)">Different models often produce the same binary score</text>
+  </g>
+  <g id="text_15">
+   <text style="font-size: 18px; font-family: 'Arial'; text-anchor: start; fill: #526579" x="69.12" y="100.44" transform="rotate(-0 69.12 100.44)">Only cases where the routed policy and fixed baseline used different models</text>
+  </g>
+  <g id="text_16">
+   <text style="font-size: 16px; font-family: 'Arial'; text-anchor: start; fill: #142638" x="118.656" y="473.940625" transform="rotate(-0 118.656 473.940625)">Both correct</text>
+  </g>
+  <g id="text_17">
+   <text style="font-size: 16px; font-family: 'Arial'; text-anchor: start; fill: #142638" x="614.016" y="473.940469" transform="rotate(-0 614.016 473.940469)">Both wrong</text>
+  </g>
+  <g id="text_18">
+   <text style="font-size: 16px; font-family: 'Arial'; text-anchor: start; fill: #142638" x="118.656" y="503.105" transform="rotate(-0 118.656 503.105)">Only routed policy correct</text>
+  </g>
+  <g id="text_19">
+   <text style="font-size: 16px; font-family: 'Arial'; text-anchor: start; fill: #142638" x="614.016" y="503.105" transform="rotate(-0 614.016 503.105)">Only fixed baseline correct</text>
+  </g>
+  <g id="text_20">
+   <text style="font-weight: 700; font-size: 21px; font-family: 'Arial'; text-anchor: start; fill: #142638" x="89.856" y="567.250365" transform="rotate(-0 89.856 567.250365)">Cheap wins 24 cases and loses 5: net +19 correct answers (+9.9 pp overall).</text>
+  </g>
+  <g id="text_21">
+   <text style="font-size: 11px; font-family: 'Arial'; text-anchor: start; fill: #526579" x="69.12" y="612.36" transform="rotate(-0 69.12 612.36)">Segment labels are case counts. Best and Best overall are both correct on all 28 cases with different models.</text>
+  </g>
+  <g id="text_22">
+   <text style="font-size: 10.5px; font-family: 'Arial'; text-anchor: start; fill: #526579" x="69.12" y="631.152" transform="rotate(-0 69.12 631.152)">Binary task scoring · historical runs with different prompts/providers · landmark/factual keys await human review</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pbb08178440">
+   <rect x="92.16" y="155.52" width="967.68" height="252.72"/>
+  </clipPath>
+ </defs>
+</svg>

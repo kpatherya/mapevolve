@@ -1,0 +1,336 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1152pt" height="648pt" viewBox="0 0 1152 648" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-30T04:25:52.244230</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 648 
+L 1152 648 
+L 1152 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="patch_2">
+   <path d="M 69.12 591.624 
+L 1082.88 591.624 
+Q 1092.096 591.624 1092.096 586.44 
+L 1092.096 535.896 
+Q 1092.096 530.712 1082.88 530.712 
+L 69.12 530.712 
+Q 59.904 530.712 59.904 535.896 
+L 59.904 586.44 
+Q 59.904 591.624 69.12 591.624 
+z
+" style="fill: #eff4fa"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_3">
+    <path d="M 138.24 473.04 
+L 1048.32 473.04 
+L 1048.32 155.52 
+L 138.24 155.52 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="font-size: 17px; font-family: 'Arial'; text-anchor: middle; fill: #526579" x="157.643771" y="496.329219" transform="rotate(-0 157.643771 496.329219)">$0.05</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="font-size: 17px; font-family: 'Arial'; text-anchor: middle; fill: #526579" x="285.297561" y="496.329219" transform="rotate(-0 285.297561 496.329219)">$0.10</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3"/>
+     <g id="text_3">
+      <text style="font-size: 17px; font-family: 'Arial'; text-anchor: middle; fill: #526579" x="581.700484" y="496.329219" transform="rotate(-0 581.700484 496.329219)">$0.50</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4"/>
+     <g id="text_4">
+      <text style="font-size: 17px; font-family: 'Arial'; text-anchor: middle; fill: #526579" x="709.354274" y="496.329219" transform="rotate(-0 709.354274 496.329219)">$1</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5"/>
+     <g id="text_5">
+      <text style="font-size: 17px; font-family: 'Arial'; text-anchor: middle; fill: #526579" x="1005.757197" y="496.329219" transform="rotate(-0 1005.757197 496.329219)">$5</text>
+     </g>
+    </g>
+    <g id="text_6">
+     <text style="font-size: 18px; font-family: 'Arial'; text-anchor: middle; fill: #142638" x="593.28" y="530.011348" transform="rotate(-0 593.28 530.011348)">VLM cost per 1,000 queries (USD)</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_6">
+      <path d="M 138.24 451.872 
+L 1048.32 451.872 
+" clip-path="url(#p86a98683df)" style="fill: none; stroke: #dde4eb; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_7"/>
+     <g id="text_7">
+      <text style="font-size: 16px; font-family: 'Arial'; text-anchor: end; fill: #142638" x="128.24" y="457.696219" transform="rotate(-0 128.24 457.696219)">30%</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_8">
+      <path d="M 138.24 409.536 
+L 1048.32 409.536 
+" clip-path="url(#p86a98683df)" style="fill: none; stroke: #dde4eb; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_9"/>
+     <g id="text_8">
+      <text style="font-size: 16px; font-family: 'Arial'; text-anchor: end; fill: #142638" x="128.24" y="415.360219" transform="rotate(-0 128.24 415.360219)">40%</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_10">
+      <path d="M 138.24 367.2 
+L 1048.32 367.2 
+" clip-path="url(#p86a98683df)" style="fill: none; stroke: #dde4eb; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_11"/>
+     <g id="text_9">
+      <text style="font-size: 16px; font-family: 'Arial'; text-anchor: end; fill: #142638" x="128.24" y="373.024219" transform="rotate(-0 128.24 373.024219)">50%</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_12">
+      <path d="M 138.24 324.864 
+L 1048.32 324.864 
+" clip-path="url(#p86a98683df)" style="fill: none; stroke: #dde4eb; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_13"/>
+     <g id="text_10">
+      <text style="font-size: 16px; font-family: 'Arial'; text-anchor: end; fill: #142638" x="128.24" y="330.688219" transform="rotate(-0 128.24 330.688219)">60%</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_14">
+      <path d="M 138.24 282.528 
+L 1048.32 282.528 
+" clip-path="url(#p86a98683df)" style="fill: none; stroke: #dde4eb; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_15"/>
+     <g id="text_11">
+      <text style="font-size: 16px; font-family: 'Arial'; text-anchor: end; fill: #142638" x="128.24" y="288.352219" transform="rotate(-0 128.24 288.352219)">70%</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_16">
+      <path d="M 138.24 240.192 
+L 1048.32 240.192 
+" clip-path="url(#p86a98683df)" style="fill: none; stroke: #dde4eb; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_17"/>
+     <g id="text_12">
+      <text style="font-size: 16px; font-family: 'Arial'; text-anchor: end; fill: #142638" x="128.24" y="246.016219" transform="rotate(-0 128.24 246.016219)">80%</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_18">
+      <path d="M 138.24 197.856 
+L 1048.32 197.856 
+" clip-path="url(#p86a98683df)" style="fill: none; stroke: #dde4eb; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_19"/>
+     <g id="text_13">
+      <text style="font-size: 16px; font-family: 'Arial'; text-anchor: end; fill: #142638" x="128.24" y="203.680219" transform="rotate(-0 128.24 203.680219)">90%</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_20">
+      <path d="M 138.24 155.52 
+L 1048.32 155.52 
+" clip-path="url(#p86a98683df)" style="fill: none; stroke: #dde4eb; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_21"/>
+     <g id="text_14">
+      <text style="font-size: 16px; font-family: 'Arial'; text-anchor: end; fill: #142638" x="128.24" y="161.344219" transform="rotate(-0 128.24 161.344219)">100%</text>
+     </g>
+    </g>
+    <g id="text_15">
+     <text style="font-size: 18px; font-family: 'Arial'; text-anchor: middle; fill: #142638" x="69.531563" y="314.28" transform="rotate(-90 69.531563 314.28)">Binary accuracy</text>
+    </g>
+   </g>
+   <g id="patch_4">
+    <path d="M 919.513038 227.244457 
+Q 937.557096 245.505189 955.601154 263.765921 
+" style="fill: none; stroke: #315eb5; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 17px; font-family: 'Arial'; fill: #315eb5" transform="translate(837.008065 196.851807)">Best</text>
+    <text style="font-weight: 700; font-size: 17px; font-family: 'Arial'; fill: #315eb5" transform="translate(837.008065 216.126221)">72.9% · $3.941</text>
+   </g>
+   <g id="patch_5">
+    <path d="M 318.98624 254.363829 
+Q 320.170614 273.226079 321.354988 292.08833 
+" style="fill: none; stroke: #17806b; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 17px; font-family: 'Arial'; fill: #17806b" transform="translate(259.650295 222.253407)">Adaptive</text>
+    <text style="font-weight: 700; font-size: 17px; font-family: 'Arial'; fill: #17806b" transform="translate(259.650295 241.527821)">65.6% · $0.122</text>
+   </g>
+   <g id="patch_6">
+    <path d="M 616.259469 375.256837 
+Q 631.88045 352.863514 647.501431 330.470192 
+" style="fill: none; stroke: #b17c20; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="text_18">
+    <text style="font-weight: 700; font-size: 17px; font-family: 'Arial'; fill: #b17c20" transform="translate(540.605142 395.831007)">Cheap</text>
+    <text style="font-weight: 700; font-size: 17px; font-family: 'Arial'; fill: #b17c20" transform="translate(540.605142 415.105421)">60.4% · $0.735</text>
+   </g>
+   <g id="patch_7">
+    <path d="M 877.952512 288.197911 
+Q 911.670863 280.218102 945.389215 272.238294 
+" style="fill: none; stroke: #805bb7; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="text_19">
+    <text style="font-weight: 700; font-size: 17px; font-family: 'Arial'; fill: #805bb7" transform="translate(754.817382 298.458207)">Best overall</text>
+    <text style="font-weight: 700; font-size: 17px; font-family: 'Arial'; fill: #805bb7" transform="translate(754.817382 317.732621)">72.9% · $3.778</text>
+   </g>
+   <g id="patch_8">
+    <path d="M 217.569777 404.641617 
+Q 208.198319 388.699936 198.826862 372.758256 
+" style="fill: none; stroke: #657987; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="text_20">
+    <text style="font-weight: 700; font-size: 17px; font-family: 'Arial'; fill: #657987" transform="translate(164.866873 425.466207)">Cheapest overall</text>
+    <text style="font-weight: 700; font-size: 17px; font-family: 'Arial'; fill: #657987" transform="translate(164.866873 444.740621)">50.5% · $0.061</text>
+   </g>
+   <g id="PathCollection_1">
+    <defs>
+     <path id="m73afec9540" d="M -0 10.124228 
+L 10.124228 0 
+L 0 -10.124228 
+L -10.124228 -0 
+z
+" style="stroke: #315eb5; stroke-width: 2.2"/>
+    </defs>
+    <g clip-path="url(#p86a98683df)">
+     <use xlink:href="#m73afec9540" x="961.925181" y="270.165888" style="fill: #ffffff; stroke: #315eb5; stroke-width: 2.2"/>
+    </g>
+   </g>
+   <g id="PathCollection_2">
+    <defs>
+     <path id="mdde4fda2e1" d="M 0 6.123724 
+C 1.624031 6.123724 3.181764 5.47849 4.330127 4.330127 
+C 5.47849 3.181764 6.123724 1.624031 6.123724 0 
+C 6.123724 -1.624031 5.47849 -3.181764 4.330127 -4.330127 
+C 3.181764 -5.47849 1.624031 -6.123724 0 -6.123724 
+C -1.624031 -6.123724 -3.181764 -5.47849 -4.330127 -4.330127 
+C -5.47849 -3.181764 -6.123724 -1.624031 -6.123724 0 
+C -6.123724 1.624031 -5.47849 3.181764 -4.330127 4.330127 
+C -3.181764 5.47849 -1.624031 6.123724 0 6.123724 
+z
+" style="stroke: #17806b; stroke-width: 2.2"/>
+    </defs>
+    <g clip-path="url(#p86a98683df)">
+     <use xlink:href="#mdde4fda2e1" x="321.919027" y="301.071168" style="fill: #17806b; stroke: #17806b; stroke-width: 2.2"/>
+    </g>
+   </g>
+   <g id="PathCollection_3">
+    <defs>
+     <path id="mc1ead90d3e" d="M 0 6.123724 
+C 1.624031 6.123724 3.181764 5.47849 4.330127 4.330127 
+C 5.47849 3.181764 6.123724 1.624031 6.123724 0 
+C 6.123724 -1.624031 5.47849 -3.181764 4.330127 -4.330127 
+C 3.181764 -5.47849 1.624031 -6.123724 0 -6.123724 
+C -1.624031 -6.123724 -3.181764 -5.47849 -4.330127 -4.330127 
+C -5.47849 -3.181764 -6.123724 -1.624031 -6.123724 0 
+C -6.123724 1.624031 -5.47849 3.181764 -4.330127 4.330127 
+C -3.181764 5.47849 -1.624031 6.123724 0 6.123724 
+z
+" style="stroke: #b17c20; stroke-width: 2.2"/>
+    </defs>
+    <g clip-path="url(#p86a98683df)">
+     <use xlink:href="#mc1ead90d3e" x="652.652523" y="323.085888" style="fill: #b17c20; stroke: #b17c20; stroke-width: 2.2"/>
+    </g>
+   </g>
+   <g id="PathCollection_4">
+    <defs>
+     <path id="m87a195d8fa" d="M 0 6.123724 
+C 1.624031 6.123724 3.181764 5.47849 4.330127 4.330127 
+C 5.47849 3.181764 6.123724 1.624031 6.123724 0 
+C 6.123724 -1.624031 5.47849 -3.181764 4.330127 -4.330127 
+C 3.181764 -5.47849 1.624031 -6.123724 0 -6.123724 
+C -1.624031 -6.123724 -3.181764 -5.47849 -4.330127 -4.330127 
+C -5.47849 -3.181764 -6.123724 -1.624031 -6.123724 0 
+C -6.123724 1.624031 -5.47849 3.181764 -4.330127 4.330127 
+C -3.181764 5.47849 -1.624031 6.123724 0 6.123724 
+z
+" style="stroke: #805bb7; stroke-width: 2.2"/>
+    </defs>
+    <g clip-path="url(#p86a98683df)">
+     <use xlink:href="#m87a195d8fa" x="954.146081" y="270.165888" style="fill: #805bb7; stroke: #805bb7; stroke-width: 2.2"/>
+    </g>
+   </g>
+   <g id="PathCollection_5">
+    <defs>
+     <path id="m4d99206efc" d="M 0 6.123724 
+C 1.624031 6.123724 3.181764 5.47849 4.330127 4.330127 
+C 5.47849 3.181764 6.123724 1.624031 6.123724 0 
+C 6.123724 -1.624031 5.47849 -3.181764 4.330127 -4.330127 
+C 3.181764 -5.47849 1.624031 -6.123724 0 -6.123724 
+C -1.624031 -6.123724 -3.181764 -5.47849 -4.330127 -4.330127 
+C -5.47849 -3.181764 -6.123724 -1.624031 -6.123724 0 
+C -6.123724 1.624031 -5.47849 3.181764 -4.330127 4.330127 
+C -3.181764 5.47849 -1.624031 6.123724 0 6.123724 
+z
+" style="stroke: #657987; stroke-width: 2.2"/>
+    </defs>
+    <g clip-path="url(#p86a98683df)">
+     <use xlink:href="#m4d99206efc" x="194.265237" y="364.998528" style="fill: #657987; stroke: #657987; stroke-width: 2.2"/>
+    </g>
+   </g>
+  </g>
+  <g id="text_21">
+   <text style="font-weight: 700; font-size: 12px; font-family: 'Arial'; text-anchor: start; fill: #526579" x="69.12" y="23.976" transform="rotate(-0 69.12 23.976)">MAPEVOLVE  /  BENCHMARK RESULTS</text>
+  </g>
+  <g id="text_22">
+   <text style="font-weight: 700; font-size: 35px; font-family: 'Arial'; text-anchor: start; fill: #142638" x="69.12" y="66.096" transform="rotate(-0 69.12 66.096)">Adaptive trades some accuracy for much lower cost</text>
+  </g>
+  <g id="text_23">
+   <text style="font-size: 18px; font-family: 'Arial'; text-anchor: start; fill: #526579" x="69.12" y="100.44" transform="rotate(-0 69.12 100.44)">Historical mean VLM cost per 1,000 queries · all 192 cases · logarithmic cost axis</text>
+  </g>
+  <g id="text_24">
+   <text style="font-weight: 700; font-size: 21px; font-family: 'Arial'; text-anchor: start; fill: #142638" x="89.856" y="567.250365" transform="rotate(-0 89.856 567.250365)">Adaptive is ≈31× cheaper in VLM cost, with 7.3 percentage points less accuracy.</text>
+  </g>
+  <g id="text_25">
+   <text style="font-size: 11px; font-family: 'Arial'; text-anchor: start; fill: #526579" x="69.12" y="612.36" transform="rotate(-0 69.12 612.36)">VLM-only cost; TypeSafe/evaluation excluded. Pair GPT-5.1 cost is estimated; historical prices and execution differ.</text>
+  </g>
+  <g id="text_26">
+   <text style="font-size: 10.5px; font-family: 'Arial'; text-anchor: start; fill: #526579" x="69.12" y="631.152" transform="rotate(-0 69.12 631.152)">Binary task scoring · historical runs with different prompts/providers · landmark/factual keys await human review</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p86a98683df">
+   <rect x="138.24" y="155.52" width="910.08" height="317.52"/>
+  </clipPath>
+ </defs>
+</svg>

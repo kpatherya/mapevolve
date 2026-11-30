@@ -1,0 +1,103 @@
+{
+  "unique_reused_pairs": 291,
+  "new_case_model_pairs": 19,
+  "new_calls": [
+    {
+      "case_id": "MEI-LI-031",
+      "model_key": "GEMMA"
+    },
+    {
+      "case_id": "MEI-FR-005",
+      "model_key": "GEMMA"
+    },
+    {
+      "case_id": "MEI-FR-007",
+      "model_key": "GEMMA"
+    },
+    {
+      "case_id": "MEI-FR-016",
+      "model_key": "GEMMA"
+    },
+    {
+      "case_id": "MEI-FR-023",
+      "model_key": "GEMMA"
+    },
+    {
+      "case_id": "MEI-FR-024",
+      "model_key": "GEMMA"
+    },
+    {
+      "case_id": "MEI-FR-030",
+      "model_key": "GEMMA"
+    },
+    {
+      "case_id": "MEI-FR-031",
+      "model_key": "GEMMA"
+    },
+    {
+      "case_id": "MEI-FR-032",
+      "model_key": "GEMMA"
+    },
+    {
+      "case_id": "MEI-FR-033",
+      "model_key": "GEMMA"
+    },
+    {
+      "case_id": "MEI-FR-034",
+      "model_key": "GEMMA"
+    },
+    {
+      "case_id": "MEI-FR-035",
+      "model_key": "GEMMA"
+    },
+    {
+      "case_id": "MEI-FR-036",
+      "model_key": "GEMMA"
+    },
+    {
+      "case_id": "MEI-FR-037",
+      "model_key": "GEMMA"
+    },
+    {
+      "case_id": "MEI-FR-038",
+      "model_key": "GEMMA"
+    },
+    {
+      "case_id": "MEI-FR-039",
+      "model_key": "GEMMA"
+    },
+    {
+      "case_id": "MEI-FR-040",
+      "model_key": "GEMMA"
+    },
+    {
+      "case_id": "MEI-FR-041",
+      "model_key": "GEMMA"
+    },
+    {
+      "case_id": "MEI-FR-042",
+      "model_key": "GEMMA"
+    }
+  ],
+  "policy_model_counts": {
+    "best": {
+      "OPENAI_FRONTIER_VISION": 100
+    },
+    "adaptive": {
+      "GEMMA": 41,
+      "GEMMA3_4B": 9,
+      "GEMMA4_31B": 50
+    },
+    "cheap": {
+      "GEMMA": 51,
+      "GEMMA3_4B": 49
+    },
+    "best_overall": {
+      "OPENAI_FRONTIER_VISION": 100
+    },
+    "cheapest_overall": {
+      "GEMMA3_4B": 100
+    }
+  },
+  "expected_strategy_rows": 500
+}

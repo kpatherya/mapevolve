@@ -1,0 +1,2482 @@
+[
+  {
+    "case_id": "MEI-LI-001",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.00290625,
+    "judge_cost_usd": 0.00115625,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-001/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-LI-001",
+    "model_key": "GEMMA",
+    "reused": true,
+    "answer_cost_usd": 0.0001045,
+    "judge_cost_usd": 0.00127375,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-001/answers/GEMMA"
+  },
+  {
+    "case_id": "MEI-LI-001",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 4.415e-05,
+    "judge_cost_usd": 0.00112625,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-001/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-LI-002",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.00295625,
+    "judge_cost_usd": 0.00114875,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-002/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-LI-002",
+    "model_key": "GEMMA",
+    "reused": true,
+    "answer_cost_usd": 0.00011045,
+    "judge_cost_usd": 0.0012725,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-002/answers/GEMMA"
+  },
+  {
+    "case_id": "MEI-LI-002",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 4.475e-05,
+    "judge_cost_usd": 0.0012375,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-002/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-LI-003",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.00281625,
+    "judge_cost_usd": 0.0011725,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-003/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-LI-003",
+    "model_key": "GEMMA",
+    "reused": true,
+    "answer_cost_usd": 6.848e-05,
+    "judge_cost_usd": 0.00118375,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-003/answers/GEMMA"
+  },
+  {
+    "case_id": "MEI-LI-003",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 4.18e-05,
+    "judge_cost_usd": 0.0013525,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-003/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-LI-004",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.0028825,
+    "judge_cost_usd": 0.00123,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-004/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-LI-004",
+    "model_key": "GEMMA",
+    "reused": true,
+    "answer_cost_usd": 0.0001044,
+    "judge_cost_usd": 0.00121625,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-004/answers/GEMMA"
+  },
+  {
+    "case_id": "MEI-LI-004",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 4.44e-05,
+    "judge_cost_usd": 0.00119875,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-004/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-LI-005",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.00303625,
+    "judge_cost_usd": 0.0012025,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-005/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-LI-005",
+    "model_key": "GEMMA",
+    "reused": true,
+    "answer_cost_usd": 0.00012002,
+    "judge_cost_usd": 0.00119875,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-005/answers/GEMMA"
+  },
+  {
+    "case_id": "MEI-LI-005",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 4.36e-05,
+    "judge_cost_usd": 0.00119625,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-005/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-LI-006",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.00295875,
+    "judge_cost_usd": 0.00131125,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-006/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-LI-006",
+    "model_key": "GEMMA",
+    "reused": true,
+    "answer_cost_usd": 7.536e-05,
+    "judge_cost_usd": 0.00114875,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-006/answers/GEMMA"
+  },
+  {
+    "case_id": "MEI-LI-006",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 4.48e-05,
+    "judge_cost_usd": 0.00118125,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-006/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-LI-007",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.002825,
+    "judge_cost_usd": 0.00118125,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-007/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-LI-007",
+    "model_key": "GEMMA",
+    "reused": true,
+    "answer_cost_usd": 9.196e-05,
+    "judge_cost_usd": 0.00111,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-007/answers/GEMMA"
+  },
+  {
+    "case_id": "MEI-LI-007",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 4.18e-05,
+    "judge_cost_usd": 0.0012125,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-007/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-LI-008",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.00300625,
+    "judge_cost_usd": 0.0011775,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-008/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-LI-008",
+    "model_key": "GEMMA",
+    "reused": true,
+    "answer_cost_usd": 0.00012403,
+    "judge_cost_usd": 0.001265,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-008/answers/GEMMA"
+  },
+  {
+    "case_id": "MEI-LI-008",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 4.355e-05,
+    "judge_cost_usd": 0.00122875,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-008/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-LI-009",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.0030275,
+    "judge_cost_usd": 0.001155,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-009/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-LI-009",
+    "model_key": "GEMMA",
+    "reused": true,
+    "answer_cost_usd": 0.0001117,
+    "judge_cost_usd": 0.001215,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-009/answers/GEMMA"
+  },
+  {
+    "case_id": "MEI-LI-009",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 4.365e-05,
+    "judge_cost_usd": 0.00119375,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-009/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-LI-010",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.00297875,
+    "judge_cost_usd": 0.00109,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-010/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-LI-010",
+    "model_key": "GEMMA",
+    "reused": true,
+    "answer_cost_usd": 0.00010948,
+    "judge_cost_usd": 0.001335,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-010/answers/GEMMA"
+  },
+  {
+    "case_id": "MEI-LI-010",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 4.43e-05,
+    "judge_cost_usd": 0.00170125,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-010/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-LI-011",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.00320125,
+    "judge_cost_usd": 0.00115125,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-011/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-LI-011",
+    "model_key": "GEMMA",
+    "reused": true,
+    "answer_cost_usd": 0.0001084,
+    "judge_cost_usd": 0.00110625,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-011/answers/GEMMA"
+  },
+  {
+    "case_id": "MEI-LI-011",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 4.475e-05,
+    "judge_cost_usd": 0.00119125,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-011/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-LI-012",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.00328375,
+    "judge_cost_usd": 0.0012175,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-012/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-LI-012",
+    "model_key": "GEMMA",
+    "reused": true,
+    "answer_cost_usd": 0.00010216,
+    "judge_cost_usd": 0.00110875,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-012/answers/GEMMA"
+  },
+  {
+    "case_id": "MEI-LI-012",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 4.54e-05,
+    "judge_cost_usd": 0.0011775,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-012/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-LI-013",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.00303,
+    "judge_cost_usd": 0.00109625,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-013/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-LI-013",
+    "model_key": "GEMMA",
+    "reused": true,
+    "answer_cost_usd": 0.00010523,
+    "judge_cost_usd": 0.00118875,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-013/answers/GEMMA"
+  },
+  {
+    "case_id": "MEI-LI-013",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 6.42e-05,
+    "judge_cost_usd": 0.0011925,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-013/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-LI-014",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.00303375,
+    "judge_cost_usd": 0.0012025,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-014/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-LI-014",
+    "model_key": "GEMMA",
+    "reused": true,
+    "answer_cost_usd": 0.00012444,
+    "judge_cost_usd": 0.0015975,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-014/answers/GEMMA"
+  },
+  {
+    "case_id": "MEI-LI-014",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 4.415e-05,
+    "judge_cost_usd": 0.00107875,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-014/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-LI-015",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.0032925,
+    "judge_cost_usd": 0.00127125,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-015/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-LI-015",
+    "model_key": "GEMMA",
+    "reused": true,
+    "answer_cost_usd": 0.0001091,
+    "judge_cost_usd": 0.0010775,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-015/answers/GEMMA"
+  },
+  {
+    "case_id": "MEI-LI-015",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 4.39e-05,
+    "judge_cost_usd": 0.001045,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-015/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-LI-016",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.003035,
+    "judge_cost_usd": 0.0011525,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-016/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-LI-016",
+    "model_key": "GEMMA",
+    "reused": true,
+    "answer_cost_usd": 9.346e-05,
+    "judge_cost_usd": 0.00112,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-016/answers/GEMMA"
+  },
+  {
+    "case_id": "MEI-LI-016",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 4.35e-05,
+    "judge_cost_usd": 0.001095,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-016/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-LI-017",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.00304,
+    "judge_cost_usd": 0.0011475,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-017/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-LI-017",
+    "model_key": "GEMMA",
+    "reused": true,
+    "answer_cost_usd": 7.344e-05,
+    "judge_cost_usd": 0.0012475,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-017/answers/GEMMA"
+  },
+  {
+    "case_id": "MEI-LI-017",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 4.38e-05,
+    "judge_cost_usd": 0.00111125,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-017/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-LI-018",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.003095,
+    "judge_cost_usd": 0.00122375,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-018/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-LI-018",
+    "model_key": "GEMMA",
+    "reused": true,
+    "answer_cost_usd": 0.00010399,
+    "judge_cost_usd": 0.00108375,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-018/answers/GEMMA"
+  },
+  {
+    "case_id": "MEI-LI-018",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 4.535e-05,
+    "judge_cost_usd": 0.00110125,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-018/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-LI-019",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.00283625,
+    "judge_cost_usd": 0.00113,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-019/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-LI-019",
+    "model_key": "GEMMA",
+    "reused": true,
+    "answer_cost_usd": 0.00012926,
+    "judge_cost_usd": 0.00113375,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-019/answers/GEMMA"
+  },
+  {
+    "case_id": "MEI-LI-019",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 4.665e-05,
+    "judge_cost_usd": 0.0011425,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-019/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-LI-020",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.0026025,
+    "judge_cost_usd": 0.00120375,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-020/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-LI-020",
+    "model_key": "GEMMA",
+    "reused": true,
+    "answer_cost_usd": 9.596e-05,
+    "judge_cost_usd": 0.0011075,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-020/answers/GEMMA"
+  },
+  {
+    "case_id": "MEI-LI-020",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 4.44e-05,
+    "judge_cost_usd": 0.0011075,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-020/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-LI-021",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.00281,
+    "judge_cost_usd": 0.0012225,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-021/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-LI-021",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 4.185e-05,
+    "judge_cost_usd": 0.00122125,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-021/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-LI-022",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.00239125,
+    "judge_cost_usd": 0.00097375,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-022/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-LI-022",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 4.355e-05,
+    "judge_cost_usd": 0.00106,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-022/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-LI-023",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.00209,
+    "judge_cost_usd": 0.00092,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-023/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-LI-023",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 6.1275e-05,
+    "judge_cost_usd": 0.00140875,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-023/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-LI-024",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.00298625,
+    "judge_cost_usd": 0.0010775,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-024/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-LI-024",
+    "model_key": "GEMMA",
+    "reused": true,
+    "answer_cost_usd": 0.00010114,
+    "judge_cost_usd": 0.001535,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-024/answers/GEMMA"
+  },
+  {
+    "case_id": "MEI-LI-024",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 4.465e-05,
+    "judge_cost_usd": 0.00123375,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-024/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-LI-025",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.0024375,
+    "judge_cost_usd": 0.00096,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-025/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-LI-025",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 4.07e-05,
+    "judge_cost_usd": 0.0013425,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-025/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-LI-026",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.0026775,
+    "judge_cost_usd": 0.000935,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-026/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-LI-026",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 4.12e-05,
+    "judge_cost_usd": 0.00104375,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-026/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-LI-027",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.0030875,
+    "judge_cost_usd": 0.00122375,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-027/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-LI-027",
+    "model_key": "GEMMA",
+    "reused": true,
+    "answer_cost_usd": 0.00010357,
+    "judge_cost_usd": 0.0011975,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-027/answers/GEMMA"
+  },
+  {
+    "case_id": "MEI-LI-027",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 4.53e-05,
+    "judge_cost_usd": 0.00173625,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-027/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-LI-028",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.00256875,
+    "judge_cost_usd": 0.0011275,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-028/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-LI-028",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 4.185e-05,
+    "judge_cost_usd": 0.00103875,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-028/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-LI-029",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.00269625,
+    "judge_cost_usd": 0.001395,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-029/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-LI-029",
+    "model_key": "GEMMA",
+    "reused": true,
+    "answer_cost_usd": 0.00010289,
+    "judge_cost_usd": 0.0011025,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-029/answers/GEMMA"
+  },
+  {
+    "case_id": "MEI-LI-029",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 4.305e-05,
+    "judge_cost_usd": 0.0010825,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-029/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-LI-030",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.00256875,
+    "judge_cost_usd": 0.00098125,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-030/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-LI-030",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 4.175e-05,
+    "judge_cost_usd": 0.00114625,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-030/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-LI-031",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.00291375,
+    "judge_cost_usd": 0.0011575,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-031/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-LI-031",
+    "model_key": "GEMMA4_31B",
+    "reused": true,
+    "answer_cost_usd": 8.992e-05,
+    "judge_cost_usd": 0.00110125,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-031/answers/GEMMA4_31B"
+  },
+  {
+    "case_id": "MEI-LI-031",
+    "model_key": "GEMMA",
+    "reused": false,
+    "answer_cost_usd": 0.0001313,
+    "judge_cost_usd": 0.00120375,
+    "artifact_directory": "runs/benchmarks/mapevolve-five-policy-20261128/cases/MEI-LI-031/answers/GEMMA"
+  },
+  {
+    "case_id": "MEI-LI-031",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 4.43e-05,
+    "judge_cost_usd": 0.00114375,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-031/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-LI-032",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.00283,
+    "judge_cost_usd": 0.00106875,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-032/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-LI-032",
+    "model_key": "GEMMA",
+    "reused": true,
+    "answer_cost_usd": 0.00010348,
+    "judge_cost_usd": 0.00111875,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-032/answers/GEMMA"
+  },
+  {
+    "case_id": "MEI-LI-032",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 4.31e-05,
+    "judge_cost_usd": 0.00156875,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-032/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-LI-033",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.003155,
+    "judge_cost_usd": 0.00117625,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-033/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-LI-033",
+    "model_key": "GEMMA",
+    "reused": true,
+    "answer_cost_usd": 0.00010844,
+    "judge_cost_usd": 0.00163375,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-033/answers/GEMMA"
+  },
+  {
+    "case_id": "MEI-LI-033",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 4.275e-05,
+    "judge_cost_usd": 0.00109,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-033/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-LI-034",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.00281625,
+    "judge_cost_usd": 0.0010825,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-034/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-LI-034",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 7.0575e-05,
+    "judge_cost_usd": 0.00111875,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-034/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-LI-035",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.00325625,
+    "judge_cost_usd": 0.00116375,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-035/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-LI-035",
+    "model_key": "GEMMA",
+    "reused": true,
+    "answer_cost_usd": 0.0001152,
+    "judge_cost_usd": 0.00118375,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-035/answers/GEMMA"
+  },
+  {
+    "case_id": "MEI-LI-035",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 4.77e-05,
+    "judge_cost_usd": 0.00158125,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-035/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-LI-036",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.002815,
+    "judge_cost_usd": 0.00100625,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-036/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-LI-036",
+    "model_key": "GEMMA",
+    "reused": true,
+    "answer_cost_usd": 9.706e-05,
+    "judge_cost_usd": 0.00115125,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-036/answers/GEMMA"
+  },
+  {
+    "case_id": "MEI-LI-036",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 4.28e-05,
+    "judge_cost_usd": 0.00137125,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-036/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-LI-037",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.00311,
+    "judge_cost_usd": 0.0011625,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-037/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-LI-037",
+    "model_key": "GEMMA",
+    "reused": true,
+    "answer_cost_usd": 0.00012676,
+    "judge_cost_usd": 0.0011725,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-037/answers/GEMMA"
+  },
+  {
+    "case_id": "MEI-LI-037",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 4.585e-05,
+    "judge_cost_usd": 0.00114,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-037/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-LI-038",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.003185,
+    "judge_cost_usd": 0.00117375,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-038/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-LI-038",
+    "model_key": "GEMMA",
+    "reused": true,
+    "answer_cost_usd": 0.00012227,
+    "judge_cost_usd": 0.00120875,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-038/answers/GEMMA"
+  },
+  {
+    "case_id": "MEI-LI-038",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 4.2e-05,
+    "judge_cost_usd": 0.00116,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-038/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-LI-039",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.00218125,
+    "judge_cost_usd": 0.0009525,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-039/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-LI-039",
+    "model_key": "GEMMA",
+    "reused": true,
+    "answer_cost_usd": 0.00010781,
+    "judge_cost_usd": 0.001125,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-039/answers/GEMMA"
+  },
+  {
+    "case_id": "MEI-LI-039",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 4.265e-05,
+    "judge_cost_usd": 0.00114,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-039/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-LI-040",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.0031725,
+    "judge_cost_usd": 0.001045,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-040/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-LI-040",
+    "model_key": "GEMMA",
+    "reused": true,
+    "answer_cost_usd": 7.088e-05,
+    "judge_cost_usd": 0.00118625,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-040/answers/GEMMA"
+  },
+  {
+    "case_id": "MEI-LI-040",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 4.49e-05,
+    "judge_cost_usd": 0.00157375,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-040/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-LI-041",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.00268125,
+    "judge_cost_usd": 0.0011575,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-041/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-LI-041",
+    "model_key": "GEMMA",
+    "reused": true,
+    "answer_cost_usd": 0.0001141,
+    "judge_cost_usd": 0.0011775,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-041/answers/GEMMA"
+  },
+  {
+    "case_id": "MEI-LI-041",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 4.485e-05,
+    "judge_cost_usd": 0.00115,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-041/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-LI-042",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.00300375,
+    "judge_cost_usd": 0.00114375,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-042/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-LI-042",
+    "model_key": "GEMMA",
+    "reused": true,
+    "answer_cost_usd": 0.00010166,
+    "judge_cost_usd": 0.00112375,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-042/answers/GEMMA"
+  },
+  {
+    "case_id": "MEI-LI-042",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 4.625e-05,
+    "judge_cost_usd": 0.001235,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-042/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-LI-043",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.00262125,
+    "judge_cost_usd": 0.00099125,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-043/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-LI-043",
+    "model_key": "GEMMA",
+    "reused": true,
+    "answer_cost_usd": 0.0001154,
+    "judge_cost_usd": 0.00114,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-043/answers/GEMMA"
+  },
+  {
+    "case_id": "MEI-LI-043",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 4.66e-05,
+    "judge_cost_usd": 0.00113875,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-043/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-LI-044",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.00298375,
+    "judge_cost_usd": 0.00119875,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-044/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-LI-044",
+    "model_key": "GEMMA",
+    "reused": true,
+    "answer_cost_usd": 0.00012538,
+    "judge_cost_usd": 0.00155125,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-044/answers/GEMMA"
+  },
+  {
+    "case_id": "MEI-LI-044",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 6.6975e-05,
+    "judge_cost_usd": 0.00112625,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-044/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-LI-045",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.00298375,
+    "judge_cost_usd": 0.00118,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-045/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-LI-045",
+    "model_key": "GEMMA",
+    "reused": true,
+    "answer_cost_usd": 9.818e-05,
+    "judge_cost_usd": 0.0011725,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-045/answers/GEMMA"
+  },
+  {
+    "case_id": "MEI-LI-045",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 4.295e-05,
+    "judge_cost_usd": 0.00116625,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-045/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-LI-046",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.00314,
+    "judge_cost_usd": 0.00111625,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-046/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-LI-046",
+    "model_key": "GEMMA",
+    "reused": true,
+    "answer_cost_usd": 7.963e-05,
+    "judge_cost_usd": 0.00161125,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-046/answers/GEMMA"
+  },
+  {
+    "case_id": "MEI-LI-046",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 4.23e-05,
+    "judge_cost_usd": 0.001495,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-046/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-LI-047",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.0030675,
+    "judge_cost_usd": 0.00101875,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-047/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-LI-047",
+    "model_key": "GEMMA",
+    "reused": true,
+    "answer_cost_usd": 0.00012107,
+    "judge_cost_usd": 0.00111875,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-047/answers/GEMMA"
+  },
+  {
+    "case_id": "MEI-LI-047",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 4.09e-05,
+    "judge_cost_usd": 0.00148375,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-047/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-LI-048",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.00281375,
+    "judge_cost_usd": 0.0012075,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-048/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-LI-048",
+    "model_key": "GEMMA",
+    "reused": true,
+    "answer_cost_usd": 9.536e-05,
+    "judge_cost_usd": 0.00121375,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-048/answers/GEMMA"
+  },
+  {
+    "case_id": "MEI-LI-048",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 4.365e-05,
+    "judge_cost_usd": 0.00117,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-048/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-LI-049",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.0027475,
+    "judge_cost_usd": 0.001185,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-049/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-LI-049",
+    "model_key": "GEMMA",
+    "reused": true,
+    "answer_cost_usd": 7.112e-05,
+    "judge_cost_usd": 0.001085,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-049/answers/GEMMA"
+  },
+  {
+    "case_id": "MEI-LI-049",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 4.505e-05,
+    "judge_cost_usd": 0.001125,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-049/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-LI-050",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.0026625,
+    "judge_cost_usd": 0.00107625,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-050/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-LI-050",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 4.46e-05,
+    "judge_cost_usd": 0.0011525,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-LI-050/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-FR-001",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.00310125,
+    "judge_cost_usd": 0.0010575,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-001/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-FR-001",
+    "model_key": "GEMMA",
+    "reused": true,
+    "answer_cost_usd": 0.00011214,
+    "judge_cost_usd": 0.00149875,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-001/answers/GEMMA"
+  },
+  {
+    "case_id": "MEI-FR-001",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 7.1325e-05,
+    "judge_cost_usd": 0.0019275,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-001/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-FR-002",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.0026175,
+    "judge_cost_usd": 0.00098,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-002/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-FR-002",
+    "model_key": "GEMMA4_31B",
+    "reused": true,
+    "answer_cost_usd": 8.52e-05,
+    "judge_cost_usd": 0.0009925,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-002/answers/GEMMA4_31B"
+  },
+  {
+    "case_id": "MEI-FR-002",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 4.93e-05,
+    "judge_cost_usd": 0.00110875,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-002/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-FR-003",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.00326125,
+    "judge_cost_usd": 0.00115875,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-003/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-FR-003",
+    "model_key": "GEMMA4_31B",
+    "reused": true,
+    "answer_cost_usd": 9.136e-05,
+    "judge_cost_usd": 0.00114125,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-003/answers/GEMMA4_31B"
+  },
+  {
+    "case_id": "MEI-FR-003",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 4.795e-05,
+    "judge_cost_usd": 0.0014125,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-003/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-FR-004",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.00306125,
+    "judge_cost_usd": 0.001215,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-004/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-FR-004",
+    "model_key": "GEMMA4_31B",
+    "reused": true,
+    "answer_cost_usd": 0.00010678,
+    "judge_cost_usd": 0.00115125,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-004/answers/GEMMA4_31B"
+  },
+  {
+    "case_id": "MEI-FR-004",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 4.775e-05,
+    "judge_cost_usd": 0.00115875,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-004/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-FR-005",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.00298375,
+    "judge_cost_usd": 0.00098625,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-005/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-FR-005",
+    "model_key": "GEMMA4_31B",
+    "reused": true,
+    "answer_cost_usd": 0.00011694,
+    "judge_cost_usd": 0.00102125,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-005/answers/GEMMA4_31B"
+  },
+  {
+    "case_id": "MEI-FR-005",
+    "model_key": "GEMMA",
+    "reused": false,
+    "answer_cost_usd": 0.00011356,
+    "judge_cost_usd": 0.0010375,
+    "artifact_directory": "runs/benchmarks/mapevolve-five-policy-20261128/cases/MEI-FR-005/answers/GEMMA"
+  },
+  {
+    "case_id": "MEI-FR-005",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 4.375e-05,
+    "judge_cost_usd": 0.00109625,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-005/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-FR-006",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.00316125,
+    "judge_cost_usd": 0.00111875,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-006/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-FR-006",
+    "model_key": "GEMMA4_31B",
+    "reused": true,
+    "answer_cost_usd": 8.354e-05,
+    "judge_cost_usd": 0.00112125,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-006/answers/GEMMA4_31B"
+  },
+  {
+    "case_id": "MEI-FR-006",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 4.81e-05,
+    "judge_cost_usd": 0.0014425,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-006/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-FR-007",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.00287,
+    "judge_cost_usd": 0.00115125,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-007/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-FR-007",
+    "model_key": "GEMMA4_31B",
+    "reused": true,
+    "answer_cost_usd": 0.00010032,
+    "judge_cost_usd": 0.00112,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-007/answers/GEMMA4_31B"
+  },
+  {
+    "case_id": "MEI-FR-007",
+    "model_key": "GEMMA",
+    "reused": false,
+    "answer_cost_usd": 0.0001032,
+    "judge_cost_usd": 0.0010825,
+    "artifact_directory": "runs/benchmarks/mapevolve-five-policy-20261128/cases/MEI-FR-007/answers/GEMMA"
+  },
+  {
+    "case_id": "MEI-FR-007",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 5.29e-05,
+    "judge_cost_usd": 0.002215,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-007/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-FR-008",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.00297625,
+    "judge_cost_usd": 0.00113125,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-008/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-FR-008",
+    "model_key": "GEMMA4_31B",
+    "reused": true,
+    "answer_cost_usd": 8.71e-05,
+    "judge_cost_usd": 0.00103875,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-008/answers/GEMMA4_31B"
+  },
+  {
+    "case_id": "MEI-FR-008",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 4.895e-05,
+    "judge_cost_usd": 0.00111125,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-008/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-FR-009",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.00323,
+    "judge_cost_usd": 0.00111,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-009/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-FR-009",
+    "model_key": "GEMMA4_31B",
+    "reused": true,
+    "answer_cost_usd": 0.0001302,
+    "judge_cost_usd": 0.0011425,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-009/answers/GEMMA4_31B"
+  },
+  {
+    "case_id": "MEI-FR-009",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 5.415e-05,
+    "judge_cost_usd": 0.0012075,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-009/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-FR-010",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.003135,
+    "judge_cost_usd": 0.00115625,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-010/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-FR-010",
+    "model_key": "GEMMA4_31B",
+    "reused": true,
+    "answer_cost_usd": 9.074e-05,
+    "judge_cost_usd": 0.00118375,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-010/answers/GEMMA4_31B"
+  },
+  {
+    "case_id": "MEI-FR-010",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 4.965e-05,
+    "judge_cost_usd": 0.0019,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-010/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-FR-011",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.0030225,
+    "judge_cost_usd": 0.00104625,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-011/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-FR-011",
+    "model_key": "GEMMA4_31B",
+    "reused": true,
+    "answer_cost_usd": 0.00012981,
+    "judge_cost_usd": 0.00104875,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-011/answers/GEMMA4_31B"
+  },
+  {
+    "case_id": "MEI-FR-011",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 5.215e-05,
+    "judge_cost_usd": 0.00155,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-011/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-FR-012",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.00342125,
+    "judge_cost_usd": 0.00122375,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-012/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-FR-012",
+    "model_key": "GEMMA4_31B",
+    "reused": true,
+    "answer_cost_usd": 0.00015195,
+    "judge_cost_usd": 0.00130875,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-012/answers/GEMMA4_31B"
+  },
+  {
+    "case_id": "MEI-FR-012",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 5.01e-05,
+    "judge_cost_usd": 0.0014,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-012/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-FR-013",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.003645,
+    "judge_cost_usd": 0.00132125,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-013/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-FR-013",
+    "model_key": "GEMMA4_31B",
+    "reused": true,
+    "answer_cost_usd": 0.00010902,
+    "judge_cost_usd": 0.00131625,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-013/answers/GEMMA4_31B"
+  },
+  {
+    "case_id": "MEI-FR-013",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 5.195e-05,
+    "judge_cost_usd": 0.00155875,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-013/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-FR-014",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.00310625,
+    "judge_cost_usd": 0.00105,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-014/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-FR-014",
+    "model_key": "GEMMA4_31B",
+    "reused": true,
+    "answer_cost_usd": 8.078e-05,
+    "judge_cost_usd": 0.00102625,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-014/answers/GEMMA4_31B"
+  },
+  {
+    "case_id": "MEI-FR-014",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 5.085e-05,
+    "judge_cost_usd": 0.00107375,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-014/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-FR-015",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.00244625,
+    "judge_cost_usd": 0.0010925,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-015/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-FR-015",
+    "model_key": "GEMMA4_31B",
+    "reused": true,
+    "answer_cost_usd": 0.0001218,
+    "judge_cost_usd": 0.00110625,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-015/answers/GEMMA4_31B"
+  },
+  {
+    "case_id": "MEI-FR-015",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 4.905e-05,
+    "judge_cost_usd": 0.00116625,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-015/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-FR-016",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.00276625,
+    "judge_cost_usd": 0.00119625,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-016/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-FR-016",
+    "model_key": "GEMMA4_31B",
+    "reused": true,
+    "answer_cost_usd": 0.0001218,
+    "judge_cost_usd": 0.00106875,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-016/answers/GEMMA4_31B"
+  },
+  {
+    "case_id": "MEI-FR-016",
+    "model_key": "GEMMA",
+    "reused": false,
+    "answer_cost_usd": 7.992e-05,
+    "judge_cost_usd": 0.001215,
+    "artifact_directory": "runs/benchmarks/mapevolve-five-policy-20261128/cases/MEI-FR-016/answers/GEMMA"
+  },
+  {
+    "case_id": "MEI-FR-016",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 4.785e-05,
+    "judge_cost_usd": 0.0011475,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-016/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-FR-017",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.00262875,
+    "judge_cost_usd": 0.001035,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-017/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-FR-017",
+    "model_key": "GEMMA4_31B",
+    "reused": true,
+    "answer_cost_usd": 0.00011904,
+    "judge_cost_usd": 0.00103875,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-017/answers/GEMMA4_31B"
+  },
+  {
+    "case_id": "MEI-FR-017",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 5.175e-05,
+    "judge_cost_usd": 0.001735,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-017/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-FR-018",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.002225,
+    "judge_cost_usd": 0.00097,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-018/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-FR-018",
+    "model_key": "GEMMA4_31B",
+    "reused": true,
+    "answer_cost_usd": 0.000132165,
+    "judge_cost_usd": 0.0009875,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-018/answers/GEMMA4_31B"
+  },
+  {
+    "case_id": "MEI-FR-018",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 4.96e-05,
+    "judge_cost_usd": 0.0010325,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-018/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-FR-019",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.00311875,
+    "judge_cost_usd": 0.0011025,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-019/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-FR-019",
+    "model_key": "GEMMA4_31B",
+    "reused": true,
+    "answer_cost_usd": 9.374e-05,
+    "judge_cost_usd": 0.00109,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-019/answers/GEMMA4_31B"
+  },
+  {
+    "case_id": "MEI-FR-019",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 5.005e-05,
+    "judge_cost_usd": 0.00165875,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-019/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-FR-020",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.00358625,
+    "judge_cost_usd": 0.00122375,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-020/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-FR-020",
+    "model_key": "GEMMA4_31B",
+    "reused": true,
+    "answer_cost_usd": 0.0001484,
+    "judge_cost_usd": 0.00127875,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-020/answers/GEMMA4_31B"
+  },
+  {
+    "case_id": "MEI-FR-020",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 4.695e-05,
+    "judge_cost_usd": 0.001595,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-020/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-FR-021",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.00309125,
+    "judge_cost_usd": 0.00098,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-021/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-FR-021",
+    "model_key": "GEMMA4_31B",
+    "reused": true,
+    "answer_cost_usd": 0.00012125,
+    "judge_cost_usd": 0.001,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-021/answers/GEMMA4_31B"
+  },
+  {
+    "case_id": "MEI-FR-021",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 4.79e-05,
+    "judge_cost_usd": 0.0014675,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-021/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-FR-022",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.00317125,
+    "judge_cost_usd": 0.00115625,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-022/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-FR-022",
+    "model_key": "GEMMA4_31B",
+    "reused": true,
+    "answer_cost_usd": 9.978e-05,
+    "judge_cost_usd": 0.00113125,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-022/answers/GEMMA4_31B"
+  },
+  {
+    "case_id": "MEI-FR-022",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 5.18e-05,
+    "judge_cost_usd": 0.00121375,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-022/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-FR-023",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.00290675,
+    "judge_cost_usd": 0.0014375,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-023/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-FR-023",
+    "model_key": "GEMMA4_31B",
+    "reused": true,
+    "answer_cost_usd": 0.0001782,
+    "judge_cost_usd": 0.001325,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-023/answers/GEMMA4_31B"
+  },
+  {
+    "case_id": "MEI-FR-023",
+    "model_key": "GEMMA",
+    "reused": false,
+    "answer_cost_usd": 7.944e-05,
+    "judge_cost_usd": 0.0013825,
+    "artifact_directory": "runs/benchmarks/mapevolve-five-policy-20261128/cases/MEI-FR-023/answers/GEMMA"
+  },
+  {
+    "case_id": "MEI-FR-023",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 4.685e-05,
+    "judge_cost_usd": 0.00199125,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-023/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-FR-024",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.0032275,
+    "judge_cost_usd": 0.0011175,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-024/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-FR-024",
+    "model_key": "GEMMA4_31B",
+    "reused": true,
+    "answer_cost_usd": 0.00012715,
+    "judge_cost_usd": 0.001115,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-024/answers/GEMMA4_31B"
+  },
+  {
+    "case_id": "MEI-FR-024",
+    "model_key": "GEMMA",
+    "reused": false,
+    "answer_cost_usd": 0.0001081,
+    "judge_cost_usd": 0.0012,
+    "artifact_directory": "runs/benchmarks/mapevolve-five-policy-20261128/cases/MEI-FR-024/answers/GEMMA"
+  },
+  {
+    "case_id": "MEI-FR-024",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 4.8e-05,
+    "judge_cost_usd": 0.00145625,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-024/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-FR-025",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.00330375,
+    "judge_cost_usd": 0.00106625,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-025/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-FR-025",
+    "model_key": "GEMMA4_31B",
+    "reused": true,
+    "answer_cost_usd": 0.00011404,
+    "judge_cost_usd": 0.0010625,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-025/answers/GEMMA4_31B"
+  },
+  {
+    "case_id": "MEI-FR-025",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 5.015e-05,
+    "judge_cost_usd": 0.0018875,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-025/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-FR-026",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.0033425,
+    "judge_cost_usd": 0.00114875,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-026/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-FR-026",
+    "model_key": "GEMMA4_31B",
+    "reused": true,
+    "answer_cost_usd": 0.0001451,
+    "judge_cost_usd": 0.00112875,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-026/answers/GEMMA4_31B"
+  },
+  {
+    "case_id": "MEI-FR-026",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 7.7625e-05,
+    "judge_cost_usd": 0.00177,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-026/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-FR-027",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.0028375,
+    "judge_cost_usd": 0.00095125,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-027/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-FR-027",
+    "model_key": "GEMMA4_31B",
+    "reused": true,
+    "answer_cost_usd": 8.466e-05,
+    "judge_cost_usd": 0.00103,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-027/answers/GEMMA4_31B"
+  },
+  {
+    "case_id": "MEI-FR-027",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 4.295e-05,
+    "judge_cost_usd": 0.001475,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-027/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-FR-028",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.003005,
+    "judge_cost_usd": 0.001065,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-028/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-FR-028",
+    "model_key": "GEMMA4_31B",
+    "reused": true,
+    "answer_cost_usd": 9.634e-05,
+    "judge_cost_usd": 0.00110125,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-028/answers/GEMMA4_31B"
+  },
+  {
+    "case_id": "MEI-FR-028",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 5e-05,
+    "judge_cost_usd": 0.00187625,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-028/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-FR-029",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.00340125,
+    "judge_cost_usd": 0.00133875,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-029/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-FR-029",
+    "model_key": "GEMMA4_31B",
+    "reused": true,
+    "answer_cost_usd": 0.00015625,
+    "judge_cost_usd": 0.00138875,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-029/answers/GEMMA4_31B"
+  },
+  {
+    "case_id": "MEI-FR-029",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 5.54e-05,
+    "judge_cost_usd": 0.00144875,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-029/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-FR-030",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.0032475,
+    "judge_cost_usd": 0.00110375,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-030/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-FR-030",
+    "model_key": "GEMMA4_31B",
+    "reused": true,
+    "answer_cost_usd": 0.000156,
+    "judge_cost_usd": 0.00117125,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-030/answers/GEMMA4_31B"
+  },
+  {
+    "case_id": "MEI-FR-030",
+    "model_key": "GEMMA",
+    "reused": false,
+    "answer_cost_usd": 0.0001249,
+    "judge_cost_usd": 0.00125625,
+    "artifact_directory": "runs/benchmarks/mapevolve-five-policy-20261128/cases/MEI-FR-030/answers/GEMMA"
+  },
+  {
+    "case_id": "MEI-FR-030",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 5.5e-05,
+    "judge_cost_usd": 0.001345,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-030/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-FR-031",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.0016305,
+    "judge_cost_usd": 0.00104375,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-031/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-FR-031",
+    "model_key": "GEMMA4_31B",
+    "reused": true,
+    "answer_cost_usd": 0.0001189,
+    "judge_cost_usd": 0.00103375,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-031/answers/GEMMA4_31B"
+  },
+  {
+    "case_id": "MEI-FR-031",
+    "model_key": "GEMMA",
+    "reused": false,
+    "answer_cost_usd": 7.096e-05,
+    "judge_cost_usd": 0.0012,
+    "artifact_directory": "runs/benchmarks/mapevolve-five-policy-20261128/cases/MEI-FR-031/answers/GEMMA"
+  },
+  {
+    "case_id": "MEI-FR-031",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 4.835e-05,
+    "judge_cost_usd": 0.001135,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-031/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-FR-032",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.0025025,
+    "judge_cost_usd": 0.00102375,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-032/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-FR-032",
+    "model_key": "GEMMA4_31B",
+    "reused": true,
+    "answer_cost_usd": 0.00011421,
+    "judge_cost_usd": 0.00098125,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-032/answers/GEMMA4_31B"
+  },
+  {
+    "case_id": "MEI-FR-032",
+    "model_key": "GEMMA",
+    "reused": false,
+    "answer_cost_usd": 7.826e-05,
+    "judge_cost_usd": 0.00114,
+    "artifact_directory": "runs/benchmarks/mapevolve-five-policy-20261128/cases/MEI-FR-032/answers/GEMMA"
+  },
+  {
+    "case_id": "MEI-FR-032",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 4.725e-05,
+    "judge_cost_usd": 0.00113125,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-032/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-FR-033",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.0013605,
+    "judge_cost_usd": 0.00102375,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-033/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-FR-033",
+    "model_key": "GEMMA4_31B",
+    "reused": true,
+    "answer_cost_usd": 0.0001157,
+    "judge_cost_usd": 0.00103375,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-033/answers/GEMMA4_31B"
+  },
+  {
+    "case_id": "MEI-FR-033",
+    "model_key": "GEMMA",
+    "reused": false,
+    "answer_cost_usd": 9.773e-05,
+    "judge_cost_usd": 0.0012075,
+    "artifact_directory": "runs/benchmarks/mapevolve-five-policy-20261128/cases/MEI-FR-033/answers/GEMMA"
+  },
+  {
+    "case_id": "MEI-FR-033",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 4.665e-05,
+    "judge_cost_usd": 0.00119375,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-033/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-FR-034",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.0025325,
+    "judge_cost_usd": 0.00102375,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-034/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-FR-034",
+    "model_key": "GEMMA4_31B",
+    "reused": true,
+    "answer_cost_usd": 0.0001191,
+    "judge_cost_usd": 0.0011025,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-034/answers/GEMMA4_31B"
+  },
+  {
+    "case_id": "MEI-FR-034",
+    "model_key": "GEMMA",
+    "reused": false,
+    "answer_cost_usd": 8.459e-05,
+    "judge_cost_usd": 0.0011725,
+    "artifact_directory": "runs/benchmarks/mapevolve-five-policy-20261128/cases/MEI-FR-034/answers/GEMMA"
+  },
+  {
+    "case_id": "MEI-FR-034",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 4.835e-05,
+    "judge_cost_usd": 0.0011775,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-034/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-FR-035",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.0024525,
+    "judge_cost_usd": 0.00103375,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-035/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-FR-035",
+    "model_key": "GEMMA4_31B",
+    "reused": true,
+    "answer_cost_usd": 0.0001181,
+    "judge_cost_usd": 0.00100125,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-035/answers/GEMMA4_31B"
+  },
+  {
+    "case_id": "MEI-FR-035",
+    "model_key": "GEMMA",
+    "reused": false,
+    "answer_cost_usd": 6.68e-05,
+    "judge_cost_usd": 0.00143125,
+    "artifact_directory": "runs/benchmarks/mapevolve-five-policy-20261128/cases/MEI-FR-035/answers/GEMMA"
+  },
+  {
+    "case_id": "MEI-FR-035",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 4.865e-05,
+    "judge_cost_usd": 0.00116125,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-035/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-FR-036",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.0013905,
+    "judge_cost_usd": 0.00104375,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-036/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-FR-036",
+    "model_key": "GEMMA4_31B",
+    "reused": true,
+    "answer_cost_usd": 8.178e-05,
+    "judge_cost_usd": 0.00106125,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-036/answers/GEMMA4_31B"
+  },
+  {
+    "case_id": "MEI-FR-036",
+    "model_key": "GEMMA",
+    "reused": false,
+    "answer_cost_usd": 8.284e-05,
+    "judge_cost_usd": 0.00110625,
+    "artifact_directory": "runs/benchmarks/mapevolve-five-policy-20261128/cases/MEI-FR-036/answers/GEMMA"
+  },
+  {
+    "case_id": "MEI-FR-036",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 4.665e-05,
+    "judge_cost_usd": 0.00113375,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-036/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-FR-037",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.00388125,
+    "judge_cost_usd": 0.00116375,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-037/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-FR-037",
+    "model_key": "GEMMA4_31B",
+    "reused": true,
+    "answer_cost_usd": 0.00010628,
+    "judge_cost_usd": 0.00114875,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-037/answers/GEMMA4_31B"
+  },
+  {
+    "case_id": "MEI-FR-037",
+    "model_key": "GEMMA",
+    "reused": false,
+    "answer_cost_usd": 0.00014015,
+    "judge_cost_usd": 0.001235,
+    "artifact_directory": "runs/benchmarks/mapevolve-five-policy-20261128/cases/MEI-FR-037/answers/GEMMA"
+  },
+  {
+    "case_id": "MEI-FR-037",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 4.595e-05,
+    "judge_cost_usd": 0.00150125,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-037/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-FR-038",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.00332125,
+    "judge_cost_usd": 0.00114375,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-038/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-FR-038",
+    "model_key": "GEMMA4_31B",
+    "reused": true,
+    "answer_cost_usd": 0.00010536,
+    "judge_cost_usd": 0.00115625,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-038/answers/GEMMA4_31B"
+  },
+  {
+    "case_id": "MEI-FR-038",
+    "model_key": "GEMMA",
+    "reused": false,
+    "answer_cost_usd": 0.00011046,
+    "judge_cost_usd": 0.00130875,
+    "artifact_directory": "runs/benchmarks/mapevolve-five-policy-20261128/cases/MEI-FR-038/answers/GEMMA"
+  },
+  {
+    "case_id": "MEI-FR-038",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 4.95e-05,
+    "judge_cost_usd": 0.0015625,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-038/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-FR-039",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.00344125,
+    "judge_cost_usd": 0.0012325,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-039/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-FR-039",
+    "model_key": "GEMMA4_31B",
+    "reused": true,
+    "answer_cost_usd": 0.0001093,
+    "judge_cost_usd": 0.001145,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-039/answers/GEMMA4_31B"
+  },
+  {
+    "case_id": "MEI-FR-039",
+    "model_key": "GEMMA",
+    "reused": false,
+    "answer_cost_usd": 0.00013499,
+    "judge_cost_usd": 0.00124625,
+    "artifact_directory": "runs/benchmarks/mapevolve-five-policy-20261128/cases/MEI-FR-039/answers/GEMMA"
+  },
+  {
+    "case_id": "MEI-FR-039",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 6.48e-05,
+    "judge_cost_usd": 0.00113625,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-039/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-FR-040",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.002348,
+    "judge_cost_usd": 0.00115625,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-040/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-FR-040",
+    "model_key": "GEMMA4_31B",
+    "reused": true,
+    "answer_cost_usd": 0.00010662,
+    "judge_cost_usd": 0.0012675,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-040/answers/GEMMA4_31B"
+  },
+  {
+    "case_id": "MEI-FR-040",
+    "model_key": "GEMMA",
+    "reused": false,
+    "answer_cost_usd": 0.0001307,
+    "judge_cost_usd": 0.00168125,
+    "artifact_directory": "runs/benchmarks/mapevolve-five-policy-20261128/cases/MEI-FR-040/answers/GEMMA"
+  },
+  {
+    "case_id": "MEI-FR-040",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 4.505e-05,
+    "judge_cost_usd": 0.00137125,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-040/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-FR-041",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.00291125,
+    "judge_cost_usd": 0.00126375,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-041/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-FR-041",
+    "model_key": "GEMMA4_31B",
+    "reused": true,
+    "answer_cost_usd": 0.00010626,
+    "judge_cost_usd": 0.00121,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-041/answers/GEMMA4_31B"
+  },
+  {
+    "case_id": "MEI-FR-041",
+    "model_key": "GEMMA",
+    "reused": false,
+    "answer_cost_usd": 9.548e-05,
+    "judge_cost_usd": 0.00141,
+    "artifact_directory": "runs/benchmarks/mapevolve-five-policy-20261128/cases/MEI-FR-041/answers/GEMMA"
+  },
+  {
+    "case_id": "MEI-FR-041",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 5.1e-05,
+    "judge_cost_usd": 0.001815,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-041/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-FR-042",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.003115,
+    "judge_cost_usd": 0.00118625,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-042/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-FR-042",
+    "model_key": "GEMMA4_31B",
+    "reused": true,
+    "answer_cost_usd": 9.476e-05,
+    "judge_cost_usd": 0.00119875,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-042/answers/GEMMA4_31B"
+  },
+  {
+    "case_id": "MEI-FR-042",
+    "model_key": "GEMMA",
+    "reused": false,
+    "answer_cost_usd": 0.00010433,
+    "judge_cost_usd": 0.0011525,
+    "artifact_directory": "runs/benchmarks/mapevolve-five-policy-20261128/cases/MEI-FR-042/answers/GEMMA"
+  },
+  {
+    "case_id": "MEI-FR-042",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 4.17e-05,
+    "judge_cost_usd": 0.0014425,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-042/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-FR-043",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.0019955,
+    "judge_cost_usd": 0.0011,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-043/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-FR-043",
+    "model_key": "GEMMA4_31B",
+    "reused": true,
+    "answer_cost_usd": 7.704e-05,
+    "judge_cost_usd": 0.00122375,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-043/answers/GEMMA4_31B"
+  },
+  {
+    "case_id": "MEI-FR-043",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 4.145e-05,
+    "judge_cost_usd": 0.00134375,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-043/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-FR-044",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.00196925,
+    "judge_cost_usd": 0.00119625,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-044/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-FR-044",
+    "model_key": "GEMMA4_31B",
+    "reused": true,
+    "answer_cost_usd": 0.00012465,
+    "judge_cost_usd": 0.0011175,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-044/answers/GEMMA4_31B"
+  },
+  {
+    "case_id": "MEI-FR-044",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 7.11e-05,
+    "judge_cost_usd": 0.0011725,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-044/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-FR-045",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.0019455,
+    "judge_cost_usd": 0.00109625,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-045/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-FR-045",
+    "model_key": "GEMMA4_31B",
+    "reused": true,
+    "answer_cost_usd": 7.704e-05,
+    "judge_cost_usd": 0.00109375,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-045/answers/GEMMA4_31B"
+  },
+  {
+    "case_id": "MEI-FR-045",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 6.1125e-05,
+    "judge_cost_usd": 0.00123625,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-045/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-FR-046",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.0023405,
+    "judge_cost_usd": 0.001175,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-046/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-FR-046",
+    "model_key": "GEMMA4_31B",
+    "reused": true,
+    "answer_cost_usd": 8.176e-05,
+    "judge_cost_usd": 0.0012975,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-046/answers/GEMMA4_31B"
+  },
+  {
+    "case_id": "MEI-FR-046",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 4.46e-05,
+    "judge_cost_usd": 0.00120125,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-046/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-FR-047",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.00275875,
+    "judge_cost_usd": 0.0011475,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-047/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-FR-047",
+    "model_key": "GEMMA4_31B",
+    "reused": true,
+    "answer_cost_usd": 7.476e-05,
+    "judge_cost_usd": 0.00109625,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-047/answers/GEMMA4_31B"
+  },
+  {
+    "case_id": "MEI-FR-047",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 4.07e-05,
+    "judge_cost_usd": 0.00112125,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-047/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-FR-048",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.002158,
+    "judge_cost_usd": 0.00114375,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-048/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-FR-048",
+    "model_key": "GEMMA4_31B",
+    "reused": true,
+    "answer_cost_usd": 0.0001041,
+    "judge_cost_usd": 0.001285,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-048/answers/GEMMA4_31B"
+  },
+  {
+    "case_id": "MEI-FR-048",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 6.6075e-05,
+    "judge_cost_usd": 0.00122875,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-048/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-FR-049",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.00194675,
+    "judge_cost_usd": 0.00116875,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-049/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-FR-049",
+    "model_key": "GEMMA4_31B",
+    "reused": true,
+    "answer_cost_usd": 8.02e-05,
+    "judge_cost_usd": 0.0012825,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-049/answers/GEMMA4_31B"
+  },
+  {
+    "case_id": "MEI-FR-049",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 4.13e-05,
+    "judge_cost_usd": 0.00113625,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-049/answers/GEMMA3_4B"
+  },
+  {
+    "case_id": "MEI-FR-050",
+    "model_key": "OPENAI_FRONTIER_VISION",
+    "reused": true,
+    "answer_cost_usd": 0.002263,
+    "judge_cost_usd": 0.001125,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-050/answers/OPENAI_FRONTIER_VISION"
+  },
+  {
+    "case_id": "MEI-FR-050",
+    "model_key": "GEMMA4_31B",
+    "reused": true,
+    "answer_cost_usd": 8.342e-05,
+    "judge_cost_usd": 0.00114,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-050/answers/GEMMA4_31B"
+  },
+  {
+    "case_id": "MEI-FR-050",
+    "model_key": "GEMMA3_4B",
+    "reused": true,
+    "answer_cost_usd": 4.585e-05,
+    "judge_cost_usd": 0.00117125,
+    "artifact_directory": "runs/benchmarks/mapevolve-v1-openrouter-20261115/cases/MEI-FR-050/answers/GEMMA3_4B"
+  }
+]

@@ -1,0 +1,45 @@
+{
+  "cache_key": "3e64ebdc457e2866250e7dedf526cc8a1abc0c996086561e63f12a8d2423a7e0",
+  "form": {
+    "answered": true,
+    "point_matches": [
+      false
+    ],
+    "contradicts_requested_fact": true,
+    "reason": "The response calls the building a courthouse rather than Tech Tower (Evans Administration Building), which conflicts with the reference."
+  },
+  "outcome": {
+    "status": "answered",
+    "answered": true,
+    "correct": false
+  },
+  "cost_usd": 0.003402,
+  "usage": {
+    "input_tokens": 1311,
+    "output_tokens": 78,
+    "total_tokens": 1389,
+    "input_token_details": {
+      "cache_read": 0,
+      "cache_creation": 0
+    },
+    "output_token_details": {
+      "reasoning": 0
+    }
+  },
+  "response_metadata": {
+    "model_name": "anthropic/claude-sonnet-5.5",
+    "id": "gen-1796028827-kdCECePoNEBGDzHzxykO",
+    "created": 1796028827,
+    "object": "chat.completion",
+    "finish_reason": "stop",
+    "logprobs": null,
+    "model_provider": "openrouter",
+    "cost": 0.003402,
+    "cost_details": {
+      "upstream_inference_completions_cost": 0.00078,
+      "upstream_inference_prompt_cost": 0.002622,
+      "upstream_inference_cost": 0.003402
+    }
+  },
+  "evaluated_at": "2026-11-30T08:53:48.246803+00:00"
+}

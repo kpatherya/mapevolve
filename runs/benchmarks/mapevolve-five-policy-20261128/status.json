@@ -1,0 +1,12 @@
+{
+  "updated_at": "2026-11-28T20:41:18.419881+00:00",
+  "strategy_rows": 500,
+  "expected_strategy_rows": 500,
+  "graded_strategy_rows": 500,
+  "complete": true,
+  "unique_reused_pairs": 291,
+  "new_unique_answer_pairs": 19,
+  "new_known_cost_usd": 0.02560646,
+  "all_sample_known_cost_usd": 0.67552026,
+  "note": "Historical sample reuse; TypeSafe dollar costs unreported. Comparisons are not new simultaneous latency trials."
+}

@@ -1,0 +1,28 @@
+{
+  "key": "GEMMA",
+  "model_id": "google/gemma-3-27b-it",
+  "backend": "openrouter",
+  "status": "ok",
+  "answer": "According to the image's EXIF data, the picture was taken in 2026. The metadata indicates a DateTimeOriginal of 2026:08:12 10:05:55. It is important to note that this is camera metadata and has not been independently verified. The image shows a large room with wooden beams, a stained-glass window, and tables set for dining.",
+  "latency_seconds": 4.857,
+  "input_tokens": 563,
+  "output_tokens": 162,
+  "total_tokens": 725,
+  "cost_usd": 7.096e-05,
+  "cost_source": "provider_reported",
+  "provider": "openrouter",
+  "finish_reason": "stop",
+  "error": null,
+  "raw_text": "```json\n{\"answer\": \"According to the image's EXIF data, the picture was taken in 2026. The metadata indicates a DateTimeOriginal of 2026:08:12 10:05:55. It is important to note that this is camera metadata and has not been independently verified. The image shows a large room with wooden beams, a stained-glass window, and tables set for dining.\",\n \"evidence\": [\"DateTimeOriginal=2026:08:12 10:05:55\", \"Wooden beams in the ceiling\", \"Stained-glass window\", \"Tables set for dining\"],\n \"cannot_determine\": [],\n \"confidence\": 1.0}\n```",
+  "structured": {
+    "answer": "According to the image's EXIF data, the picture was taken in 2026. The metadata indicates a DateTimeOriginal of 2026:08:12 10:05:55. It is important to note that this is camera metadata and has not been independently verified. The image shows a large room with wooden beams, a stained-glass window, and tables set for dining.",
+    "evidence": [
+      "DateTimeOriginal=2026:08:12 10:05:55",
+      "Wooden beams in the ceiling",
+      "Stained-glass window",
+      "Tables set for dining"
+    ],
+    "cannot_determine": [],
+    "confidence": 1.0
+  }
+}

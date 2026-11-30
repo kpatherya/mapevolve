@@ -1,0 +1,45 @@
+{
+  "cache_key": "df2ef579b1c242440a52c97b0b4e8f2bbfe4e1b1b779576a0f127df5a4a9c117",
+  "form": {
+    "answered": true,
+    "point_matches": [
+      true
+    ],
+    "contradicts_requested_fact": false,
+    "reason": "The response gives 2021 as the capture year, matching the DateTimeOriginal metadata, and notes the metadata is unauthenticated."
+  },
+  "outcome": {
+    "status": "answered",
+    "answered": true,
+    "correct": true
+  },
+  "cost_usd": 0.003252,
+  "usage": {
+    "input_tokens": 1211,
+    "output_tokens": 83,
+    "total_tokens": 1294,
+    "input_token_details": {
+      "cache_read": 0,
+      "cache_creation": 0
+    },
+    "output_token_details": {
+      "reasoning": 0
+    }
+  },
+  "response_metadata": {
+    "model_name": "anthropic/claude-sonnet-5.5",
+    "id": "gen-1796028762-AkApQ8sdCGxNqqbzniBd",
+    "created": 1796028762,
+    "object": "chat.completion",
+    "finish_reason": "stop",
+    "logprobs": null,
+    "model_provider": "openrouter",
+    "cost": 0.003252,
+    "cost_details": {
+      "upstream_inference_completions_cost": 0.00083,
+      "upstream_inference_prompt_cost": 0.002422,
+      "upstream_inference_cost": 0.003252
+    }
+  },
+  "evaluated_at": "2026-11-30T08:52:43.228310+00:00"
+}

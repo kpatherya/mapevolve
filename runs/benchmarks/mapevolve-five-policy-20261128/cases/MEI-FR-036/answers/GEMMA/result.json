@@ -1,0 +1,25 @@
+{
+  "key": "GEMMA",
+  "model_id": "google/gemma-3-27b-it",
+  "backend": "openrouter",
+  "status": "ok",
+  "answer": "According to the EXIF metadata extracted from the image, this picture was taken in 2024. This information is directly provided by the camera's internal record. It is important to note this metadata is not independently verified.",
+  "latency_seconds": 4.106,
+  "input_tokens": 563,
+  "output_tokens": 108,
+  "total_tokens": 671,
+  "cost_usd": 8.284e-05,
+  "cost_source": "provider_reported",
+  "provider": "openrouter",
+  "finish_reason": "stop",
+  "error": null,
+  "raw_text": "```json\n{\n  \"answer\": \"According to the EXIF metadata extracted from the image, this picture was taken in 2024. This information is directly provided by the camera's internal record. It is important to note this metadata is not independently verified.\",\n  \"evidence\": [\"DateTimeOriginal=2024:11:04 11:57:00\"],\n  \"cannot_determine\": [],\n  \"confidence\": 1.0\n}\n```",
+  "structured": {
+    "answer": "According to the EXIF metadata extracted from the image, this picture was taken in 2024. This information is directly provided by the camera's internal record. It is important to note this metadata is not independently verified.",
+    "evidence": [
+      "DateTimeOriginal=2024:11:04 11:57:00"
+    ],
+    "cannot_determine": [],
+    "confidence": 1.0
+  }
+}

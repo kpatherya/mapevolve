@@ -1,0 +1,40 @@
+{
+  "finished_at": "2026-11-28T20:38:18.624995+00:00",
+  "elapsed_seconds": 1.6530440409987932,
+  "response": {
+    "content": "{\"score\": 1, \"label\": \"incorrect\", \"unsupported_claim\": false, \"reason\": \"Answer fails to identify the Scheller College of Business and incorrectly concludes the college cannot be determined, though it is answerable from the image per the reference.\", \"unsupported_points\": []}",
+    "additional_kwargs": {},
+    "response_metadata": {
+      "model_name": "openai/gpt-5.1",
+      "id": "gen-1795898297-JXYT7r9Dp83xwBiIs2xG",
+      "created": 1795898297,
+      "object": "chat.completion",
+      "finish_reason": "stop",
+      "logprobs": null,
+      "model_provider": "openrouter",
+      "cost": 0.00120375,
+      "cost_details": {
+        "upstream_inference_completions_cost": 0.00069,
+        "upstream_inference_prompt_cost": 0.00051375,
+        "upstream_inference_cost": 0.00120375
+      }
+    },
+    "type": "ai",
+    "name": null,
+    "id": "lc_run--01a223e1-4a8c-72ee-b5c7-a2a44a012a9f-0",
+    "tool_calls": [],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+      "input_tokens": 411,
+      "output_tokens": 69,
+      "total_tokens": 480,
+      "input_token_details": {
+        "cache_read": 0,
+        "cache_creation": 0
+      },
+      "output_token_details": {
+        "reasoning": 0
+      }
+    }
+  }
+}

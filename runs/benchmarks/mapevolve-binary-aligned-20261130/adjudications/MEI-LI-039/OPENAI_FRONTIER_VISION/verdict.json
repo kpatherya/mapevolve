@@ -1,0 +1,45 @@
+{
+  "cache_key": "300070b05900f63e07786d0c69fe718ea4ccc16220029e07efca1d01246c19c5",
+  "form": {
+    "answered": true,
+    "point_matches": [
+      true
+    ],
+    "contradicts_requested_fact": false,
+    "reason": "The response identifies the landmark as Tech Tower at Georgia Tech, which matches the reference."
+  },
+  "outcome": {
+    "status": "answered",
+    "answered": true,
+    "correct": true
+  },
+  "cost_usd": 0.003268,
+  "usage": {
+    "input_tokens": 1284,
+    "output_tokens": 70,
+    "total_tokens": 1354,
+    "input_token_details": {
+      "cache_read": 0,
+      "cache_creation": 0
+    },
+    "output_token_details": {
+      "reasoning": 0
+    }
+  },
+  "response_metadata": {
+    "model_name": "anthropic/claude-sonnet-5.5",
+    "id": "gen-1796028820-MCQSzM76o9q2XPJ0yIwv",
+    "created": 1796028820,
+    "object": "chat.completion",
+    "finish_reason": "stop",
+    "logprobs": null,
+    "model_provider": "openrouter",
+    "cost": 0.003268,
+    "cost_details": {
+      "upstream_inference_completions_cost": 0.0007,
+      "upstream_inference_prompt_cost": 0.002568,
+      "upstream_inference_cost": 0.003268
+    }
+  },
+  "evaluated_at": "2026-11-30T08:53:40.908835+00:00"
+}

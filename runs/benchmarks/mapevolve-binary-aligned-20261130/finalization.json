@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "original_run_files_verified": {
+    "runs/benchmarks/mapevolve-v1-openrouter-20261115": 3837,
+    "runs/benchmarks/mapevolve-five-policy-20261128": 628
+  },
+  "source_snapshots_verified": 14,
+  "frozen_input_audit": "passed",
+  "configured_credential_scan": "passed",
+  "browser_qa": "passed",
+  "html_sha256": "cfd568dd8ede0c41b6fd60fe0b03df77140bd4ee72f243879b723d951ff8af16",
+  "binary_policy_rows": 960,
+  "unique_mei_adjudications": 310
+}

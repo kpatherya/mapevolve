@@ -1,0 +1,45 @@
+{
+  "cache_key": "f7d1c3ed829f147a94b15618d92fd9c922c900702ff8ba82cdfdbf83948bec37",
+  "form": {
+    "answered": false,
+    "point_matches": [
+      false
+    ],
+    "contradicts_requested_fact": false,
+    "reason": "The response declines to name the building and only describes the space generically, so it never identifies Clough Commons."
+  },
+  "outcome": {
+    "status": "abstained",
+    "answered": false,
+    "correct": false
+  },
+  "cost_usd": 0.003314,
+  "usage": {
+    "input_tokens": 1317,
+    "output_tokens": 68,
+    "total_tokens": 1385,
+    "input_token_details": {
+      "cache_read": 0,
+      "cache_creation": 0
+    },
+    "output_token_details": {
+      "reasoning": 0
+    }
+  },
+  "response_metadata": {
+    "model_name": "anthropic/claude-sonnet-5.5",
+    "id": "gen-1796028790-Tj11FzlKqtNOvNVZica8",
+    "created": 1796028790,
+    "object": "chat.completion",
+    "finish_reason": "stop",
+    "logprobs": null,
+    "model_provider": "openrouter",
+    "cost": 0.003314,
+    "cost_details": {
+      "upstream_inference_completions_cost": 0.00068,
+      "upstream_inference_prompt_cost": 0.002634,
+      "upstream_inference_cost": 0.003314
+    }
+  },
+  "evaluated_at": "2026-11-30T08:53:10.969634+00:00"
+}

@@ -1,0 +1,47 @@
+{
+  "cache_key": "127f0c46a31b6f62021ba9936d2d863116d355eab2feb9ea4c3d7946c3c48ce0",
+  "form": {
+    "answered": true,
+    "point_matches": [
+      true,
+      true,
+      true
+    ],
+    "contradicts_requested_fact": false,
+    "reason": "The response gives 2019 substantial completion/soft launch, classes in January 2020, and 2021 certification rather than original opening, which matches all three required points and the supplied evidence."
+  },
+  "outcome": {
+    "status": "answered",
+    "answered": true,
+    "correct": true
+  },
+  "cost_usd": 0.0037,
+  "usage": {
+    "input_tokens": 1355,
+    "output_tokens": 99,
+    "total_tokens": 1454,
+    "input_token_details": {
+      "cache_read": 0,
+      "cache_creation": 0
+    },
+    "output_token_details": {
+      "reasoning": 0
+    }
+  },
+  "response_metadata": {
+    "model_name": "anthropic/claude-sonnet-5.5",
+    "id": "gen-1796028741-CSc6z3DKUOJuhiD9YzI5",
+    "created": 1796028741,
+    "object": "chat.completion",
+    "finish_reason": "stop",
+    "logprobs": null,
+    "model_provider": "openrouter",
+    "cost": 0.0037,
+    "cost_details": {
+      "upstream_inference_completions_cost": 0.00099,
+      "upstream_inference_prompt_cost": 0.00271,
+      "upstream_inference_cost": 0.0037
+    }
+  },
+  "evaluated_at": "2026-11-30T08:52:22.615895+00:00"
+}

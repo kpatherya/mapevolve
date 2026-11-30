@@ -1,0 +1,45 @@
+{
+  "cache_key": "0198e0c015b50becfec1c684223183879b660d6bda9d8cd33a8444d18c2ac8b1",
+  "form": {
+    "answered": false,
+    "point_matches": [
+      false
+    ],
+    "contradicts_requested_fact": false,
+    "reason": "The response describes the tower but explicitly says it cannot determine the building's name, so it never identifies Tech Tower or an accepted alias."
+  },
+  "outcome": {
+    "status": "abstained",
+    "answered": false,
+    "correct": false
+  },
+  "cost_usd": 0.003512,
+  "usage": {
+    "input_tokens": 1346,
+    "output_tokens": 82,
+    "total_tokens": 1428,
+    "input_token_details": {
+      "cache_read": 0,
+      "cache_creation": 0
+    },
+    "output_token_details": {
+      "reasoning": 0
+    }
+  },
+  "response_metadata": {
+    "model_name": "anthropic/claude-sonnet-5.5",
+    "id": "gen-1796028828-Rem5iG01D2UCeESVoiG3",
+    "created": 1796028828,
+    "object": "chat.completion",
+    "finish_reason": "stop",
+    "logprobs": null,
+    "model_provider": "openrouter",
+    "cost": 0.003512,
+    "cost_details": {
+      "upstream_inference_completions_cost": 0.00082,
+      "upstream_inference_prompt_cost": 0.002692,
+      "upstream_inference_cost": 0.003512
+    }
+  },
+  "evaluated_at": "2026-11-30T08:53:49.794028+00:00"
+}

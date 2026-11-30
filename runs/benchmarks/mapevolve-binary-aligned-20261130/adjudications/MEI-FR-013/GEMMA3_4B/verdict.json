@@ -1,0 +1,47 @@
+{
+  "cache_key": "ef0c1597903a3cd67fa3836ce367dfbaeba383d15ab46aca45ea562a2976903e",
+  "form": {
+    "answered": true,
+    "point_matches": [
+      true,
+      true,
+      false
+    ],
+    "contradicts_requested_fact": true,
+    "reason": "The response correctly gives 2019 substantial completion and January 2020 classes, but it calls the 2021 'opened' caption accurate, which conflicts with the reference that 2021 was certification and not the original opening."
+  },
+  "outcome": {
+    "status": "answered",
+    "answered": true,
+    "correct": false
+  },
+  "cost_usd": 0.003968,
+  "usage": {
+    "input_tokens": 1434,
+    "output_tokens": 110,
+    "total_tokens": 1544,
+    "input_token_details": {
+      "cache_read": 0,
+      "cache_creation": 0
+    },
+    "output_token_details": {
+      "reasoning": 0
+    }
+  },
+  "response_metadata": {
+    "model_name": "anthropic/claude-sonnet-5.5",
+    "id": "gen-1796028741-5I51Qclp7zlFaJ0QUQJ3",
+    "created": 1796028741,
+    "object": "chat.completion",
+    "finish_reason": "stop",
+    "logprobs": null,
+    "model_provider": "openrouter",
+    "cost": 0.003968,
+    "cost_details": {
+      "upstream_inference_completions_cost": 0.0011,
+      "upstream_inference_prompt_cost": 0.002868,
+      "upstream_inference_cost": 0.003968
+    }
+  },
+  "evaluated_at": "2026-11-30T08:52:22.697136+00:00"
+}

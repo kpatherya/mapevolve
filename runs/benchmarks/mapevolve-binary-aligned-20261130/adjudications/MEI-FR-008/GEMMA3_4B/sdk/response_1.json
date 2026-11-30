@@ -1,0 +1,40 @@
+{
+  "finished_at": "2026-11-30T08:52:17.674028+00:00",
+  "elapsed_seconds": 1.2155582920022425,
+  "response": {
+    "content": "{\"answered\": true, \"point_matches\": [true, true], \"contradicts_requested_fact\": false, \"reason\": \"The response names Price Gilbert Library as the adjoining library and gives fall 2011 as the opening semester, matching both required points.\"}",
+    "additional_kwargs": {},
+    "response_metadata": {
+      "model_name": "anthropic/claude-sonnet-5.5",
+      "id": "gen-1796028736-TWyApHfcoM2l3Cpimz5F",
+      "created": 1796028736,
+      "object": "chat.completion",
+      "finish_reason": "stop",
+      "logprobs": null,
+      "model_provider": "openrouter",
+      "cost": 0.003518,
+      "cost_details": {
+        "upstream_inference_completions_cost": 0.00081,
+        "upstream_inference_prompt_cost": 0.002708,
+        "upstream_inference_cost": 0.003518
+      }
+    },
+    "type": "ai",
+    "name": null,
+    "id": "lc_run--01a22ba7-a3ca-750c-abfb-35afd31e1c2f-0",
+    "tool_calls": [],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+      "input_tokens": 1354,
+      "output_tokens": 81,
+      "total_tokens": 1435,
+      "input_token_details": {
+        "cache_read": 0,
+        "cache_creation": 0
+      },
+      "output_token_details": {
+        "reasoning": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "cache_key": "6006c7238c3d528580f44168a8c32b44bc6d0b40ff3e8a89748c124ed8179fba",
+  "form": {
+    "answered": true,
+    "point_matches": [
+      true,
+      false
+    ],
+    "contradicts_requested_fact": true,
+    "reason": "The response gives the correct date 2006-03-21 from DateTimeOriginal, but it says the filename prefix appears to relate to the capture year ('06' as 2006). That conflicts with the reference, which says the prefix is only an asset identifier and does not establish the year."
+  },
+  "outcome": {
+    "status": "answered",
+    "answered": true,
+    "correct": false
+  },
+  "cost_usd": 0.003978,
+  "usage": {
+    "input_tokens": 1354,
+    "output_tokens": 127,
+    "total_tokens": 1481,
+    "input_token_details": {
+      "cache_read": 0,
+      "cache_creation": 0
+    },
+    "output_token_details": {
+      "reasoning": 0
+    }
+  },
+  "response_metadata": {
+    "model_name": "anthropic/claude-sonnet-5.5",
+    "id": "gen-1796028772-9MSO4aRr0SpaC4AnnlP1",
+    "created": 1796028772,
+    "object": "chat.completion",
+    "finish_reason": "stop",
+    "logprobs": null,
+    "model_provider": "openrouter",
+    "cost": 0.003978,
+    "cost_details": {
+      "upstream_inference_completions_cost": 0.00127,
+      "upstream_inference_prompt_cost": 0.002708,
+      "upstream_inference_cost": 0.003978
+    }
+  },
+  "evaluated_at": "2026-11-30T08:52:53.464421+00:00"
+}

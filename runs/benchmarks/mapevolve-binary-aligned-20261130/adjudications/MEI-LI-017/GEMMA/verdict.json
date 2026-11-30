@@ -1,0 +1,45 @@
+{
+  "cache_key": "92977d9678e4f6a4f4e27f2063908d5b5023d86b9507a06d47d851fd7d79385f",
+  "form": {
+    "answered": false,
+    "point_matches": [
+      false
+    ],
+    "contradicts_requested_fact": false,
+    "reason": "The response only describes a slender spire and explicitly says the building's name cannot be determined, so it never identifies Kessler Campanile."
+  },
+  "outcome": {
+    "status": "abstained",
+    "answered": false,
+    "correct": false
+  },
+  "cost_usd": 0.003398,
+  "usage": {
+    "input_tokens": 1299,
+    "output_tokens": 80,
+    "total_tokens": 1379,
+    "input_token_details": {
+      "cache_read": 0,
+      "cache_creation": 0
+    },
+    "output_token_details": {
+      "reasoning": 0
+    }
+  },
+  "response_metadata": {
+    "model_name": "anthropic/claude-sonnet-5.5",
+    "id": "gen-1796028797-HX1V7x0WAkKiix7FM6tZ",
+    "created": 1796028797,
+    "object": "chat.completion",
+    "finish_reason": "stop",
+    "logprobs": null,
+    "model_provider": "openrouter",
+    "cost": 0.003398,
+    "cost_details": {
+      "upstream_inference_completions_cost": 0.0008,
+      "upstream_inference_prompt_cost": 0.002598,
+      "upstream_inference_cost": 0.003398
+    }
+  },
+  "evaluated_at": "2026-11-30T08:53:18.324504+00:00"
+}

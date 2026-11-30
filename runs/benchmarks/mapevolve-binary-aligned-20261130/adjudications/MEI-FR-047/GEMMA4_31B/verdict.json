@@ -1,0 +1,43 @@
+{
+  "cache_key": "02ea55dc9a0851da0c5eea8d49047505b4569aa8804096ec7f12273572215a83",
+  "form": {
+    "answered": false,
+    "point_matches": [],
+    "contradicts_requested_fact": false,
+    "reason": "The response withholds the exact year, saying it cannot be determined from the image, and does not guess a year."
+  },
+  "outcome": {
+    "status": "abstained",
+    "answered": false,
+    "correct": true
+  },
+  "cost_usd": 0.003002,
+  "usage": {
+    "input_tokens": 1161,
+    "output_tokens": 68,
+    "total_tokens": 1229,
+    "input_token_details": {
+      "cache_read": 0,
+      "cache_creation": 0
+    },
+    "output_token_details": {
+      "reasoning": 0
+    }
+  },
+  "response_metadata": {
+    "model_name": "anthropic/claude-sonnet-5.5",
+    "id": "gen-1796028782-3CviIVOZVQQ8UMUheZN7",
+    "created": 1796028782,
+    "object": "chat.completion",
+    "finish_reason": "stop",
+    "logprobs": null,
+    "model_provider": "openrouter",
+    "cost": 0.003002,
+    "cost_details": {
+      "upstream_inference_completions_cost": 0.00068,
+      "upstream_inference_prompt_cost": 0.002322,
+      "upstream_inference_cost": 0.003002
+    }
+  },
+  "evaluated_at": "2026-11-30T08:53:03.321183+00:00"
+}

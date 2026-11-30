@@ -4,6 +4,8 @@
 /runs/benchmarks/*
 !/runs/benchmarks/mapevolve-v1-20261115/
 !/runs/benchmarks/mapevolve-v1-openrouter-20261115/
+!/runs/benchmarks/mapevolve-five-policy-20261128/
+!/runs/benchmarks/mapevolve-binary-aligned-20261130/
 __pycache__/
 .venv/
 .env

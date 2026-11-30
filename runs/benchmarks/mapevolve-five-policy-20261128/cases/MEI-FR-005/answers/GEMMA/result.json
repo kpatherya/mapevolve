@@ -1,0 +1,28 @@
+{
+  "key": "GEMMA",
+  "model_id": "google/gemma-3-27b-it",
+  "backend": "openrouter",
+  "status": "ok",
+  "answer": "According to the supplied record, the building opened in 2011. The record states it opened for the fall 2011 semester. The building is the G. Wayne Clough Undergraduate Learning Commons and is located near Price Gilbert Library.",
+  "latency_seconds": 7.703,
+  "input_tokens": 587,
+  "output_tokens": 148,
+  "total_tokens": 735,
+  "cost_usd": 0.00011356,
+  "cost_source": "provider_reported",
+  "provider": "openrouter",
+  "finish_reason": "stop",
+  "error": null,
+  "raw_text": "```json\n{\n  \"answer\": \"According to the supplied record, the building opened in 2011. The record states it opened for the fall 2011 semester. The building is the G. Wayne Clough Undergraduate Learning Commons and is located near Price Gilbert Library.\",\n  \"evidence\": [\n    \"The building record states it opened for the fall 2011 semester.\",\n    \"The building is named the G. Wayne Clough Undergraduate Learning Commons.\",\n    \"The building adjoins Price Gilbert Library.\",\n    \"The building supports undergraduate learning.\"\n  ],\n  \"cannot_determine\": [],\n  \"confidence\": 1.0\n}\n```",
+  "structured": {
+    "answer": "According to the supplied record, the building opened in 2011. The record states it opened for the fall 2011 semester. The building is the G. Wayne Clough Undergraduate Learning Commons and is located near Price Gilbert Library.",
+    "evidence": [
+      "The building record states it opened for the fall 2011 semester.",
+      "The building is named the G. Wayne Clough Undergraduate Learning Commons.",
+      "The building adjoins Price Gilbert Library.",
+      "The building supports undergraduate learning."
+    ],
+    "cannot_determine": [],
+    "confidence": 1.0
+  }
+}

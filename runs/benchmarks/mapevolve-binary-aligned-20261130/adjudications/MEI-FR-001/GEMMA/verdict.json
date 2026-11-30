@@ -1,0 +1,45 @@
+{
+  "cache_key": "9ea09c9a46231acb2b6084060d004a0da863f78bf8452f914778e7ee686f28e9",
+  "form": {
+    "answered": true,
+    "point_matches": [
+      true
+    ],
+    "contradicts_requested_fact": false,
+    "reason": "The response gives the full name 'Lettie Pate Whitehead Evans Administration Building', matching the reference; the extra details (Tech Tower, Romanesque Revival) are consistent with the supplied record."
+  },
+  "outcome": {
+    "status": "answered",
+    "answered": true,
+    "correct": true
+  },
+  "cost_usd": 0.00376,
+  "usage": {
+    "input_tokens": 1350,
+    "output_tokens": 106,
+    "total_tokens": 1456,
+    "input_token_details": {
+      "cache_read": 0,
+      "cache_creation": 0
+    },
+    "output_token_details": {
+      "reasoning": 0
+    }
+  },
+  "response_metadata": {
+    "model_name": "anthropic/claude-sonnet-5.5",
+    "id": "gen-1796028702-MKtXouR4h9iHppVzsSb8",
+    "created": 1796028702,
+    "object": "chat.completion",
+    "finish_reason": "stop",
+    "logprobs": null,
+    "model_provider": "openrouter",
+    "cost": 0.00376,
+    "cost_details": {
+      "upstream_inference_completions_cost": 0.00106,
+      "upstream_inference_prompt_cost": 0.0027,
+      "upstream_inference_cost": 0.00376
+    }
+  },
+  "evaluated_at": "2026-11-30T08:51:43.678294+00:00"
+}

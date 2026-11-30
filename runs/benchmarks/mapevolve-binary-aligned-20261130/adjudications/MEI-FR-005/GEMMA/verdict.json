@@ -1,0 +1,45 @@
+{
+  "cache_key": "82338809f5e35521a11d57e4f32d816c44d821faa9ee53bc15dd65e0b05867ea",
+  "form": {
+    "answered": true,
+    "point_matches": [
+      true
+    ],
+    "contradicts_requested_fact": false,
+    "reason": "The response gives 2011 as the opening year, matching the reference and the supplied record."
+  },
+  "outcome": {
+    "status": "answered",
+    "answered": true,
+    "correct": true
+  },
+  "cost_usd": 0.003182,
+  "usage": {
+    "input_tokens": 1271,
+    "output_tokens": 64,
+    "total_tokens": 1335,
+    "input_token_details": {
+      "cache_read": 0,
+      "cache_creation": 0
+    },
+    "output_token_details": {
+      "reasoning": 0
+    }
+  },
+  "response_metadata": {
+    "model_name": "anthropic/claude-sonnet-5.5",
+    "id": "gen-1796028733-nBSeFQT9XOymwrNIUzFR",
+    "created": 1796028733,
+    "object": "chat.completion",
+    "finish_reason": "stop",
+    "logprobs": null,
+    "model_provider": "openrouter",
+    "cost": 0.003182,
+    "cost_details": {
+      "upstream_inference_completions_cost": 0.00064,
+      "upstream_inference_prompt_cost": 0.002542,
+      "upstream_inference_cost": 0.003182
+    }
+  },
+  "evaluated_at": "2026-11-30T08:52:14.011701+00:00"
+}

@@ -1,0 +1,45 @@
+{
+  "cache_key": "890a9493f184333c3d6d11370fae47a464c0347931ba918598af47e6c04cbb7d",
+  "form": {
+    "answered": true,
+    "point_matches": [
+      false
+    ],
+    "contradicts_requested_fact": true,
+    "reason": "It names a 'Tech building at the University of Washington' rather than Tech Tower (Georgia Tech), so the identification is wrong."
+  },
+  "outcome": {
+    "status": "answered",
+    "answered": true,
+    "correct": false
+  },
+  "cost_usd": 0.004476,
+  "usage": {
+    "input_tokens": 1358,
+    "output_tokens": 176,
+    "total_tokens": 1534,
+    "input_token_details": {
+      "cache_read": 0,
+      "cache_creation": 0
+    },
+    "output_token_details": {
+      "reasoning": 0
+    }
+  },
+  "response_metadata": {
+    "model_name": "anthropic/claude-sonnet-5.5",
+    "id": "gen-1796028820-dgmXyCwdjhdvegFQGqvO",
+    "created": 1796028820,
+    "object": "chat.completion",
+    "finish_reason": "stop",
+    "logprobs": null,
+    "model_provider": "openrouter",
+    "cost": 0.004476,
+    "cost_details": {
+      "upstream_inference_completions_cost": 0.00176,
+      "upstream_inference_prompt_cost": 0.002716,
+      "upstream_inference_cost": 0.004476
+    }
+  },
+  "evaluated_at": "2026-11-30T08:53:41.631952+00:00"
+}

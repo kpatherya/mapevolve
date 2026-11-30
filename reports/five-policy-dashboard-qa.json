@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "checks": [
+    "Five policies, 500 results, correct 36% Economy score, matching Best/Best Overall",
+    "Prompt, score threshold and overlap filters update all five series",
+    "Case browser shows all five answers, valid images, routing details and five-row CSV exports",
+    "Score, outcome, and difficulty drill-downs select correct cases",
+    "Run details, deep links and mobile layout work"
+  ],
+  "javascript_errors": [],
+  "external_requests": []
+}

@@ -1,0 +1,48 @@
+{
+  "cache_key": "7f86b5f4332e62da0ae62979db26c7dd3d81ada17146ea7cd66c3e0768c79cdd",
+  "form": {
+    "answered": true,
+    "point_matches": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "contradicts_requested_fact": false,
+    "reason": "The response gives the official name, 1888 completion, Bruce and Morgan as designers, and Romanesque Revival style, all matching the reference."
+  },
+  "outcome": {
+    "status": "answered",
+    "answered": true,
+    "correct": true
+  },
+  "cost_usd": 0.003746,
+  "usage": {
+    "input_tokens": 1423,
+    "output_tokens": 90,
+    "total_tokens": 1513,
+    "input_token_details": {
+      "cache_read": 0,
+      "cache_creation": 0
+    },
+    "output_token_details": {
+      "reasoning": 0
+    }
+  },
+  "response_metadata": {
+    "model_name": "anthropic/claude-sonnet-5.5",
+    "id": "gen-1796028733-ONw9Zv8Rd48myZlhaQLI",
+    "created": 1796028733,
+    "object": "chat.completion",
+    "finish_reason": "stop",
+    "logprobs": null,
+    "model_provider": "openrouter",
+    "cost": 0.003746,
+    "cost_details": {
+      "upstream_inference_completions_cost": 0.0009,
+      "upstream_inference_prompt_cost": 0.002846,
+      "upstream_inference_cost": 0.003746
+    }
+  },
+  "evaluated_at": "2026-11-30T08:52:14.051108+00:00"
+}

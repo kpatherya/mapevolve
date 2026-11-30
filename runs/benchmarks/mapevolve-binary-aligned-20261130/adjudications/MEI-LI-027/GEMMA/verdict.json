@@ -1,0 +1,45 @@
+{
+  "cache_key": "73c3ae9dae560d55592698c1ab5ca914d6d73a66d1897f5611792e80440f748c",
+  "form": {
+    "answered": false,
+    "point_matches": [
+      false
+    ],
+    "contradicts_requested_fact": false,
+    "reason": "The response says the specific arena cannot be determined and never names McCamish Pavilion, so the required identification is missing."
+  },
+  "outcome": {
+    "status": "abstained",
+    "answered": false,
+    "correct": false
+  },
+  "cost_usd": 0.003282,
+  "usage": {
+    "input_tokens": 1271,
+    "output_tokens": 74,
+    "total_tokens": 1345,
+    "input_token_details": {
+      "cache_read": 0,
+      "cache_creation": 0
+    },
+    "output_token_details": {
+      "reasoning": 0
+    }
+  },
+  "response_metadata": {
+    "model_name": "anthropic/claude-sonnet-5.5",
+    "id": "gen-1796028804-fhGTJTurdhWAX4PYni30",
+    "created": 1796028804,
+    "object": "chat.completion",
+    "finish_reason": "stop",
+    "logprobs": null,
+    "model_provider": "openrouter",
+    "cost": 0.003282,
+    "cost_details": {
+      "upstream_inference_completions_cost": 0.00074,
+      "upstream_inference_prompt_cost": 0.002542,
+      "upstream_inference_cost": 0.003282
+    }
+  },
+  "evaluated_at": "2026-11-30T08:53:25.183598+00:00"
+}

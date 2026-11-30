@@ -1,0 +1,28 @@
+{
+  "key": "GEMMA",
+  "model_id": "google/gemma-3-27b-it",
+  "backend": "openrouter",
+  "status": "ok",
+  "answer": "The capture date is 2009-10-30. The filename prefix '10P' does establish the capture year as 2010, but the EXIF metadata indicates the year is 2009.",
+  "latency_seconds": 7.486,
+  "input_tokens": 588,
+  "output_tokens": 164,
+  "total_tokens": 752,
+  "cost_usd": 9.548e-05,
+  "cost_source": "provider_reported",
+  "provider": "openrouter",
+  "finish_reason": "stop",
+  "error": null,
+  "raw_text": "```json\n{\n  \"answer\": \"The capture date is 2009-10-30. The filename prefix '10P' does establish the capture year as 2010, but the EXIF metadata indicates the year is 2009.\",\n  \"evidence\": [\n    \"EXIF DateTimeOriginal=2009:10:30 07:45:50\",\n    \"Original asset filename: 10P1000-P22-008.jpg\",\n    \"Filename prefix '10P'\",\n    \"Visible text 'TECH'\"\n  ],\n  \"cannot_determine\": [],\n  \"confidence\": 1.0\n}\n```",
+  "structured": {
+    "answer": "The capture date is 2009-10-30. The filename prefix '10P' does establish the capture year as 2010, but the EXIF metadata indicates the year is 2009.",
+    "evidence": [
+      "EXIF DateTimeOriginal=2009:10:30 07:45:50",
+      "Original asset filename: 10P1000-P22-008.jpg",
+      "Filename prefix '10P'",
+      "Visible text 'TECH'"
+    ],
+    "cannot_determine": [],
+    "confidence": 1.0
+  }
+}

@@ -1,0 +1,353 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1152pt" height="648pt" viewBox="0 0 1152 648" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-30T04:25:52.595064</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 648 
+L 1152 648 
+L 1152 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="patch_2">
+   <path d="M 69.12 591.624 
+L 1082.88 591.624 
+Q 1092.096 591.624 1092.096 586.44 
+L 1092.096 535.896 
+Q 1092.096 530.712 1082.88 530.712 
+L 69.12 530.712 
+Q 59.904 530.712 59.904 535.896 
+L 59.904 586.44 
+Q 59.904 591.624 69.12 591.624 
+z
+" style="fill: #eff4fa"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_3">
+    <path d="M 264.96 460.08 
+L 570.24 460.08 
+L 570.24 181.44 
+L 264.96 181.44 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 264.96 202.747765 
+L 570.24 202.747765 
+L 570.24 238.807059 
+L 264.96 238.807059 
+z
+" clip-path="url(#p258f9f8213)" style="fill: #e7ecf1"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 264.96 202.747765 
+L 399.2832 202.747765 
+L 399.2832 238.807059 
+L 264.96 238.807059 
+z
+" clip-path="url(#p258f9f8213)" style="fill: #315eb5"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 264.96 268.310118 
+L 570.24 268.310118 
+L 570.24 304.369412 
+L 264.96 304.369412 
+z
+" clip-path="url(#p258f9f8213)" style="fill: #e7ecf1"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 264.96 268.310118 
+L 308.571429 268.310118 
+L 308.571429 304.369412 
+L 264.96 304.369412 
+z
+" clip-path="url(#p258f9f8213)" style="fill: #315eb5"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 264.96 333.872471 
+L 570.24 333.872471 
+L 570.24 369.931765 
+L 264.96 369.931765 
+z
+" clip-path="url(#p258f9f8213)" style="fill: #e7ecf1"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 264.96 333.872471 
+L 264.96 333.872471 
+L 264.96 369.931765 
+L 264.96 369.931765 
+z
+" clip-path="url(#p258f9f8213)" style="fill: #315eb5"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 264.96 399.434824 
+L 570.24 399.434824 
+L 570.24 435.494118 
+L 264.96 435.494118 
+z
+" clip-path="url(#p258f9f8213)" style="fill: #e7ecf1"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 264.96 399.434824 
+L 264.96 399.434824 
+L 264.96 435.494118 
+L 264.96 435.494118 
+z
+" clip-path="url(#p258f9f8213)" style="fill: #315eb5"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="font-size: 15px; font-family: 'Arial'; text-anchor: middle; fill: #526579" x="264.96" y="481.00041" transform="rotate(-0 264.96 481.00041)">0%</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="font-size: 15px; font-family: 'Arial'; text-anchor: middle; fill: #526579" x="417.6" y="481.00041" transform="rotate(-0 417.6 481.00041)">50%</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3"/>
+     <g id="text_3">
+      <text style="font-size: 15px; font-family: 'Arial'; text-anchor: middle; fill: #526579" x="570.24" y="481.00041" transform="rotate(-0 570.24 481.00041)">100%</text>
+     </g>
+    </g>
+    <g id="text_4">
+     <text style="font-size: 15px; font-family: 'Arial'; text-anchor: middle; fill: #142638" x="417.6" y="509.077559" transform="rotate(-0 417.6 509.077559)">Cases using a different model</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_4"/>
+     <g id="text_5">
+      <text style="font-size: 18px; font-family: 'Arial'; text-anchor: end; fill: #142638" x="254.96" y="227.329658" transform="rotate(-0 254.96 227.329658)">Cross-view</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_5"/>
+     <g id="text_6">
+      <text style="font-size: 18px; font-family: 'Arial'; text-anchor: end; fill: #142638" x="254.96" y="292.892011" transform="rotate(-0 254.96 292.892011)">Time comparison</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_6"/>
+     <g id="text_7">
+      <text style="font-size: 18px; font-family: 'Arial'; text-anchor: end; fill: #142638" x="254.96" y="358.454364" transform="rotate(-0 254.96 358.454364)">Landmark</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_7"/>
+     <g id="text_8">
+      <text style="font-size: 18px; font-family: 'Arial'; text-anchor: end; fill: #142638" x="254.96" y="424.016717" transform="rotate(-0 254.96 424.016717)">Factual</text>
+     </g>
+    </g>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 23px; font-family: 'Arial'; text-anchor: middle; fill: #ffffff" x="332.1216" y="226.72956" transform="rotate(-0 332.1216 226.72956)">22</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 19px; font-family: 'Arial'; text-anchor: start; fill: #142638" x="582.4512" y="225.694404" transform="rotate(-0 582.4512 225.694404)">22 / 50</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 23px; font-family: 'Arial'; text-anchor: middle; fill: #ffffff" x="286.765714" y="292.291913" transform="rotate(-0 286.765714 292.291913)">6</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 19px; font-family: 'Arial'; text-anchor: start; fill: #142638" x="582.4512" y="291.256757" transform="rotate(-0 582.4512 291.256757)">6 / 42</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 19px; font-family: 'Arial'; text-anchor: start; fill: #142638" x="582.4512" y="356.81911" transform="rotate(-0 582.4512 356.81911)">0 / 50</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 19px; font-family: 'Arial'; text-anchor: start; fill: #142638" x="582.4512" y="422.381463" transform="rotate(-0 582.4512 422.381463)">0 / 50</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 22px; font-family: 'Arial'; text-anchor: middle; fill: #142638" x="417.6" y="161.44" transform="rotate(-0 417.6 161.44)">Best vs Best overall</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_12">
+    <path d="M 731.52 460.08 
+L 1036.8 460.08 
+L 1036.8 181.44 
+L 731.52 181.44 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 731.52 202.747765 
+L 1036.8 202.747765 
+L 1036.8 238.807059 
+L 731.52 238.807059 
+z
+" clip-path="url(#p53aee8d4df)" style="fill: #e7ecf1"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 731.52 202.747765 
+L 939.1104 202.747765 
+L 939.1104 238.807059 
+L 731.52 238.807059 
+z
+" clip-path="url(#p53aee8d4df)" style="fill: #b17c20"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 731.52 268.310118 
+L 1036.8 268.310118 
+L 1036.8 304.369412 
+L 731.52 304.369412 
+z
+" clip-path="url(#p53aee8d4df)" style="fill: #e7ecf1"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 731.52 268.310118 
+L 1022.262857 268.310118 
+L 1022.262857 304.369412 
+L 731.52 304.369412 
+z
+" clip-path="url(#p53aee8d4df)" style="fill: #b17c20"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 731.52 333.872471 
+L 1036.8 333.872471 
+L 1036.8 369.931765 
+L 731.52 369.931765 
+z
+" clip-path="url(#p53aee8d4df)" style="fill: #e7ecf1"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 731.52 333.872471 
+L 926.8992 333.872471 
+L 926.8992 369.931765 
+L 731.52 369.931765 
+z
+" clip-path="url(#p53aee8d4df)" style="fill: #b17c20"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 731.52 399.434824 
+L 1036.8 399.434824 
+L 1036.8 435.494118 
+L 731.52 435.494118 
+z
+" clip-path="url(#p53aee8d4df)" style="fill: #e7ecf1"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 731.52 399.434824 
+L 847.5264 399.434824 
+L 847.5264 435.494118 
+L 731.52 435.494118 
+z
+" clip-path="url(#p53aee8d4df)" style="fill: #b17c20"/>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_4">
+     <g id="line2d_8"/>
+     <g id="text_16">
+      <text style="font-size: 15px; font-family: 'Arial'; text-anchor: middle; fill: #526579" x="731.52" y="481.00041" transform="rotate(-0 731.52 481.00041)">0%</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_9"/>
+     <g id="text_17">
+      <text style="font-size: 15px; font-family: 'Arial'; text-anchor: middle; fill: #526579" x="884.16" y="481.00041" transform="rotate(-0 884.16 481.00041)">50%</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_10"/>
+     <g id="text_18">
+      <text style="font-size: 15px; font-family: 'Arial'; text-anchor: middle; fill: #526579" x="1036.8" y="481.00041" transform="rotate(-0 1036.8 481.00041)">100%</text>
+     </g>
+    </g>
+    <g id="text_19">
+     <text style="font-size: 15px; font-family: 'Arial'; text-anchor: middle; fill: #142638" x="884.16" y="509.077559" transform="rotate(-0 884.16 509.077559)">Cases using a different model</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_5">
+     <g id="line2d_11"/>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_12"/>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_13"/>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_14"/>
+    </g>
+   </g>
+   <g id="text_20">
+    <text style="font-weight: 700; font-size: 23px; font-family: 'Arial'; text-anchor: middle; fill: #ffffff" x="835.3152" y="226.72956" transform="rotate(-0 835.3152 226.72956)">34</text>
+   </g>
+   <g id="text_21">
+    <text style="font-weight: 700; font-size: 19px; font-family: 'Arial'; text-anchor: start; fill: #142638" x="1049.0112" y="225.694404" transform="rotate(-0 1049.0112 225.694404)">34 / 50</text>
+   </g>
+   <g id="text_22">
+    <text style="font-weight: 700; font-size: 23px; font-family: 'Arial'; text-anchor: middle; fill: #ffffff" x="876.891429" y="292.291913" transform="rotate(-0 876.891429 292.291913)">40</text>
+   </g>
+   <g id="text_23">
+    <text style="font-weight: 700; font-size: 19px; font-family: 'Arial'; text-anchor: start; fill: #142638" x="1049.0112" y="291.256757" transform="rotate(-0 1049.0112 291.256757)">40 / 42</text>
+   </g>
+   <g id="text_24">
+    <text style="font-weight: 700; font-size: 23px; font-family: 'Arial'; text-anchor: middle; fill: #ffffff" x="829.2096" y="357.854266" transform="rotate(-0 829.2096 357.854266)">32</text>
+   </g>
+   <g id="text_25">
+    <text style="font-weight: 700; font-size: 19px; font-family: 'Arial'; text-anchor: start; fill: #142638" x="1049.0112" y="356.81911" transform="rotate(-0 1049.0112 356.81911)">32 / 50</text>
+   </g>
+   <g id="text_26">
+    <text style="font-weight: 700; font-size: 23px; font-family: 'Arial'; text-anchor: middle; fill: #ffffff" x="789.5232" y="423.416619" transform="rotate(-0 789.5232 423.416619)">19</text>
+   </g>
+   <g id="text_27">
+    <text style="font-weight: 700; font-size: 19px; font-family: 'Arial'; text-anchor: start; fill: #142638" x="1049.0112" y="422.381463" transform="rotate(-0 1049.0112 422.381463)">19 / 50</text>
+   </g>
+   <g id="text_28">
+    <text style="font-weight: 700; font-size: 22px; font-family: 'Arial'; text-anchor: middle; fill: #142638" x="884.16" y="161.44" transform="rotate(-0 884.16 161.44)">Cheap vs Cheapest overall</text>
+   </g>
+  </g>
+  <g id="text_29">
+   <text style="font-weight: 700; font-size: 12px; font-family: 'Arial'; text-anchor: start; fill: #526579" x="69.12" y="23.976" transform="rotate(-0 69.12 23.976)">MAPEVOLVE  /  BENCHMARK RESULTS</text>
+  </g>
+  <g id="text_30">
+   <text style="font-weight: 700; font-size: 35px; font-family: 'Arial'; text-anchor: start; fill: #142638" x="69.12" y="66.096" transform="rotate(-0 69.12 66.096)">Equal accuracy can hide different model choices</text>
+  </g>
+  <g id="text_31">
+   <text style="font-size: 18px; font-family: 'Arial'; text-anchor: start; fill: #526579" x="69.12" y="100.44" transform="rotate(-0 69.12 100.44)">Different final model from the fixed baseline · counts follow the same cases</text>
+  </g>
+  <g id="text_32">
+   <text style="font-weight: 700; font-size: 21px; font-family: 'Arial'; text-anchor: start; fill: #142638" x="89.856" y="567.25057" transform="rotate(-0 89.856 567.25057)">Best differs on 28/192 cases; Cheap differs on 125/192 cases.</text>
+  </g>
+  <g id="text_33">
+   <text style="font-size: 11px; font-family: 'Arial'; text-anchor: start; fill: #526579" x="69.12" y="612.36" transform="rotate(-0 69.12 612.36)">Colored portion = different model; gray = same model. Best uses GPT-5.1 on all 100 landmark/factual cases.</text>
+  </g>
+  <g id="text_34">
+   <text style="font-size: 10.5px; font-family: 'Arial'; text-anchor: start; fill: #526579" x="69.12" y="631.152" transform="rotate(-0 69.12 631.152)">Binary task scoring · historical runs with different prompts/providers · landmark/factual keys await human review</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p258f9f8213">
+   <rect x="264.96" y="181.44" width="305.28" height="278.64"/>
+  </clipPath>
+  <clipPath id="p53aee8d4df">
+   <rect x="731.52" y="181.44" width="305.28" height="278.64"/>
+  </clipPath>
+ </defs>
+</svg>

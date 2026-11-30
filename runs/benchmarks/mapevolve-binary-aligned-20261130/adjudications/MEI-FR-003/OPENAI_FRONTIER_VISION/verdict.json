@@ -1,0 +1,46 @@
+{
+  "cache_key": "8de7a7f4278fd0fed65a461add0e75d5ea3c46bce43ca92ddf21b44ee49c3eae",
+  "form": {
+    "answered": true,
+    "point_matches": [
+      true,
+      true
+    ],
+    "contradicts_requested_fact": false,
+    "reason": "The response names Bruce and Morgan as designers and Romanesque Revival as the style, matching both required points."
+  },
+  "outcome": {
+    "status": "answered",
+    "answered": true,
+    "correct": true
+  },
+  "cost_usd": 0.003582,
+  "usage": {
+    "input_tokens": 1421,
+    "output_tokens": 74,
+    "total_tokens": 1495,
+    "input_token_details": {
+      "cache_read": 0,
+      "cache_creation": 0
+    },
+    "output_token_details": {
+      "reasoning": 0
+    }
+  },
+  "response_metadata": {
+    "model_name": "anthropic/claude-sonnet-5.5",
+    "id": "gen-1796028732-qaaePMHg48ReJr8QjWe5",
+    "created": 1796028732,
+    "object": "chat.completion",
+    "finish_reason": "stop",
+    "logprobs": null,
+    "model_provider": "openrouter",
+    "cost": 0.003582,
+    "cost_details": {
+      "upstream_inference_completions_cost": 0.00074,
+      "upstream_inference_prompt_cost": 0.002842,
+      "upstream_inference_cost": 0.003582
+    }
+  },
+  "evaluated_at": "2026-11-30T08:52:13.110851+00:00"
+}

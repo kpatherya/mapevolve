@@ -1,0 +1,40 @@
+{
+  "finished_at": "2026-11-28T20:38:58.919191+00:00",
+  "elapsed_seconds": 6.433371375009301,
+  "response": {
+    "content": "```json\n{\n  \"answer\": \"The picture was taken in 2019, according to the EXIF data extracted from the image. The full date and time recorded in the metadata is 2019:09:13 19:28:15. It is important to note that this is camera metadata and has not been independently verified.\",\n  \"evidence\": [\n    \"DateTimeOriginal=2019:09:13 19:28:15\"\n  ],\n  \"cannot_determine\": [],\n  \"confidence\": 1.0\n}\n```",
+    "additional_kwargs": {},
+    "response_metadata": {
+      "model_name": "google/gemma-3-27b-it",
+      "id": "gen-1795898332-JvTTCGmZ9qFgYYNb0u8j",
+      "created": 1795898332,
+      "object": "chat.completion",
+      "finish_reason": "stop",
+      "logprobs": null,
+      "model_provider": "openrouter",
+      "cost": 9.773e-05,
+      "cost_details": {
+        "upstream_inference_completions_cost": 6.165e-05,
+        "upstream_inference_prompt_cost": 3.608e-05,
+        "upstream_inference_cost": 9.773e-05
+      }
+    },
+    "type": "ai",
+    "name": null,
+    "id": "lc_run--01a223e1-d546-72e8-929e-31cebcdb5192-0",
+    "tool_calls": [],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+      "input_tokens": 563,
+      "output_tokens": 137,
+      "total_tokens": 700,
+      "input_token_details": {
+        "cache_read": 224,
+        "cache_creation": 0
+      },
+      "output_token_details": {
+        "reasoning": 0
+      }
+    }
+  }
+}

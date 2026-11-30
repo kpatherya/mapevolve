@@ -1,0 +1,41 @@
+{
+  "finished_at": "2026-11-28T20:39:11.295829+00:00",
+  "elapsed_seconds": 4.08198220799386,
+  "response": {
+    "content": "```json\n{\n  \"answer\": \"According to the EXIF metadata extracted from the image, this picture was taken in 2024. This information is directly provided by the camera's internal record. It is important to note this metadata is not independently verified.\",\n  \"evidence\": [\"DateTimeOriginal=2024:11:04 11:57:00\"],\n  \"cannot_determine\": [],\n  \"confidence\": 1.0\n}\n```",
+    "additional_kwargs": {},
+    "response_metadata": {
+      "model_name": "google/gemma-3-27b-it",
+      "id": "gen-1795898347-902zMPE2PxSw8aI91QZf",
+      "created": 1795898347,
+      "object": "chat.completion",
+      "finish_reason": "stop",
+      "logprobs": null,
+      "model_provider": "openrouter",
+      "cost": 8.284e-05,
+      "cost_details": {
+        "upstream_inference_completions_cost": 3.78e-05,
+        "upstream_inference_prompt_cost": 4.504e-05,
+        "upstream_inference_cost": 8.284e-05
+      },
+      "system_fingerprint": "vllm-0.33.0-284a87f8"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "lc_run--01a223e2-0ece-7667-b08f-428ca918e8ba-0",
+    "tool_calls": [],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+      "input_tokens": 563,
+      "output_tokens": 108,
+      "total_tokens": 671,
+      "input_token_details": {
+        "cache_read": 0,
+        "cache_creation": 0
+      },
+      "output_token_details": {
+        "reasoning": 0
+      }
+    }
+  }
+}

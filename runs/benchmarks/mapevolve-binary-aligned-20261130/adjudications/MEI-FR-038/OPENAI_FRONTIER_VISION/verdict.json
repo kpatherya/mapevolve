@@ -1,0 +1,46 @@
+{
+  "cache_key": "1634a9eacc35bbb012aec05a8fb7dbc6f74b9816de769abbbc86ebb2693ff60f",
+  "form": {
+    "answered": true,
+    "point_matches": [
+      true,
+      true
+    ],
+    "contradicts_requested_fact": false,
+    "reason": "The response gives 2021-11-10 from EXIF DateTimeOriginal and says the filename prefix does not establish the capture year, which matches the reference."
+  },
+  "outcome": {
+    "status": "answered",
+    "answered": true,
+    "correct": true
+  },
+  "cost_usd": 0.003728,
+  "usage": {
+    "input_tokens": 1414,
+    "output_tokens": 90,
+    "total_tokens": 1504,
+    "input_token_details": {
+      "cache_read": 0,
+      "cache_creation": 0
+    },
+    "output_token_details": {
+      "reasoning": 0
+    }
+  },
+  "response_metadata": {
+    "model_name": "anthropic/claude-sonnet-5.5",
+    "id": "gen-1796028771-naOW5IrPzqlGC0xejc1z",
+    "created": 1796028771,
+    "object": "chat.completion",
+    "finish_reason": "stop",
+    "logprobs": null,
+    "model_provider": "openrouter",
+    "cost": 0.003728,
+    "cost_details": {
+      "upstream_inference_completions_cost": 0.0009,
+      "upstream_inference_prompt_cost": 0.002828,
+      "upstream_inference_cost": 0.003728
+    }
+  },
+  "evaluated_at": "2026-11-30T08:52:51.881649+00:00"
+}

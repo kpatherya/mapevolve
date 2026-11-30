@@ -1,0 +1,40 @@
+{
+  "finished_at": "2026-11-28T20:39:39.751471+00:00",
+  "elapsed_seconds": 3.7119627500069328,
+  "response": {
+    "content": "```json\n{\n  \"answer\": \"The capture date, according to the image's metadata, is 2026-09-18. The filename prefix 'IMG_0108' does not establish the capture year; the EXIF data provides that information. The filename only indicates a sequence of images taken by the camera.\",\n  \"evidence\": [\n    \"EXIF DateTimeOriginal=2026:09:18 13:01:51\",\n    \"Original asset filename: IMG_0108.jpeg\"\n  ],\n  \"cannot_determine\": [],\n  \"confidence\": 1.0\n}\n```",
+    "additional_kwargs": {},
+    "response_metadata": {
+      "model_name": "google/gemma-3-27b-it",
+      "id": "gen-1795898376-TyQyJzxAd8FEAxvkT60b",
+      "created": 1795898376,
+      "object": "chat.completion",
+      "finish_reason": "stop",
+      "logprobs": null,
+      "model_provider": "openrouter",
+      "cost": 0.00010433,
+      "cost_details": {
+        "upstream_inference_completions_cost": 6.705e-05,
+        "upstream_inference_prompt_cost": 3.728e-05,
+        "upstream_inference_cost": 0.00010433
+      }
+    },
+    "type": "ai",
+    "name": null,
+    "id": "lc_run--01a223e2-7f67-71c5-9708-110b6c476bd3-0",
+    "tool_calls": [],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+      "input_tokens": 578,
+      "output_tokens": 149,
+      "total_tokens": 727,
+      "input_token_details": {
+        "cache_read": 224,
+        "cache_creation": 0
+      },
+      "output_token_details": {
+        "reasoning": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "cache_key": "c52f16eff6af8d5330852d45e8bc5214ab17bceb98945d619b9153d4bcc44d25",
+  "form": {
+    "answered": true,
+    "point_matches": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "contradicts_requested_fact": false,
+    "reason": "The response gives the correct name, the opening date of October 26, 2006, the benefactor Christopher Klaus, and valid research fields (robotics, supercomputing, and information security)."
+  },
+  "outcome": {
+    "status": "answered",
+    "answered": true,
+    "correct": true
+  },
+  "cost_usd": 0.003832,
+  "usage": {
+    "input_tokens": 1406,
+    "output_tokens": 102,
+    "total_tokens": 1508,
+    "input_token_details": {
+      "cache_read": 0,
+      "cache_creation": 0
+    },
+    "output_token_details": {
+      "reasoning": 0
+    }
+  },
+  "response_metadata": {
+    "model_name": "anthropic/claude-sonnet-5.5",
+    "id": "gen-1796028747-DOEBeQV8y1KIMGoTuf3l",
+    "created": 1796028747,
+    "object": "chat.completion",
+    "finish_reason": "stop",
+    "logprobs": null,
+    "model_provider": "openrouter",
+    "cost": 0.003832,
+    "cost_details": {
+      "upstream_inference_completions_cost": 0.00102,
+      "upstream_inference_prompt_cost": 0.002812,
+      "upstream_inference_cost": 0.003832
+    }
+  },
+  "evaluated_at": "2026-11-30T08:52:28.025983+00:00"
+}

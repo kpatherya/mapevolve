@@ -1,0 +1,45 @@
+{
+  "cache_key": "346347bedf26c24eb192adeabee78f9ac22f98f4a575bb1e6a36eb050b949ac2",
+  "form": {
+    "answered": false,
+    "point_matches": [
+      false
+    ],
+    "contradicts_requested_fact": false,
+    "reason": "The response describes the tower and its 'TECH' lettering but never names it as Tech Tower or the Evans Administration Building, and it states the building's name cannot be determined."
+  },
+  "outcome": {
+    "status": "abstained",
+    "answered": false,
+    "correct": false
+  },
+  "cost_usd": 0.003708,
+  "usage": {
+    "input_tokens": 1394,
+    "output_tokens": 92,
+    "total_tokens": 1486,
+    "input_token_details": {
+      "cache_read": 0,
+      "cache_creation": 0
+    },
+    "output_token_details": {
+      "reasoning": 0
+    }
+  },
+  "response_metadata": {
+    "model_name": "anthropic/claude-sonnet-5.5",
+    "id": "gen-1796028821-kpqlL5zWGxjPj0ikEnlA",
+    "created": 1796028821,
+    "object": "chat.completion",
+    "finish_reason": "stop",
+    "logprobs": null,
+    "model_provider": "openrouter",
+    "cost": 0.003708,
+    "cost_details": {
+      "upstream_inference_completions_cost": 0.00092,
+      "upstream_inference_prompt_cost": 0.002788,
+      "upstream_inference_cost": 0.003708
+    }
+  },
+  "evaluated_at": "2026-11-30T08:53:42.863253+00:00"
+}

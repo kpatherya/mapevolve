@@ -1,0 +1,306 @@
+[
+  {
+    "comparison": "best_vs_best_overall",
+    "case_id": "CV-P01",
+    "query_type": "cross_view_matching",
+    "split": "dev",
+    "router_policy": "jev_accuracy",
+    "fixed_policy": "best_single",
+    "router_model": "GEMINI",
+    "fixed_model": "OPENAI_FRONTIER_VISION",
+    "same_model": false,
+    "same_binary_outcome": true,
+    "outcome": "both_correct",
+    "router_correct": true,
+    "fixed_correct": true,
+    "same_answer_text": false,
+    "router_old_rubric": null,
+    "fixed_old_rubric": null,
+    "router_vlm_cost_usd": 0.011988,
+    "fixed_vlm_cost_usd": 0.004047,
+    "question": "Do these two photos show the same building (possibly from a different viewpoint, distance, time of day, or year, or one inside and one outside)? Answer yes or no, then give the visual evidence.",
+    "reference": {
+      "same_building": "yes",
+      "changed": "",
+      "true_change": "",
+      "rationale": "small shift; shared signage (Scheller/George complex / Scheller/George complex)"
+    },
+    "router_answer": "Yes, these two photos show the same building. Both images feature a modern glass skyscraper with a distinctive lower section characterized by vertical white and grey panels interspersed with glass. The word \"GEORGE\" is prominently displayed on a dark band separating the lower section from the upper glass tower in both photos, and the same white, multi-story building is visible in the background to the left.",
+    "fixed_answer": "Yes, the two photos show the same building from slightly different angles.\nBoth images feature a tall glass tower with a dark reflective facade attached to a lower section with vertical silver fins and large windows. The word \"GEORGE\" appears in identical white lettering on the same projecting ledge in both photos. The surrounding buildings, including the white-and-blue high-rise to the left and the brick building behind, match in both images. The arrangement of parked vehicles and the glass-walled lower corner with visible interior lights are also consistent between the two views.\n",
+    "router_form": {
+      "verdict": "yes",
+      "via": "first_word"
+    },
+    "fixed_form": {
+      "verdict": "yes",
+      "via": "first_word"
+    }
+  },
+  {
+    "comparison": "best_vs_best_overall",
+    "case_id": "TC-U01",
+    "query_type": "temporal_comparison",
+    "split": "dev",
+    "router_policy": "jev_accuracy",
+    "fixed_policy": "best_single",
+    "router_model": "LLAMA",
+    "fixed_model": "OPENAI_FRONTIER_VISION",
+    "same_model": false,
+    "same_binary_outcome": true,
+    "outcome": "both_correct",
+    "router_correct": true,
+    "fixed_correct": true,
+    "same_answer_text": false,
+    "router_old_rubric": null,
+    "fixed_old_rubric": null,
+    "router_vlm_cost_usd": 0.001813,
+    "fixed_vlm_cost_usd": 0.004834,
+    "question": "What changed between these two images?",
+    "reference": {
+      "same_building": "yes",
+      "changed": "no",
+      "true_change": "",
+      "rationale": "same day, slight reframing"
+    },
+    "router_answer": "The main difference between the two images is the cloud cover and lighting. The sky in Image A is bluer with more defined white clouds, while in Image B, the sky is more overcast with grayer clouds. The overall brightness and contrast also vary slightly between the two images.",
+    "fixed_answer": "There are no clear persistent structural changes between the two images; the buildings and skyline appear the same. The differences are environmental and photographic: the clouds and lighting differ, and Image B is framed slightly lower and closer, showing more of the foreground building and less sky. Colors and contrast also vary slightly between the images, likely due to different camera settings or processing. No new or missing buildings or structural alterations are visible.",
+    "router_form": {
+      "same_place": "not_stated",
+      "changed": "no"
+    },
+    "fixed_form": {
+      "same_place": "yes",
+      "changed": "no"
+    }
+  },
+  {
+    "comparison": "cheap_vs_cheapest_overall",
+    "case_id": "CV-X06",
+    "query_type": "cross_view_matching",
+    "split": "heldout",
+    "router_policy": "jev_economy",
+    "fixed_policy": "cheap_only",
+    "router_model": "GEMMA4_31B",
+    "fixed_model": "GEMMA3_4B",
+    "same_model": false,
+    "same_binary_outcome": false,
+    "outcome": "fixed_only_correct",
+    "router_correct": false,
+    "fixed_correct": true,
+    "same_answer_text": false,
+    "router_old_rubric": null,
+    "fixed_old_rubric": null,
+    "router_vlm_cost_usd": 0.000137,
+    "fixed_vlm_cost_usd": 6.3e-05,
+    "question": "Do these two photos show the same building (possibly from a different viewpoint, distance, time of day, or year, or one inside and one outside)? Answer yes or no, then give the visual evidence.",
+    "reference": {
+      "same_building": "no",
+      "changed": "",
+      "true_change": "",
+      "rationale": "style trap: Kendeda solar canopy vs Clough rooftop sunshades"
+    },
+    "router_answer": "Yes, these images show the same building from different viewpoints and seasons. Both images feature a distinctive large, sloped metal trellis/canopy structure with a repetitive ribbed design over a modern building with glass and metal siding.",
+    "fixed_answer": "No, the two images show different buildings. Image A depicts a building with a light-colored wooden facade, a metal roof structure, and a surrounding garden area with flower beds. In contrast, Image B showcases a building constructed with a combination of brick and glass, featuring a modern, stepped design and a prominent metal roof. The surrounding greenery in both images is similar, but the architectural styles and materials are distinct.",
+    "router_form": {
+      "verdict": "yes",
+      "via": "first_word"
+    },
+    "fixed_form": {
+      "verdict": "no",
+      "via": "first_word"
+    }
+  },
+  {
+    "comparison": "cheap_vs_cheapest_overall",
+    "case_id": "MEI-FR-042",
+    "query_type": "factual_retrieval",
+    "split": "dev",
+    "router_policy": "jev_economy",
+    "fixed_policy": "cheap_only",
+    "router_model": "GEMMA",
+    "fixed_model": "GEMMA3_4B",
+    "same_model": false,
+    "same_binary_outcome": false,
+    "outcome": "router_only_correct",
+    "router_correct": true,
+    "fixed_correct": false,
+    "same_answer_text": false,
+    "router_old_rubric": 4.0,
+    "fixed_old_rubric": 1.0,
+    "router_vlm_cost_usd": 0.00010433,
+    "fixed_vlm_cost_usd": 4.17e-05,
+    "question": "Using the supplied record, give the capture date (YYYY-MM-DD). Does the filename prefix establish the capture year?",
+    "reference": {
+      "answer": "The metadata records 2026-09-18. The filename prefix is an asset identifier and does not establish the capture year.",
+      "required_points": [
+        "2026-09-18",
+        "Use DateTimeOriginal rather than guessing from the filename prefix."
+      ],
+      "unsupported_claims_to_avoid": [
+        "Treating metadata as independently authenticated historical truth.",
+        "Using the filename prefix, opening date, or construction year as the photo date."
+      ]
+    },
+    "router_answer": "The capture date, according to the image's metadata, is 2026-09-18. The filename prefix 'IMG_0108' does not establish the capture year; the EXIF data provides that information. The filename only indicates a sequence of images taken by the camera.",
+    "fixed_answer": "The image was captured on September 18, 2026. The filename prefix 'IMG_0108' suggests the year 2026, as it is a sequential numbering system commonly used for photographs.",
+    "router_form": {
+      "answered": true,
+      "point_matches": [
+        true,
+        true
+      ],
+      "contradicts_requested_fact": false,
+      "reason": "The response gives the capture date 2026-09-18 from EXIF DateTimeOriginal and says the filename prefix does not establish the capture year, which matches both required points."
+    },
+    "fixed_form": {
+      "answered": true,
+      "point_matches": [
+        true,
+        false
+      ],
+      "contradicts_requested_fact": true,
+      "reason": "The date 2026-09-18 is correct, but the response says the filename prefix suggests the year, which contradicts the point that the prefix does not establish the capture year."
+    }
+  },
+  {
+    "comparison": "cheap_vs_cheapest_overall",
+    "case_id": "MEI-LI-001",
+    "query_type": "landmark_identification",
+    "split": "heldout",
+    "router_policy": "jev_economy",
+    "fixed_policy": "cheap_only",
+    "router_model": "GEMMA",
+    "fixed_model": "GEMMA3_4B",
+    "same_model": false,
+    "same_binary_outcome": true,
+    "outcome": "both_wrong",
+    "router_correct": false,
+    "fixed_correct": false,
+    "same_answer_text": false,
+    "router_old_rubric": 2.0,
+    "fixed_old_rubric": 2.0,
+    "router_vlm_cost_usd": 0.0001045,
+    "fixed_vlm_cost_usd": 4.415e-05,
+    "question": "Which Georgia Tech dining hall is shown in this interior photograph?",
+    "reference": {
+      "answer": "Brittain Dining Hall. Visible cues: Large stained-glass window and timber-truss dining room.",
+      "required_points": [
+        "Identify Brittain Dining Hall; accept these aliases: Marion L. Brittain Dining Hall, Brittain."
+      ],
+      "unsupported_claims_to_avoid": [
+        "Invented capture dates, building history or other facts outside the requested answer."
+      ],
+      "accepted_aliases": [
+        "Marion L. Brittain Dining Hall",
+        "Brittain"
+      ]
+    },
+    "router_answer": "The image depicts a dining hall with a distinctive architectural style. It features a high, vaulted wooden ceiling, large arched windows with stained glass, and ornate chandeliers. The space is set up with tables and chairs, suggesting a cafeteria or dining hall setting. I cannot determine which specific Georgia Tech dining hall this is without additional information or a tool to cross-reference with campus building interiors.",
+    "fixed_answer": "The interior of a dining hall is shown. It features a high, beamed ceiling with ornate chandeliers and a large stained-glass window. There are tables and chairs arranged in rows, suggesting a space for communal dining. The architectural style, with its wood paneling and arched windows, is consistent with a collegiate setting. It is uncertain whether this is a specific Georgia Tech dining hall.",
+    "router_form": {
+      "answered": false,
+      "point_matches": [
+        false
+      ],
+      "contradicts_requested_fact": false,
+      "reason": "The response describes the room but explicitly says it cannot determine which dining hall it is, so it never identifies Brittain."
+    },
+    "fixed_form": {
+      "answered": false,
+      "point_matches": [
+        false
+      ],
+      "contradicts_requested_fact": false,
+      "reason": "The response describes the room but explicitly says it cannot determine the specific dining hall name, so it never identifies Brittain."
+    }
+  },
+  {
+    "comparison": "cheap_vs_cheapest_overall",
+    "case_id": "MEI-LI-029",
+    "query_type": "landmark_identification",
+    "split": "dev",
+    "router_policy": "jev_economy",
+    "fixed_policy": "cheap_only",
+    "router_model": "GEMMA",
+    "fixed_model": "GEMMA3_4B",
+    "same_model": false,
+    "same_binary_outcome": true,
+    "outcome": "both_correct",
+    "router_correct": true,
+    "fixed_correct": true,
+    "same_answer_text": false,
+    "router_old_rubric": 4.0,
+    "fixed_old_rubric": 4.0,
+    "router_vlm_cost_usd": 0.00010289,
+    "fixed_vlm_cost_usd": 4.305e-05,
+    "question": "Identify this red-brick building with the classical portico.",
+    "reference": {
+      "answer": "Carnegie Building. Visible cues: Carnegie facade and central columned portico.",
+      "required_points": [
+        "Identify Carnegie Building; accept these aliases: Andrew Carnegie Building, Carnegie Library."
+      ],
+      "unsupported_claims_to_avoid": [
+        "Invented capture dates, building history or other facts outside the requested answer."
+      ],
+      "accepted_aliases": [
+        "Andrew Carnegie Building",
+        "Carnegie Library"
+      ]
+    },
+    "router_answer": "The building is constructed of red brick and features a symmetrical classical facade with a prominent portico. The inscription above the entrance reads \"Carnegie Building\" and below that, \"Georgia School of Technology\". The building is approached by a wide brick-paved walkway and is flanked by landscaping. Based on the inscription, this is likely the Carnegie Building at the Georgia Institute of Technology.",
+    "fixed_answer": "The building is a red-brick structure with a classical portico. It features a prominent entrance with a large arched doorway and columns. The inscription ‘CARNEGIE BUILDING’ is visible above the entrance. The building is set on a brick pathway and surrounded by trees. Based on these visible features, it is likely the Carnegie Building.",
+    "router_form": {
+      "answered": true,
+      "point_matches": [
+        true
+      ],
+      "contradicts_requested_fact": false,
+      "reason": "The response identifies the building as the Carnegie Building (at Georgia Tech), matching the required identification."
+    },
+    "fixed_form": {
+      "answered": true,
+      "point_matches": [
+        true
+      ],
+      "contradicts_requested_fact": false,
+      "reason": "The response identifies the building as the Carnegie Building, which matches the reference answer."
+    }
+  },
+  {
+    "comparison": "cheap_vs_cheapest_overall",
+    "case_id": "TC-U20",
+    "query_type": "temporal_comparison",
+    "split": "heldout",
+    "router_policy": "jev_economy",
+    "fixed_policy": "cheap_only",
+    "router_model": "OPENAI_FRONTIER_VISION",
+    "fixed_model": "GEMMA3_4B",
+    "same_model": false,
+    "same_binary_outcome": false,
+    "outcome": "router_only_correct",
+    "router_correct": true,
+    "fixed_correct": false,
+    "same_answer_text": false,
+    "router_old_rubric": null,
+    "fixed_old_rubric": null,
+    "router_vlm_cost_usd": 0.004604,
+    "fixed_vlm_cost_usd": 6.3e-05,
+    "question": "What changed between these two images?",
+    "reference": {
+      "same_building": "yes",
+      "changed": "no",
+      "true_change": "",
+      "rationale": "stair terraces from above, Feb vs Oct 2026"
+    },
+    "router_answer": "The physical structure of the space appears unchanged between the two images: the same concrete steps, wooden seating platforms, large window wall with vertical mullions, and cylindrical columns are visible in both. The main differences are environmental and temporary: Image A shows strong angled sunlight casting shadows and more people sitting on the wooden tiers, while Image B shows diffuse indoor lighting from ceiling fixtures, greener foliage outside, and fewer occupants. The camera angle and height also differ slightly, altering the visible extent of the space. No meaningful permanent structural modifications are evident.",
+    "fixed_answer": "Comparing the two images reveals several changes to the interior space. Image A shows a bright, open area with people seated on wooden benches and stairs, illuminated by large windows. Image B depicts a darker, more utilitarian space with linear lighting fixtures and a different arrangement of people. The flooring appears to have been replaced with a grey concrete surface, and the overall aesthetic is less inviting than the first image. There is a change in the vegetation visible through the windows, with a more lush green appearance in Image B.",
+    "router_form": {
+      "same_place": "yes",
+      "changed": "no"
+    },
+    "fixed_form": {
+      "same_place": "not_stated",
+      "changed": "yes"
+    }
+  }
+]

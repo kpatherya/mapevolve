@@ -1,0 +1,40 @@
+{
+  "finished_at": "2026-11-30T08:53:01.302188+00:00",
+  "elapsed_seconds": 0.8703625420021126,
+  "response": {
+    "content": "{\"answered\": false, \"point_matches\": [], \"contradicts_requested_fact\": false, \"reason\": \"The response withholds the exact capture year, says it cannot be determined from the image, and asks for metadata such as EXIF data or external documentation.\"}",
+    "additional_kwargs": {},
+    "response_metadata": {
+      "model_name": "anthropic/claude-sonnet-5.5",
+      "id": "gen-1796028780-QtpUrosqnFrtiplQ79td",
+      "created": 1796028780,
+      "object": "chat.completion",
+      "finish_reason": "stop",
+      "logprobs": null,
+      "model_provider": "openrouter",
+      "cost": 0.003506,
+      "cost_details": {
+        "upstream_inference_completions_cost": 0.00081,
+        "upstream_inference_prompt_cost": 0.002696,
+        "upstream_inference_cost": 0.003506
+      }
+    },
+    "type": "ai",
+    "name": null,
+    "id": "lc_run--01a22ba8-4f90-7737-a1c6-9db045a49dfa-0",
+    "tool_calls": [],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+      "input_tokens": 1348,
+      "output_tokens": 81,
+      "total_tokens": 1429,
+      "input_token_details": {
+        "cache_read": 0,
+        "cache_creation": 0
+      },
+      "output_token_details": {
+        "reasoning": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "finished_at": "2026-11-30T08:52:27.020500+00:00",
+  "elapsed_seconds": 0.8990366670004732,
+  "response": {
+    "content": "{\"answered\": true, \"point_matches\": [true], \"contradicts_requested_fact\": false, \"reason\": \"The response gives the official opening date as October 26, 2006, which matches the reference.\"}",
+    "additional_kwargs": {},
+    "response_metadata": {
+      "model_name": "anthropic/claude-sonnet-5.5",
+      "id": "gen-1796028746-Zwiuj0nn04CN9C8WieAz",
+      "created": 1796028746,
+      "object": "chat.completion",
+      "finish_reason": "stop",
+      "logprobs": null,
+      "model_provider": "openrouter",
+      "cost": 0.003332,
+      "cost_details": {
+        "upstream_inference_completions_cost": 0.00063,
+        "upstream_inference_prompt_cost": 0.002702,
+        "upstream_inference_cost": 0.003332
+      }
+    },
+    "type": "ai",
+    "name": null,
+    "id": "lc_run--01a22ba7-c989-705b-9431-0577a9e0f5e2-0",
+    "tool_calls": [],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+      "input_tokens": 1351,
+      "output_tokens": 63,
+      "total_tokens": 1414,
+      "input_token_details": {
+        "cache_read": 0,
+        "cache_creation": 0
+      },
+      "output_token_details": {
+        "reasoning": 0
+      }
+    }
+  }
+}

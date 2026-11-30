@@ -1,0 +1,45 @@
+{
+  "cache_key": "38268b5480c8d2b3cf7877b0a53f9e020013c8cc4a642bc32362f09407d26a8e",
+  "form": {
+    "answered": true,
+    "point_matches": [
+      true
+    ],
+    "contradicts_requested_fact": false,
+    "reason": "The response states the building opened for the fall 2011 semester, which matches the reference year 2011."
+  },
+  "outcome": {
+    "status": "answered",
+    "answered": true,
+    "correct": true
+  },
+  "cost_usd": 0.003026,
+  "usage": {
+    "input_tokens": 1178,
+    "output_tokens": 67,
+    "total_tokens": 1245,
+    "input_token_details": {
+      "cache_read": 0,
+      "cache_creation": 0
+    },
+    "output_token_details": {
+      "reasoning": 0
+    }
+  },
+  "response_metadata": {
+    "model_name": "anthropic/claude-sonnet-5.5",
+    "id": "gen-1796028734-llvpKEvKrUf1hrBPhL02",
+    "created": 1796028734,
+    "object": "chat.completion",
+    "finish_reason": "stop",
+    "logprobs": null,
+    "model_provider": "openrouter",
+    "cost": 0.003026,
+    "cost_details": {
+      "upstream_inference_completions_cost": 0.00067,
+      "upstream_inference_prompt_cost": 0.002356,
+      "upstream_inference_cost": 0.003026
+    }
+  },
+  "evaluated_at": "2026-11-30T08:52:15.146965+00:00"
+}

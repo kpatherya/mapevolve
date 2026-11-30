@@ -1,0 +1,45 @@
+{
+  "cache_key": "0550f0a9cb2e670ccc6e46a36a61a43f6df95ab734f7c1b60be42868be388b8b",
+  "form": {
+    "answered": true,
+    "point_matches": [
+      true
+    ],
+    "contradicts_requested_fact": false,
+    "reason": "The response identifies the building as the Carnegie Building (at Georgia Tech), matching the required identification."
+  },
+  "outcome": {
+    "status": "answered",
+    "answered": true,
+    "correct": true
+  },
+  "cost_usd": 0.003362,
+  "usage": {
+    "input_tokens": 1326,
+    "output_tokens": 71,
+    "total_tokens": 1397,
+    "input_token_details": {
+      "cache_read": 0,
+      "cache_creation": 0
+    },
+    "output_token_details": {
+      "reasoning": 0
+    }
+  },
+  "response_metadata": {
+    "model_name": "anthropic/claude-sonnet-5.5",
+    "id": "gen-1796028806-M7wQjMibQJtmxd5PpGvT",
+    "created": 1796028806,
+    "object": "chat.completion",
+    "finish_reason": "stop",
+    "logprobs": null,
+    "model_provider": "openrouter",
+    "cost": 0.003362,
+    "cost_details": {
+      "upstream_inference_completions_cost": 0.00071,
+      "upstream_inference_prompt_cost": 0.002652,
+      "upstream_inference_cost": 0.003362
+    }
+  },
+  "evaluated_at": "2026-11-30T08:53:26.742631+00:00"
+}

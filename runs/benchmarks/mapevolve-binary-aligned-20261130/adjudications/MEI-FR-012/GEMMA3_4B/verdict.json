@@ -1,0 +1,48 @@
+{
+  "cache_key": "495ae52e1db5b9192db82fc370604d8d783d841d3c3f6432441b065761041ff8",
+  "form": {
+    "answered": true,
+    "point_matches": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "contradicts_requested_fact": false,
+    "reason": "The response names the Kendeda Building and gives the correct soft launch (fall 2019), first classes (January 2020) and certification (March 2021) dates; the extra architect and builder details come from the supplied record."
+  },
+  "outcome": {
+    "status": "answered",
+    "answered": true,
+    "correct": true
+  },
+  "cost_usd": 0.004144,
+  "usage": {
+    "input_tokens": 1522,
+    "output_tokens": 110,
+    "total_tokens": 1632,
+    "input_token_details": {
+      "cache_read": 0,
+      "cache_creation": 0
+    },
+    "output_token_details": {
+      "reasoning": 0
+    }
+  },
+  "response_metadata": {
+    "model_name": "anthropic/claude-sonnet-5.5",
+    "id": "gen-1796028740-MJqFjuTr4d8ocO2LmCGo",
+    "created": 1796028740,
+    "object": "chat.completion",
+    "finish_reason": "stop",
+    "logprobs": null,
+    "model_provider": "openrouter",
+    "cost": 0.004144,
+    "cost_details": {
+      "upstream_inference_completions_cost": 0.0011,
+      "upstream_inference_prompt_cost": 0.003044,
+      "upstream_inference_cost": 0.004144
+    }
+  },
+  "evaluated_at": "2026-11-30T08:52:21.382795+00:00"
+}

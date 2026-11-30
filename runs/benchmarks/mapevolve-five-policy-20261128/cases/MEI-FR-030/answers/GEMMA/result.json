@@ -1,0 +1,28 @@
+{
+  "key": "GEMMA",
+  "model_id": "google/gemma-3-27b-it",
+  "backend": "openrouter",
+  "status": "ok",
+  "answer": "The tower in the image is named \"GEORGE\", as directly visible on the building's facade. According to the supplied building record, this tower is also known as George Tower and houses the H. Milton Stewart School of Industrial and Systems Engineering. The record states that George Tower is 18 stories tall and its companion tower is Scheller Tower, which is 14 stories tall.",
+  "latency_seconds": 9.117,
+  "input_tokens": 640,
+  "output_tokens": 203,
+  "total_tokens": 843,
+  "cost_usd": 0.0001249,
+  "cost_source": "provider_reported",
+  "provider": "openrouter",
+  "finish_reason": "stop",
+  "error": null,
+  "raw_text": "```json\n{\n  \"answer\": \"The tower in the image is named \\\"GEORGE\\\", as directly visible on the building's facade. According to the supplied building record, this tower is also known as George Tower and houses the H. Milton Stewart School of Industrial and Systems Engineering. The record states that George Tower is 18 stories tall and its companion tower is Scheller Tower, which is 14 stories tall.\",\n  \"evidence\": [\n    \"Visible text: \\\"GEORGE\\\"\",\n    \"Building record: \\\"Tech Square 3 is named George Tower | Scheller Tower.\\\"\",\n    \"Building record: \\\"the 18-story George Tower houses the H. Milton Stewart School of Industrial and Systems Engineering.\\\"\",\n    \"Building record: \\\"the 14-story Scheller Tower houses graduate and executive business programs;\\\"\"\n  ],\n  \"cannot_determine\": [],\n  \"confidence\": 1.0\n}\n```",
+  "structured": {
+    "answer": "The tower in the image is named \"GEORGE\", as directly visible on the building's facade. According to the supplied building record, this tower is also known as George Tower and houses the H. Milton Stewart School of Industrial and Systems Engineering. The record states that George Tower is 18 stories tall and its companion tower is Scheller Tower, which is 14 stories tall.",
+    "evidence": [
+      "Visible text: \"GEORGE\"",
+      "Building record: \"Tech Square 3 is named George Tower | Scheller Tower.\"",
+      "Building record: \"the 18-story George Tower houses the H. Milton Stewart School of Industrial and Systems Engineering.\"",
+      "Building record: \"the 14-story Scheller Tower houses graduate and executive business programs;\""
+    ],
+    "cannot_determine": [],
+    "confidence": 1.0
+  }
+}

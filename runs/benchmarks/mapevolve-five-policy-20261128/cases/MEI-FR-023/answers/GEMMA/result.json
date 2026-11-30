@@ -1,0 +1,28 @@
+{
+  "key": "GEMMA",
+  "model_id": "google/gemma-3-27b-it",
+  "backend": "openrouter",
+  "status": "ok",
+  "answer": "Brittain Dining Hall was originally constructed in 1928, and recently underwent a two-year renovation completed in 2026. The renovation retained the Collegiate Gothic features of the main dining room, as is visible in the image with its arched wooden ceiling and stained-glass window. The building record states that the kitchens, service areas, and systems were modernized during the renovation.",
+  "latency_seconds": 5.766,
+  "input_tokens": 629,
+  "output_tokens": 182,
+  "total_tokens": 811,
+  "cost_usd": 7.944e-05,
+  "cost_source": "provider_reported",
+  "provider": "openrouter",
+  "finish_reason": "stop",
+  "error": null,
+  "raw_text": "```json\n{\n  \"answer\": \"Brittain Dining Hall was originally constructed in 1928, and recently underwent a two-year renovation completed in 2026. The renovation retained the Collegiate Gothic features of the main dining room, as is visible in the image with its arched wooden ceiling and stained-glass window. The building record states that the kitchens, service areas, and systems were modernized during the renovation. \",\n  \"evidence\": [\n    \"Arched wooden ceiling and stained-glass window\",\n    \"Building record states original construction in 1928\",\n    \"Building record states two-year renovation completed in 2026\",\n    \"Building record states kitchens, service areas and systems were modernized\"\n  ],\n  \"cannot_determine\": [],\n  \"confidence\": 1.0\n}\n```",
+  "structured": {
+    "answer": "Brittain Dining Hall was originally constructed in 1928, and recently underwent a two-year renovation completed in 2026. The renovation retained the Collegiate Gothic features of the main dining room, as is visible in the image with its arched wooden ceiling and stained-glass window. The building record states that the kitchens, service areas, and systems were modernized during the renovation. ",
+    "evidence": [
+      "Arched wooden ceiling and stained-glass window",
+      "Building record states original construction in 1928",
+      "Building record states two-year renovation completed in 2026",
+      "Building record states kitchens, service areas and systems were modernized"
+    ],
+    "cannot_determine": [],
+    "confidence": 1.0
+  }
+}

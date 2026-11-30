@@ -1,0 +1,45 @@
+{
+  "cache_key": "fdeb0d417c6abd10238d02669711b5cd5d7effc7c338f22626cd1feea3162bb3",
+  "form": {
+    "answered": true,
+    "point_matches": [
+      false
+    ],
+    "contradicts_requested_fact": true,
+    "reason": "The response never names Scheller Tower, says the building's name cannot be determined, and points to 'GEORGE' as the name on the lower portion, which conflicts with the reference (George Tower is the taller one behind)."
+  },
+  "outcome": {
+    "status": "answered",
+    "answered": true,
+    "correct": false
+  },
+  "cost_usd": 0.003634,
+  "usage": {
+    "input_tokens": 1287,
+    "output_tokens": 106,
+    "total_tokens": 1393,
+    "input_token_details": {
+      "cache_read": 0,
+      "cache_creation": 0
+    },
+    "output_token_details": {
+      "reasoning": 0
+    }
+  },
+  "response_metadata": {
+    "model_name": "anthropic/claude-sonnet-5.5",
+    "id": "gen-1796028809-FVK5Z1ZTjuTQCtvAV5l5",
+    "created": 1796028809,
+    "object": "chat.completion",
+    "finish_reason": "stop",
+    "logprobs": null,
+    "model_provider": "openrouter",
+    "cost": 0.003634,
+    "cost_details": {
+      "upstream_inference_completions_cost": 0.00106,
+      "upstream_inference_prompt_cost": 0.002574,
+      "upstream_inference_cost": 0.003634
+    }
+  },
+  "evaluated_at": "2026-11-30T08:53:30.506433+00:00"
+}

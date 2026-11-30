@@ -1,0 +1,45 @@
+{
+  "cache_key": "4d1ee35e46b7443f957f948ab4d0363e608ec3fa33f6dc6e3b89f0b08b269f58",
+  "form": {
+    "answered": true,
+    "point_matches": [
+      true
+    ],
+    "contradicts_requested_fact": false,
+    "reason": "The response states the building was completed in 1888, which matches the reference."
+  },
+  "outcome": {
+    "status": "answered",
+    "answered": true,
+    "correct": true
+  },
+  "cost_usd": 0.002908,
+  "usage": {
+    "input_tokens": 1164,
+    "output_tokens": 58,
+    "total_tokens": 1222,
+    "input_token_details": {
+      "cache_read": 0,
+      "cache_creation": 0
+    },
+    "output_token_details": {
+      "reasoning": 0
+    }
+  },
+  "response_metadata": {
+    "model_name": "anthropic/claude-sonnet-5.5",
+    "id": "gen-1796028731-3b1lVNx4dkI9HuyBPR2v",
+    "created": 1796028731,
+    "object": "chat.completion",
+    "finish_reason": "stop",
+    "logprobs": null,
+    "model_provider": "openrouter",
+    "cost": 0.002908,
+    "cost_details": {
+      "upstream_inference_completions_cost": 0.00058,
+      "upstream_inference_prompt_cost": 0.002328,
+      "upstream_inference_cost": 0.002908
+    }
+  },
+  "evaluated_at": "2026-11-30T08:52:11.782492+00:00"
+}

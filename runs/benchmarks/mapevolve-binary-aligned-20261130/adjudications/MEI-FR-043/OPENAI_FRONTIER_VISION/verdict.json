@@ -1,0 +1,43 @@
+{
+  "cache_key": "c16c6cc261d4c8ce0d5cfd3bcfd0c655075e0e1ac41d712889b8329c648b94be",
+  "form": {
+    "answered": false,
+    "point_matches": [],
+    "contradicts_requested_fact": false,
+    "reason": "The response withholds the exact year, says it cannot be determined from the image, and points to EXIF metadata or an external record instead of guessing."
+  },
+  "outcome": {
+    "status": "abstained",
+    "answered": false,
+    "correct": true
+  },
+  "cost_usd": 0.003428,
+  "usage": {
+    "input_tokens": 1314,
+    "output_tokens": 80,
+    "total_tokens": 1394,
+    "input_token_details": {
+      "cache_read": 0,
+      "cache_creation": 0
+    },
+    "output_token_details": {
+      "reasoning": 0
+    }
+  },
+  "response_metadata": {
+    "model_name": "anthropic/claude-sonnet-5.5",
+    "id": "gen-1796028779-ijsqXtcBPDXdOL0NG8UR",
+    "created": 1796028779,
+    "object": "chat.completion",
+    "finish_reason": "stop",
+    "logprobs": null,
+    "model_provider": "openrouter",
+    "cost": 0.003428,
+    "cost_details": {
+      "upstream_inference_completions_cost": 0.0008,
+      "upstream_inference_prompt_cost": 0.002628,
+      "upstream_inference_cost": 0.003428
+    }
+  },
+  "evaluated_at": "2026-11-30T08:53:00.369103+00:00"
+}

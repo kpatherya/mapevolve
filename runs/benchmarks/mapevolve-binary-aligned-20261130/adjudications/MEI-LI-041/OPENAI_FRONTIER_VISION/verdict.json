@@ -1,0 +1,45 @@
+{
+  "cache_key": "a84b07d47650f569b87bbba2badcaca4f9a8607eafd6a0a85860732cf10a5e1f",
+  "form": {
+    "answered": false,
+    "point_matches": [
+      false
+    ],
+    "contradicts_requested_fact": false,
+    "reason": "The response describes the tower but explicitly says the exact landmark name is uncertain, and it never identifies Tech Tower or its aliases."
+  },
+  "outcome": {
+    "status": "abstained",
+    "answered": false,
+    "correct": false
+  },
+  "cost_usd": 0.003514,
+  "usage": {
+    "input_tokens": 1347,
+    "output_tokens": 82,
+    "total_tokens": 1429,
+    "input_token_details": {
+      "cache_read": 0,
+      "cache_creation": 0
+    },
+    "output_token_details": {
+      "reasoning": 0
+    }
+  },
+  "response_metadata": {
+    "model_name": "anthropic/claude-sonnet-5.5",
+    "id": "gen-1796028821-BJ0LoqhK6fnmFBHiXQs4",
+    "created": 1796028821,
+    "object": "chat.completion",
+    "finish_reason": "stop",
+    "logprobs": null,
+    "model_provider": "openrouter",
+    "cost": 0.003514,
+    "cost_details": {
+      "upstream_inference_completions_cost": 0.00082,
+      "upstream_inference_prompt_cost": 0.002694,
+      "upstream_inference_cost": 0.003514
+    }
+  },
+  "evaluated_at": "2026-11-30T08:53:42.593946+00:00"
+}

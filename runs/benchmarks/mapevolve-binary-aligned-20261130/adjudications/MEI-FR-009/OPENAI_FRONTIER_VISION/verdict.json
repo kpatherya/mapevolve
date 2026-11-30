@@ -1,0 +1,45 @@
+{
+  "cache_key": "29c27cedde2ac07d53d4ef94ca5e8ec57d348a054d161b958f0dbd9ef55b9cd7",
+  "form": {
+    "answered": true,
+    "point_matches": [
+      true
+    ],
+    "contradicts_requested_fact": false,
+    "reason": "The response states 2019, which matches the reference and the supplied evidence."
+  },
+  "outcome": {
+    "status": "answered",
+    "answered": true,
+    "correct": true
+  },
+  "cost_usd": 0.003276,
+  "usage": {
+    "input_tokens": 1338,
+    "output_tokens": 60,
+    "total_tokens": 1398,
+    "input_token_details": {
+      "cache_read": 0,
+      "cache_creation": 0
+    },
+    "output_token_details": {
+      "reasoning": 0
+    }
+  },
+  "response_metadata": {
+    "model_name": "anthropic/claude-sonnet-5.5",
+    "id": "gen-1796028737-xcbti2pQBhtr6UeCsReZ",
+    "created": 1796028737,
+    "object": "chat.completion",
+    "finish_reason": "stop",
+    "logprobs": null,
+    "model_provider": "openrouter",
+    "cost": 0.003276,
+    "cost_details": {
+      "upstream_inference_completions_cost": 0.0006,
+      "upstream_inference_prompt_cost": 0.002676,
+      "upstream_inference_cost": 0.003276
+    }
+  },
+  "evaluated_at": "2026-11-30T08:52:18.726293+00:00"
+}

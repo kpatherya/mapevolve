@@ -1,0 +1,40 @@
+{
+  "finished_at": "2026-11-28T20:39:44.927454+00:00",
+  "elapsed_seconds": 1.492730500001926,
+  "response": {
+    "content": "{\"score\": 4, \"label\": \"correct\", \"unsupported_claim\": false, \"reason\": \"Gives the correct date from DateTimeOriginal and correctly notes that the filename prefix does not establish the capture year.\", \"unsupported_points\": []}",
+    "additional_kwargs": {},
+    "response_metadata": {
+      "model_name": "openai/gpt-5.1",
+      "id": "gen-1795898383-C3Cenl8yGKUD5kVccQwW",
+      "created": 1795898383,
+      "object": "chat.completion",
+      "finish_reason": "stop",
+      "logprobs": null,
+      "model_provider": "openrouter",
+      "cost": 0.0011525,
+      "cost_details": {
+        "upstream_inference_completions_cost": 0.00061,
+        "upstream_inference_prompt_cost": 0.0005425,
+        "upstream_inference_cost": 0.0011525
+      }
+    },
+    "type": "ai",
+    "name": null,
+    "id": "lc_run--01a223e2-9c4b-779a-8ec8-94ac032a39ac-0",
+    "tool_calls": [],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+      "input_tokens": 434,
+      "output_tokens": 61,
+      "total_tokens": 495,
+      "input_token_details": {
+        "cache_read": 0,
+        "cache_creation": 0
+      },
+      "output_token_details": {
+        "reasoning": 0
+      }
+    }
+  }
+}

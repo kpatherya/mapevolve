@@ -1,0 +1,41 @@
+{
+  "finished_at": "2026-11-28T20:39:06.504814+00:00",
+  "elapsed_seconds": 10.241500208008802,
+  "response": {
+    "content": "```json\n{\n  \"answer\": \"According to the EXIF metadata extracted from the image, this picture was taken in 2021. This information is provided by the camera's internal record of when the image was captured. It is important to note this metadata is not independently verified.\",\n  \"evidence\": [\"DateTimeOriginal=2021:05:11 15:15:31\"],\n  \"cannot_determine\": [],\n  \"confidence\": 1.0\n}\n```",
+    "additional_kwargs": {},
+    "response_metadata": {
+      "model_name": "google/gemma-3-27b-it",
+      "id": "gen-1795898336-0jiZ03ZZ0pYc1wusiOdN",
+      "created": 1795898336,
+      "object": "chat.completion",
+      "finish_reason": "stop",
+      "logprobs": null,
+      "model_provider": "openrouter",
+      "cost": 8.459e-05,
+      "cost_details": {
+        "upstream_inference_completions_cost": 3.955e-05,
+        "upstream_inference_prompt_cost": 4.504e-05,
+        "upstream_inference_cost": 8.459e-05
+      },
+      "system_fingerprint": "vllm-0.33.0-284a87f8"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "lc_run--01a223e1-e407-764c-85d2-05f067926a17-0",
+    "tool_calls": [],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+      "input_tokens": 563,
+      "output_tokens": 113,
+      "total_tokens": 676,
+      "input_token_details": {
+        "cache_read": 0,
+        "cache_creation": 0
+      },
+      "output_token_details": {
+        "reasoning": 0
+      }
+    }
+  }
+}

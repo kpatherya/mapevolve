@@ -1,0 +1,46 @@
+{
+  "cache_key": "f4bc26030dfd59f9c86f065f6aafea3bf2415db4bbc9826b418112609f62fc2a",
+  "form": {
+    "answered": true,
+    "point_matches": [
+      true,
+      true
+    ],
+    "contradicts_requested_fact": false,
+    "reason": "The response names both John Lewis Student Center and Tech Green as the places the landmark stands between, matching the reference."
+  },
+  "outcome": {
+    "status": "answered",
+    "answered": true,
+    "correct": true
+  },
+  "cost_usd": 0.003188,
+  "usage": {
+    "input_tokens": 1214,
+    "output_tokens": 76,
+    "total_tokens": 1290,
+    "input_token_details": {
+      "cache_read": 0,
+      "cache_creation": 0
+    },
+    "output_token_details": {
+      "reasoning": 0
+    }
+  },
+  "response_metadata": {
+    "model_name": "anthropic/claude-sonnet-5.5",
+    "id": "gen-1796028745-ZFyjGmABOqbcjuOxJLGe",
+    "created": 1796028745,
+    "object": "chat.completion",
+    "finish_reason": "stop",
+    "logprobs": null,
+    "model_provider": "openrouter",
+    "cost": 0.003188,
+    "cost_details": {
+      "upstream_inference_completions_cost": 0.00076,
+      "upstream_inference_prompt_cost": 0.002428,
+      "upstream_inference_cost": 0.003188
+    }
+  },
+  "evaluated_at": "2026-11-30T08:52:25.952476+00:00"
+}
