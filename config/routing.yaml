@@ -7,7 +7,10 @@ generation:
   timeout_seconds: 120
   max_retries: 1               # SDK-level retries per model before failover
   max_failover_models: 2       # extra models tried if the selected one errors
-  system_prompt_path: config/prompts/vlm_system_v2.txt   # v1 kept for benchmark parity
+  # v3 (2026-11-16) lets the model name a landmark from distinctive architecture or
+  # context; v2 forbade names unless visible, so identification answers hedged.
+  # Round 1 grades were collected with v2; v1 kept for pilot parity.
+  system_prompt_path: config/prompts/vlm_system_v3.txt
   task_prompt_dir: config/prompts/tasks                  # appended per Jev query type
   structured_output: true                                # JSON answer/evidence/cannot_determine/confidence
 
@@ -45,6 +48,13 @@ default_budget_usd_per_query: 0.05
 actions:
   flag_threshold: 0.5                 # Jev Noul probability that triggers an action
   decline_if_answerable_below: 0.2    # and no tool applies -> decline without a VLM call
+  # Recognition queries are answered from the VLM's own visual knowledge, so a low
+  # P(answerable) or a high P(tools) must not decline them or add the "decline outside
+  # facts" note (an implemented tool, e.g. coordinates, still runs). Added 2026-11-16 after
+  # the MapEvolve v1 benchmark showed Jev gives landmark identification P(tools) >= 0.5 on
+  # 40/50 cases and the note made every model hedge. Not tuned on that benchmark.
+  recognition_types: [landmark_identification]
+  recognition_threshold: 0.5
   # Per classifier source, chosen on dev only by scripts.calibrate_actions (2026-11-13;
   # results/calibration/). Jev's own pair-verification flag was at chance (AUC 0.54), so
   # Jev's verify decision uses P(query type = cross_view_matching) instead. Not yet

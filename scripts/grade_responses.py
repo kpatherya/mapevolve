@@ -1,7 +1,7 @@
 """Grade live responses with an LLM judge, or import human grades.
 
     # LLM judge (text-only; grades against the manifest reference)
-    python -m scripts.grade_responses judge results/live_runs/<run>.jsonl --backend openai --model gpt-5.1
+    python -m scripts.grade_responses judge results/live_runs/<run>.jsonl   # GPT-5.1 via OpenRouter
 
     # Human review round-trip
     python -m scripts.grade_responses export results/live_runs/<run>.jsonl   # -> results/review/<run>.csv
@@ -75,7 +75,9 @@ def judge(args) -> int:
         chat = ChatOpenAI(model=args.model, temperature=0, reasoning_effort="none", timeout=120, max_retries=2)
     else:
         from langchain_openrouter import ChatOpenRouter
-        chat = ChatOpenRouter(model=args.model, temperature=0, timeout=120_000, max_retries=2)  # ms
+        model = args.model if "/" in args.model else f"openai/{args.model}" if args.model.startswith("gpt") else args.model
+        kw = {"reasoning": {"effort": "none"}} if model.startswith("openai/gpt-5") else {}
+        chat = ChatOpenRouter(model=model, temperature=0, timeout=120_000, max_retries=2, **kw)  # ms
     cases = {c.case_id: c for c in load_all()}
     rows = [json.loads(l) for l in Path(args.path).read_text(encoding="utf-8").splitlines()]
     out = GRADED_DIR / f"{Path(args.path).stem}.judge.jsonl"
@@ -228,8 +230,8 @@ def main() -> int:
     sub = parser.add_subparsers(dest="cmd", required=True)
     j = sub.add_parser("judge")
     j.add_argument("path")
-    j.add_argument("--backend", choices=("openai", "openrouter"), default="openai")
-    j.add_argument("--model", required=True, help="Judge model ID, e.g. gpt-5.1")
+    j.add_argument("--backend", choices=("openai", "openrouter"), default="openrouter")
+    j.add_argument("--model", default="gpt-5.1", help="Judge model ID (default gpt-5.1)")
     j.add_argument("--reviewed-only", action="store_true", help="Skip cases whose references are unreviewed")
     j.add_argument("--workers", type=int, default=4, help="Parallel judge calls")
     e = sub.add_parser("export")

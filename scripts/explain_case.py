@@ -27,7 +27,7 @@ import sys
 
 from dotenv import load_dotenv
 
-from jev_router.actions import action_thresholds, decide_action, verify_probability
+from jev_router.actions import action_thresholds, decide_action, recognition_probability, verify_probability
 from jev_router.classifier import build_state
 from jev_router.classify_cache import classify_cases, resolve_image_aware
 from jev_router.dataset import load_all, routing_inputs
@@ -112,6 +112,9 @@ def main() -> int:
     section(4, "Action rule (fixed code in jev_router/actions.py, not Jev)")
     th = action_thresholds(cfg, cls.source)
     pv, pv_name = verify_probability(cls, th)
+    p_recog = recognition_probability(cls, th)
+    print(f"Recognition query if P(query type in {th['recognition_types']}) >= {th['recognition_threshold']}"
+          f"   [{p_recog:.2f}]: then decline and the no-tool 'use_tools' note are skipped.")
     print("Checked in this order; the first rule that fires wins:")
     print(f"  decline  if P(answerable) < {th['decline_if_answerable_below']} and P(tools) < {th['tools_threshold']}"
           f"   [{cls.answerable_from_inputs:.2f}, {cls.needs_external_tools:.2f}]")

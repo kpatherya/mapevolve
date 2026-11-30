@@ -1,0 +1,153 @@
+{
+  "n_cases": 53,
+  "judges": {
+    "Jev (jev-1.14, image-aware)": {
+      "n": 53,
+      "type_acc": 1.0,
+      "difficulty_acc": 0.642,
+      "difficulty_within_one": 0.981,
+      "action_acc": 0.943,
+      "median_latency_s": 0.151,
+      "mean_difficulty_top1_conf": 0.742,
+      "cost_per_call_usd": 0.0001831
+    },
+    "GPT-5.1 as judge": {
+      "n": 53,
+      "type_acc": 0.981,
+      "difficulty_acc": 0.453,
+      "difficulty_within_one": 0.887,
+      "action_acc": 0.925,
+      "median_latency_s": 2.397,
+      "mean_difficulty_top1_conf": 0.672,
+      "cost_per_call_usd": 0.005013
+    }
+  },
+  "agreement": {
+    "query_type": "52/53",
+    "difficulty": "18/53",
+    "action": "50/53"
+  },
+  "gpt_difficulty_confusion": {
+    "easy->easy": 11,
+    "easy->moderate": 1,
+    "hard->easy": 6,
+    "hard->hard": 9,
+    "hard->moderate": 8,
+    "moderate->easy": 13,
+    "moderate->hard": 1,
+    "moderate->moderate": 4
+  },
+  "routing": {
+    "Jev \u00b7 economy": {
+      "n_cases": 53,
+      "mean_score_0_4": 2.8491,
+      "quality": 0.7123,
+      "correct_rate": 0.4906,
+      "unsupported_rate": 0.2642,
+      "avg_cost_usd": 0.0013709,
+      "avg_latency_s": 7.746,
+      "mean_regret": 1.0189,
+      "models_used": "GEMINI|GEMMA|GEMMA3_4B|GEMMA4_31B|GLM_4_6V|NEMOTRON_VL|OPENAI_FRONTIER_VISION",
+      "cost_incl_judge_usd": 0.001554,
+      "latency_incl_judge_s": 7.9
+    },
+    "Jev \u00b7 balanced": {
+      "n_cases": 53,
+      "mean_score_0_4": 2.9434,
+      "quality": 0.7358,
+      "correct_rate": 0.4717,
+      "unsupported_rate": 0.1887,
+      "avg_cost_usd": 0.0001209,
+      "avg_latency_s": 7.027,
+      "mean_regret": 0.9245,
+      "models_used": "GEMMA|GEMMA3_4B|GEMMA4_31B",
+      "cost_incl_judge_usd": 0.000304,
+      "latency_incl_judge_s": 7.18
+    },
+    "Jev \u00b7 accuracy": {
+      "n_cases": 53,
+      "mean_score_0_4": 3.3396,
+      "quality": 0.8349,
+      "correct_rate": 0.6792,
+      "unsupported_rate": 0.2075,
+      "avg_cost_usd": 0.0041932,
+      "avg_latency_s": 6.346,
+      "mean_regret": 0.5283,
+      "models_used": "GEMINI|GEMMA|GEMMA4_31B|GLM_4_6V|NEMOTRON_VL|OPENAI_FRONTIER_VISION",
+      "cost_incl_judge_usd": 0.004376,
+      "latency_incl_judge_s": 6.5
+    },
+    "GPT-5.1 judge \u00b7 economy": {
+      "n_cases": 53,
+      "mean_score_0_4": 2.9623,
+      "quality": 0.7406,
+      "correct_rate": 0.5472,
+      "unsupported_rate": 0.1698,
+      "avg_cost_usd": 0.0001072,
+      "avg_latency_s": 7.27,
+      "mean_regret": 0.9057,
+      "models_used": "GEMMA|GEMMA3_4B",
+      "cost_incl_judge_usd": 0.00512,
+      "latency_incl_judge_s": 9.67
+    },
+    "GPT-5.1 judge \u00b7 balanced": {
+      "n_cases": 53,
+      "mean_score_0_4": 2.9245,
+      "quality": 0.7311,
+      "correct_rate": 0.5094,
+      "unsupported_rate": 0.1321,
+      "avg_cost_usd": 0.0001124,
+      "avg_latency_s": 5.728,
+      "mean_regret": 0.9434,
+      "models_used": "GEMMA|GEMMA3_4B|GEMMA4_31B",
+      "cost_incl_judge_usd": 0.005125,
+      "latency_incl_judge_s": 8.12
+    },
+    "GPT-5.1 judge \u00b7 accuracy": {
+      "n_cases": 53,
+      "mean_score_0_4": 3.5094,
+      "quality": 0.8774,
+      "correct_rate": 0.7547,
+      "unsupported_rate": 0.1132,
+      "avg_cost_usd": 0.0071244,
+      "avg_latency_s": 6.823,
+      "mean_regret": 0.3585,
+      "models_used": "GEMINI|LLAMA|OPENAI_FRONTIER_VISION|QWEN",
+      "cost_incl_judge_usd": 0.012137,
+      "latency_incl_judge_s": 9.22
+    }
+  },
+  "paired": {
+    "economy": {
+      "gpt_judge_better": 10,
+      "worse": 6,
+      "same": 37,
+      "mean_diff": 0.113,
+      "ci95": [
+        -0.132,
+        0.377
+      ]
+    },
+    "balanced": {
+      "gpt_judge_better": 6,
+      "worse": 6,
+      "same": 41,
+      "mean_diff": -0.019,
+      "ci95": [
+        -0.302,
+        0.245
+      ]
+    },
+    "accuracy": {
+      "gpt_judge_better": 8,
+      "worse": 5,
+      "same": 40,
+      "mean_diff": 0.17,
+      "ci95": [
+        -0.075,
+        0.453
+      ]
+    }
+  },
+  "total_gpt_cost_usd": 0.2657
+}

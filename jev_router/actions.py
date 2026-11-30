@@ -82,9 +82,17 @@ def action_thresholds(cfg: dict[str, Any], source: Optional[str] = None) -> dict
     out = {"decline_if_answerable_below": t.get("decline_if_answerable_below", 0.2),
            "tools_threshold": t.get("tools_threshold", flag), "retrieval_threshold": t.get("retrieval_threshold", flag),
            "verify_threshold": t.get("verify_threshold", flag), "verify_signal": t.get("verify_signal", "flag"),
-           "verify_types": list(t.get("verify_types", ["cross_view_matching"]))}
+           "verify_types": list(t.get("verify_types", ["cross_view_matching"])),
+           "recognition_types": list(t.get("recognition_types", ["landmark_identification"])),
+           "recognition_threshold": t.get("recognition_threshold", flag)}
     out.update((t.get("by_source") or {}).get(source or "", {}) or {})
     return out
+
+
+def recognition_probability(c: QueryClassification, th: dict[str, Any]) -> float:
+    """P(the query asks the VLM to recognise something). For these queries the VLM's own
+    visual knowledge is the way to answer, so 'needs outside knowledge' must not block it."""
+    return sum(c.query_type.probabilities.get(t, 0.0) for t in th["recognition_types"])
 
 
 def verify_probability(c: QueryClassification, th: dict[str, Any]) -> tuple[float, str]:
@@ -100,10 +108,20 @@ def decide_action(c: QueryClassification, cfg: dict[str, Any], evidence: Optiona
     decline_below = th["decline_if_answerable_below"]
     n_images = (c.input_features or {}).get("n_images", 0)
     reasons: list[str] = []
+    # Jev scores "name this building" as needing outside knowledge (low P(answerable), high
+    # P(tools)), but recognising it from the image is exactly the VLM's job. Without this,
+    # identification queries were declined or told to "decline any part that needs outside
+    # facts", and the models hedged instead of naming the landmark.
+    p_recog = recognition_probability(c, th)
+    recognition = p_recog >= th["recognition_threshold"]
+    recog_name = f"P(query type in {th['recognition_types']})={p_recog:.2f} >= {th['recognition_threshold']}"
 
     if c.answerable_from_inputs < decline_below and c.needs_external_tools < th["tools_threshold"]:
-        reasons.append(f"P(answerable from inputs)={c.answerable_from_inputs:.2f} < {decline_below} and no tool would help.")
-        return ActionDecision("decline", reasons, prompt_note=None)
+        if not recognition:
+            reasons.append(f"P(answerable from inputs)={c.answerable_from_inputs:.2f} < {decline_below} and no tool would help.")
+            return ActionDecision("decline", reasons, prompt_note=None)
+        reasons.append(f"P(answerable from inputs)={c.answerable_from_inputs:.2f} < {decline_below}, but {recog_name}: "
+                       "recognition is answered from the images, so not declining.")
 
     if c.needs_external_tools >= th["tools_threshold"]:
         reasons.append(f"P(needs external tools)={c.needs_external_tools:.2f} >= {th['tools_threshold']}.")
@@ -112,11 +130,15 @@ def decide_action(c: QueryClassification, cfg: dict[str, Any], evidence: Optiona
             reasons.append("Coordinates were supplied; ran the coordinate calculator.")
             return ActionDecision("use_tools", reasons, tool_result=result,
                                   prompt_note=result + " Use this tool result for any location or distance claim.")
-        reasons.append("No implemented tool applies (records/search/geocoding are future components).")
-        return ActionDecision(
-            "use_tools", reasons, implemented=False,
-            prompt_note=("The required records or tools are not available. Answer only what is directly visible, "
-                         "explicitly decline any part that needs outside facts, and name the record or tool needed."))
+        if recognition:
+            reasons.append(f"No implemented tool applies, but {recog_name}: recognition is answered from the "
+                           "images, so no 'decline outside facts' note is added.")
+        else:
+            reasons.append("No implemented tool applies (records/search/geocoding are future components).")
+            return ActionDecision(
+                "use_tools", reasons, implemented=False,
+                prompt_note=("The required records or tools are not available. Answer only what is directly visible, "
+                             "explicitly decline any part that needs outside facts, and name the record or tool needed."))
 
     if c.needs_image_retrieval >= th["retrieval_threshold"]:
         reasons.append(f"P(needs image retrieval)={c.needs_image_retrieval:.2f} >= {th['retrieval_threshold']}; "
@@ -138,7 +160,8 @@ def decide_action(c: QueryClassification, cfg: dict[str, Any], evidence: Optiona
                      "as physical change, and say which parts cannot be compared.")
         return ActionDecision("verify_then_answer", reasons, pair_check=pair or None, prompt_note=note)
 
-    reasons.append("Answerable directly from the supplied inputs.")
+    reasons.append("Recognition query: the VLM identifies it from the images." if recognition
+                   else "Answerable directly from the supplied inputs.")
     return ActionDecision("answer", reasons)
 
 

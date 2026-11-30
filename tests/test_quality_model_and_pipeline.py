@@ -9,6 +9,7 @@ from jev_router.classifier import JevQueryClassifier
 from jev_router.pipeline import AdaptiveRouter
 from jev_router.policy import RoutingPolicy
 from jev_router.quality_model import QualityModel, TrainingRow, model_attributes
+from jev_router.schemas import LabelDistribution
 from jev_router.vlm import VLMExecutor, parse_structured
 
 from tests.conftest import make_classification
@@ -110,10 +111,11 @@ def test_decline_skips_vlm(toy_registry, routing_config, sample_images, tmp_path
     def low_answerable(*a, **k):
         c = real(*a, **k)
         c.answerable_from_inputs, c.needs_external_tools = 0.05, 0.1
+        c.query_type = LabelDistribution("factual_retrieval", {"factual_retrieval": 1.0}, 0.9)  # not recognition
         return c
 
     monkeypatch.setattr(router.classifier, "classify", low_answerable)
-    trace = router.answer("What is this?", sample_images[:1], "balanced", 1.0)
+    trace = router.answer("Who funded the 1990 renovation?", sample_images[:1], "balanced", 1.0)
     assert trace["action"]["action"] == "decline"
     assert trace["result"]["status"] == "declined" and log == []
 

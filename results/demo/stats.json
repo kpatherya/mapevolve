@@ -1,0 +1,676 @@
+{
+  "machine": "Darwin arm64, Python 3.12.16",
+  "latency_s": {
+    "pair_features_local": {
+      "n": 37,
+      "median": 0.1665,
+      "p90": 0.2896,
+      "mean": 0.1893
+    },
+    "jev_call": {
+      "n": 53,
+      "median": 0.151,
+      "p90": 0.306,
+      "mean": 0.1882
+    },
+    "action_rule_plus_router_local": {
+      "mean": 8.2e-05,
+      "n": 3180
+    },
+    "vlm_call_balanced_pick": {
+      "n": 53,
+      "median": 5.555,
+      "p90": 16.822,
+      "mean": 7.0268
+    },
+    "end_to_end_median_estimate": 5.87
+  },
+  "throughput": {
+    "routing_decisions_per_s_local": 12160,
+    "pair_feature_pairs_per_s_local": 6.0,
+    "end_to_end_queries_per_min_sequential": 10.2,
+    "note": "VLM calls are network-bound; with N parallel requests end-to-end throughput scales up to roughly N times (not measured)."
+  },
+  "jev_input_tokens": {
+    "n": 53,
+    "median": 4879.0,
+    "p90": 5285.0,
+    "mean": 4359.7358
+  },
+  "jev_confidence": {
+    "query_type": {
+      "n": 53,
+      "accuracy": 1.0,
+      "mean_top1_when_right": 0.973,
+      "mean_top1_when_wrong": null,
+      "mean_mass_on_other_classes": 0.027,
+      "calibration": [
+        {
+          "confidence_bin": "0.4\u20130.6",
+          "n": 1,
+          "accuracy": 1.0
+        },
+        {
+          "confidence_bin": "0.6\u20130.8",
+          "n": 1,
+          "accuracy": 1.0
+        },
+        {
+          "confidence_bin": "0.8\u20131.0",
+          "n": 51,
+          "accuracy": 1.0
+        }
+      ]
+    },
+    "difficulty": {
+      "n": 53,
+      "accuracy": 0.642,
+      "mean_top1_when_right": 0.791,
+      "mean_top1_when_wrong": 0.655,
+      "mean_mass_on_other_classes": 0.258,
+      "calibration": [
+        {
+          "confidence_bin": "0.4\u20130.6",
+          "n": 11,
+          "accuracy": 0.55
+        },
+        {
+          "confidence_bin": "0.6\u20130.8",
+          "n": 21,
+          "accuracy": 0.43
+        },
+        {
+          "confidence_bin": "0.8\u20131.0",
+          "n": 21,
+          "accuracy": 0.9
+        }
+      ]
+    }
+  },
+  "models": {
+    "OPENAI_FRONTIER_VISION": {
+      "n_cases": 59,
+      "latency_s": {
+        "n": 59,
+        "median": 4.96,
+        "p90": 6.966,
+        "mean": 5.7535
+      },
+      "output_tokens_per_s": 45.2,
+      "mean_cost_usd": 0.0044695094339622645,
+      "mean_score_by_difficulty": {
+        "easy": 3.64,
+        "moderate": 3.75,
+        "hard": 3.28
+      },
+      "mean_score_by_dataset": {
+        "demo_world": 3.76,
+        "gatech_pilot": 3.0
+      },
+      "mean_score": 3.53
+    },
+    "GEMINI": {
+      "n_cases": 59,
+      "latency_s": {
+        "n": 59,
+        "median": 16.943,
+        "p90": 23.453,
+        "mean": 17.0043
+      },
+      "output_tokens_per_s": 84.8,
+      "mean_cost_usd": 0.021383322033898308,
+      "mean_score_by_difficulty": {
+        "easy": 3.79,
+        "moderate": 3.5,
+        "hard": 2.96
+      },
+      "mean_score_by_dataset": {
+        "demo_world": 3.49,
+        "gatech_pilot": 3.0
+      },
+      "mean_score": 3.34
+    },
+    "QWEN": {
+      "n_cases": 59,
+      "latency_s": {
+        "n": 59,
+        "median": 6.625,
+        "p90": 15.516,
+        "mean": 9.5131
+      },
+      "output_tokens_per_s": 34.5,
+      "mean_cost_usd": 0.0012439171186440676,
+      "mean_score_by_difficulty": {
+        "easy": 3.79,
+        "moderate": 3.55,
+        "hard": 2.76
+      },
+      "mean_score_by_dataset": {
+        "demo_world": 3.44,
+        "gatech_pilot": 2.89
+      },
+      "mean_score": 3.27
+    },
+    "GLM_4_6V": {
+      "n_cases": 53,
+      "latency_s": {
+        "n": 53,
+        "median": 17.718,
+        "p90": 35.495,
+        "mean": 20.2206
+      },
+      "output_tokens_per_s": 29.4,
+      "mean_cost_usd": 0.002210173679245283,
+      "mean_score_by_difficulty": {
+        "easy": 3.33,
+        "moderate": 3.67,
+        "hard": 2.83
+      },
+      "mean_score_by_dataset": {
+        "demo_world": 3.37,
+        "gatech_pilot": 2.75
+      },
+      "mean_score": 3.23
+    },
+    "NEMOTRON_VL": {
+      "n_cases": 53,
+      "latency_s": {
+        "n": 53,
+        "median": 5.045,
+        "p90": 10.345,
+        "mean": 6.1537
+      },
+      "output_tokens_per_s": 197.7,
+      "mean_cost_usd": 0.0012410177358490567,
+      "mean_score_by_difficulty": {
+        "easy": 3.42,
+        "moderate": 3.56,
+        "hard": 2.83
+      },
+      "mean_score_by_dataset": {
+        "demo_world": 3.34,
+        "gatech_pilot": 2.75
+      },
+      "mean_score": 3.21
+    },
+    "GEMMA": {
+      "n_cases": 59,
+      "latency_s": {
+        "n": 59,
+        "median": 6.818,
+        "p90": 17.164,
+        "mean": 8.9423
+      },
+      "output_tokens_per_s": 26.1,
+      "mean_cost_usd": 0.0001231193220338983,
+      "mean_score_by_difficulty": {
+        "easy": 3.57,
+        "moderate": 3.7,
+        "hard": 2.56
+      },
+      "mean_score_by_dataset": {
+        "demo_world": 3.37,
+        "gatech_pilot": 2.78
+      },
+      "mean_score": 3.19
+    },
+    "GEMMA4_31B": {
+      "n_cases": 53,
+      "latency_s": {
+        "n": 53,
+        "median": 4.008,
+        "p90": 9.494,
+        "mean": 5.4716
+      },
+      "output_tokens_per_s": 28.0,
+      "mean_cost_usd": 0.00013792679245283018,
+      "mean_score_by_difficulty": {
+        "easy": 3.58,
+        "moderate": 3.56,
+        "hard": 2.7
+      },
+      "mean_score_by_dataset": {
+        "demo_world": 3.27,
+        "gatech_pilot": 2.92
+      },
+      "mean_score": 3.19
+    },
+    "LLAMA": {
+      "n_cases": 59,
+      "latency_s": {
+        "n": 59,
+        "median": 4.389,
+        "p90": 6.5461,
+        "mean": 4.717
+      },
+      "output_tokens_per_s": 28.5,
+      "mean_cost_usd": 0.001495640254237288,
+      "mean_score_by_difficulty": {
+        "easy": 3.5,
+        "moderate": 3.65,
+        "hard": 2.48
+      },
+      "mean_score_by_dataset": {
+        "demo_world": 3.27,
+        "gatech_pilot": 2.78
+      },
+      "mean_score": 3.12
+    },
+    "QWEN3_VL_8B": {
+      "n_cases": 53,
+      "latency_s": {
+        "n": 53,
+        "median": 3.29,
+        "p90": 4.476,
+        "mean": 3.4459
+      },
+      "output_tokens_per_s": 51.3,
+      "mean_cost_usd": 0.001222136037735849,
+      "mean_score_by_difficulty": {
+        "easy": 3.25,
+        "moderate": 3.67,
+        "hard": 2.39
+      },
+      "mean_score_by_dataset": {
+        "demo_world": 3.15,
+        "gatech_pilot": 2.58
+      },
+      "mean_score": 3.02
+    },
+    "QWEN25_VL_72B": {
+      "n_cases": 53,
+      "latency_s": {
+        "n": 53,
+        "median": 4.534,
+        "p90": 6.466,
+        "mean": 4.8575
+      },
+      "output_tokens_per_s": 29.6,
+      "mean_cost_usd": 0.004638271698113207,
+      "mean_score_by_difficulty": {
+        "easy": 3.33,
+        "moderate": 3.11,
+        "hard": 2.3
+      },
+      "mean_score_by_dataset": {
+        "demo_world": 2.8,
+        "gatech_pilot": 2.83
+      },
+      "mean_score": 2.81
+    },
+    "QWEN3_VL_30B": {
+      "n_cases": 53,
+      "latency_s": {
+        "n": 53,
+        "median": 8.225,
+        "p90": 14.3,
+        "mean": 8.5441
+      },
+      "output_tokens_per_s": 21.7,
+      "mean_cost_usd": 0.0008793126415094339,
+      "mean_score_by_difficulty": {
+        "easy": 3.08,
+        "moderate": 3.11,
+        "hard": 2.26
+      },
+      "mean_score_by_dataset": {
+        "demo_world": 2.76,
+        "gatech_pilot": 2.67
+      },
+      "mean_score": 2.74
+    },
+    "MINISTRAL_3B": {
+      "n_cases": 53,
+      "latency_s": {
+        "n": 53,
+        "median": 3.192,
+        "p90": 5.284,
+        "mean": 3.5798
+      },
+      "output_tokens_per_s": 73.0,
+      "mean_cost_usd": 0.00040032969811320754,
+      "mean_score_by_difficulty": {
+        "easy": 3.17,
+        "moderate": 2.72,
+        "hard": 2.3
+      },
+      "mean_score_by_dataset": {
+        "demo_world": 2.8,
+        "gatech_pilot": 2.08
+      },
+      "mean_score": 2.64
+    },
+    "GEMMA3_4B": {
+      "n_cases": 53,
+      "latency_s": {
+        "n": 53,
+        "median": 3.244,
+        "p90": 4.979,
+        "mean": 3.8494
+      },
+      "output_tokens_per_s": 62.0,
+      "mean_cost_usd": 5.297056603773585e-05,
+      "mean_score_by_difficulty": {
+        "easy": 3.42,
+        "moderate": 2.67,
+        "hard": 1.91
+      },
+      "mean_score_by_dataset": {
+        "demo_world": 2.66,
+        "gatech_pilot": 2.0
+      },
+      "mean_score": 2.51
+    },
+    "MISTRAL": {
+      "n_cases": 59,
+      "latency_s": {
+        "n": 59,
+        "median": 4.259,
+        "p90": 6.977,
+        "mean": 4.7942
+      },
+      "output_tokens_per_s": 31.3,
+      "mean_cost_usd": 0.0003904751059322034,
+      "mean_score_by_difficulty": {
+        "easy": 3.07,
+        "moderate": 2.15,
+        "hard": 1.76
+      },
+      "mean_score_by_dataset": {
+        "demo_world": 2.1,
+        "gatech_pilot": 2.44
+      },
+      "mean_score": 2.2
+    }
+  },
+  "frontier": {
+    "summary": [
+      {
+        "strategy": "Jev \u00b7 economy",
+        "key": "jev_adaptive_economy",
+        "n": 53,
+        "mean_score": 2.849,
+        "full_marks_rate": 0.491,
+        "total_cost_usd": 0.07266,
+        "mean_cost_usd": 0.0013709484905660378,
+        "mean_latency_s": 7.75,
+        "score_vs_frontier": 0.795,
+        "cost_vs_frontier": 0.3067
+      },
+      {
+        "strategy": "Jev \u00b7 balanced",
+        "key": "jev_adaptive_balanced",
+        "n": 53,
+        "mean_score": 2.943,
+        "full_marks_rate": 0.472,
+        "total_cost_usd": 0.00641,
+        "mean_cost_usd": 0.00012090075471698114,
+        "mean_latency_s": 7.03,
+        "score_vs_frontier": 0.821,
+        "cost_vs_frontier": 0.0271
+      },
+      {
+        "strategy": "Jev \u00b7 accuracy",
+        "key": "jev_adaptive_accuracy",
+        "n": 53,
+        "mean_score": 3.34,
+        "full_marks_rate": 0.679,
+        "total_cost_usd": 0.22224,
+        "mean_cost_usd": 0.004193206132075472,
+        "mean_latency_s": 6.35,
+        "score_vs_frontier": 0.932,
+        "cost_vs_frontier": 0.9382
+      },
+      {
+        "strategy": "Always GPT-5.1 (frontier)",
+        "key": "always_strongest",
+        "n": 53,
+        "mean_score": 3.585,
+        "full_marks_rate": 0.755,
+        "total_cost_usd": 0.23688,
+        "mean_cost_usd": 0.0044695094339622645,
+        "mean_latency_s": 5.01,
+        "score_vs_frontier": 1.0,
+        "cost_vs_frontier": 1.0
+      },
+      {
+        "strategy": "Always cheapest (Gemma 3 4B)",
+        "key": "always_cheapest",
+        "n": 53,
+        "mean_score": 2.509,
+        "full_marks_rate": 0.358,
+        "total_cost_usd": 0.00281,
+        "mean_cost_usd": 5.297056603773585e-05,
+        "mean_latency_s": 3.85,
+        "score_vs_frontier": 0.7,
+        "cost_vs_frontier": 0.0119
+      },
+      {
+        "strategy": "Fixed model per task",
+        "key": "fixed_task",
+        "n": 53,
+        "mean_score": 3.434,
+        "full_marks_rate": 0.679,
+        "total_cost_usd": 0.31418,
+        "mean_cost_usd": 0.005927844811320754,
+        "mean_latency_s": 7.38,
+        "score_vs_frontier": 0.958,
+        "cost_vs_frontier": 1.3263
+      },
+      {
+        "strategy": "Oracle (hindsight best)",
+        "key": "oracle",
+        "n": 53,
+        "mean_score": 3.868,
+        "full_marks_rate": 0.906,
+        "total_cost_usd": 0.08472,
+        "mean_cost_usd": 0.001598408679245283,
+        "mean_latency_s": 7.01,
+        "score_vs_frontier": 1.079,
+        "cost_vs_frontier": 0.3576
+      }
+    ],
+    "head_to_head": {
+      "Jev \u00b7 economy": {
+        "overall": {
+          "tie": 29,
+          "loss": 21,
+          "win": 3
+        },
+        "by_group": {
+          "difficulty: easy": {
+            "tie": 9,
+            "win": 1,
+            "loss": 2
+          },
+          "difficulty: hard": {
+            "tie": 10,
+            "loss": 13
+          },
+          "difficulty: moderate": {
+            "tie": 10,
+            "loss": 6,
+            "win": 2
+          },
+          "type: cross_view_matching": {
+            "loss": 7,
+            "tie": 5,
+            "win": 2
+          },
+          "type: factual_retrieval": {
+            "tie": 3,
+            "loss": 3
+          },
+          "type: landmark_identification": {
+            "loss": 2,
+            "tie": 7
+          },
+          "type: spatial_reasoning": {
+            "loss": 3,
+            "tie": 3
+          },
+          "type: temporal_comparison": {
+            "tie": 11,
+            "loss": 6,
+            "win": 1
+          }
+        }
+      },
+      "Jev \u00b7 balanced": {
+        "overall": {
+          "tie": 29,
+          "win": 4,
+          "loss": 20
+        },
+        "by_group": {
+          "difficulty: easy": {
+            "tie": 7,
+            "win": 2,
+            "loss": 3
+          },
+          "difficulty: hard": {
+            "win": 1,
+            "loss": 12,
+            "tie": 10
+          },
+          "difficulty: moderate": {
+            "tie": 12,
+            "win": 1,
+            "loss": 5
+          },
+          "type: cross_view_matching": {
+            "loss": 5,
+            "tie": 7,
+            "win": 2
+          },
+          "type: factual_retrieval": {
+            "tie": 4,
+            "loss": 2
+          },
+          "type: landmark_identification": {
+            "loss": 4,
+            "tie": 5
+          },
+          "type: spatial_reasoning": {
+            "tie": 4,
+            "loss": 2
+          },
+          "type: temporal_comparison": {
+            "tie": 9,
+            "win": 2,
+            "loss": 7
+          }
+        }
+      },
+      "Jev \u00b7 accuracy": {
+        "overall": {
+          "loss": 7,
+          "tie": 45,
+          "win": 1
+        },
+        "by_group": {
+          "difficulty: easy": {
+            "loss": 1,
+            "tie": 10,
+            "win": 1
+          },
+          "difficulty: hard": {
+            "tie": 19,
+            "loss": 4
+          },
+          "difficulty: moderate": {
+            "tie": 16,
+            "loss": 2
+          },
+          "type: cross_view_matching": {
+            "tie": 10,
+            "loss": 3,
+            "win": 1
+          },
+          "type: factual_retrieval": {
+            "tie": 6
+          },
+          "type: landmark_identification": {
+            "tie": 9
+          },
+          "type: spatial_reasoning": {
+            "tie": 6
+          },
+          "type: temporal_comparison": {
+            "loss": 4,
+            "tie": 14
+          }
+        }
+      }
+    },
+    "meta": {
+      "generated_at": "2026-11-14T04:33:18+00:00",
+      "classifier": "jev",
+      "image_aware": true,
+      "leave_one_case_out": true,
+      "pool": "historical pool (14 models)",
+      "budget_usd": 0.05,
+      "n_cases": 53,
+      "cases": [
+        "GT-E1",
+        "GT-E2",
+        "GT-H1",
+        "GT-H2",
+        "GT-M1",
+        "GT-M2",
+        "GT-clough_true_match",
+        "GT-hard-klaus-record-fact",
+        "GT-hardest-two-buildings-near-klaus",
+        "GT-moderate-tech-tower-different-view",
+        "GT-simple-brittain-same-view",
+        "GT-tech_tower_vs_kessler_campanile_false_match",
+        "W-C-co-day-night",
+        "W-C-fk-interior",
+        "W-C-hs-day-night",
+        "W-C-hs-sam",
+        "W-C-nd-2014",
+        "W-C-pa-interior",
+        "W-C-sf-interior",
+        "W-C-so-day-night",
+        "W-C-taj-bibi",
+        "W-C-wm-two-views",
+        "W-F-fi-year",
+        "W-F-nd-why",
+        "W-F-pa-inscription",
+        "W-F-rt-inscription",
+        "W-F-sf-architect",
+        "W-L-bkm",
+        "W-L-cb",
+        "W-L-co",
+        "W-L-fi",
+        "W-L-fk-ruin",
+        "W-L-nd-sculpture",
+        "W-L-pa-oculus",
+        "W-L-so",
+        "W-L-sp",
+        "W-S-distance",
+        "W-S-distance-coords",
+        "W-S-left-right",
+        "W-S-north-coords",
+        "W-S-north-nocoords",
+        "W-T-bt-1989",
+        "W-T-bt-same-day",
+        "W-T-co-night",
+        "W-T-et-construction",
+        "W-T-fk-lighting",
+        "W-T-fk-rebuilt",
+        "W-T-nd-1890",
+        "W-T-nd-hoarding",
+        "W-T-nd-spire",
+        "W-T-rt-1985",
+        "W-T-sf-1905",
+        "W-T-wm-scaffold"
+      ],
+      "cascade_risk_threshold": 0.4,
+      "score_sources": [
+        "llm_judge",
+        "llm_judge:gpt-5.1"
+      ]
+    }
+  }
+}

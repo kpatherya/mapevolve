@@ -42,6 +42,33 @@ def test_decline_when_unanswerable_and_no_tool(classification_factory, routing_c
     assert decide_action(c, routing_config).action == "decline"
 
 
+def test_recognition_is_not_declined(classification_factory, routing_config):
+    c = with_flags(classification_factory(task="landmark_identification"), answerable_from_inputs=0.1,
+                   needs_external_tools=0.3)
+    d = decide_action(c, routing_config)
+    assert d.action == "answer" and d.prompt_note is None and "not declining" in d.reasons[0]
+
+
+def test_recognition_skips_unimplemented_tool_note(classification_factory, routing_config):
+    c = with_flags(classification_factory(task="landmark_identification"), answerable_from_inputs=0.1,
+                   needs_external_tools=0.8)
+    d = decide_action(c, routing_config)
+    assert d.action == "answer" and d.prompt_note is None
+
+
+def test_recognition_still_runs_a_real_tool(classification_factory, routing_config):
+    c = with_flags(classification_factory(task="landmark_identification"), needs_external_tools=0.8)
+    d = decide_action(c, routing_config, "A: 48.85 N, 2.29 E. B: 41.89 N, 12.49 E.")
+    assert d.action == "use_tools" and d.implemented
+
+
+def test_recognition_exemption_can_be_turned_off(classification_factory, routing_config):
+    cfg = {**routing_config, "actions": {**routing_config["actions"], "recognition_types": []}}
+    c = with_flags(classification_factory(task="landmark_identification"), answerable_from_inputs=0.1,
+                   needs_external_tools=0.8)
+    assert decide_action(c, cfg).action == "use_tools"
+
+
 def test_verify_note_reflects_alignment(classification_factory, routing_config):
     c = with_flags(classification_factory(task="cross_view_matching"), needs_pair_verification=0.9)
     c.input_features = {"n_images": 2, "pair": {"viewpoint_alignment": "unaligned", "keypoints": {"inliers": 3}}}

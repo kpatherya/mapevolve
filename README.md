@@ -81,8 +81,8 @@ pip install -r requirements.txt
 cp .env.example .env
 ```
 
-Fill in `TYPESAFE_API_KEY`, `OPENROUTER_API_KEY` and `OPENAI_API_KEY` in
-`.env`; it is git-ignored, and every key is read from the environment. Each
+Fill in `TYPESAFE_API_KEY` and `OPENROUTER_API_KEY` in `.env` (`OPENAI_API_KEY` is
+only needed for `--backend openai`; GPT-5.1 and the judge run through OpenRouter); it is git-ignored, and every key is read from the environment. Each
 missing key degrades one stage gracefully:
 
 * No TypeSafe key: classification and answer checks use the labelled heuristic.
@@ -317,6 +317,24 @@ Jev is now the default (`jev.image_aware: true`); TypeSafe needs the opt-in
 header `TypeSafe-Danger-Zone-Images: true`, which the client sends. Decline
 thresholds are uncalibrated: the only two decline cases are in test, and both are missed.
 
+**Recognition exemption (2026-11-16).** The teammate's MapEvolve v1 benchmark
+(branch `benchmarking-factual-landmarking`, 100 Georgia Tech cases, router frozen)
+showed that Jev scores "which building is this?" as needing outside knowledge:
+P(tools) ≥ 0.5 on 40 of 50 landmark cases. The `use_tools` rule then added the note
+"decline any part that needs outside facts", and every model hedged instead of naming
+the building (GPT-5.1 averaged 2.23 with the note and 3.5 without it, on different
+cases). Recognition queries (`actions.recognition_types`, P ≥ 0.5) are now never
+declined and never get that note; a real tool (coordinates) still runs. System
+prompt v3 also allows inferring a landmark name from distinctive architecture or
+context (v2 forbade names unless visible; round 1 was collected with v2).
+
+Action accuracy with cached Jev answers, before → after: dev 0.90 → 1.00
+(three landmark cases fixed), test 0.86 → 0.86 (one landmark case that should
+decline moves from one wrong action to another). On MapEvolve v1 (diagnostic only,
+not used to choose the rule; its answers were not re-run): 61 → 94 of 100;
+4 landmark cases now fall to `retrieve_then_answer`. The effect on answer quality
+needs a new run on cases the router has not seen.
+
 ### Current results (heuristic fallback, before live keys)
 
 Everything below uses the **heuristic fallback**, not Jev, because no
@@ -424,7 +442,7 @@ Qwen3-VL 30B called a framing difference a physical change.
 | Path | Purpose |
 | --- | --- |
 | `config/models.yaml`, `config/routing.yaml` | Static model config; policy, actions, cascade and predictor settings |
-| `config/prompts/` | `vlm_system_v2.txt` (JSON output), `tasks/<query_type>.txt`, `judge_v2.txt`; `vlm_system_v1.txt` kept for benchmark parity |
+| `config/prompts/` | `vlm_system_v3.txt` (JSON output; v3 allows naming landmarks, v2 used for round 1), `tasks/<query_type>.txt`, `judge_v2.txt`; `vlm_system_v1.txt` kept for benchmark parity |
 | `jev_router/classifier.py` | Jev questions, heuristic fallback, leakage guard |
 | `jev_router/pair_features.py` | SIFT alignment, similarity, brightness and archival features |
 | `jev_router/actions.py` | Action choice and coordinate calculator |
