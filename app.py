@@ -9,6 +9,7 @@ import json
 import os
 from datetime import datetime, timezone
 
+import cv2
 import pandas as pd
 import streamlit as st
 from dotenv import load_dotenv
@@ -20,6 +21,7 @@ from jev_router.dataset import ROOT, load_all  # noqa: E402
 from jev_router.offline import deep_merge  # noqa: E402
 from jev_router.pipeline import AdaptiveRouter  # noqa: E402
 from jev_router.registry import load_routing_config  # noqa: E402
+from jev_router.retrieval import MIN_INLIERS, MIN_INLIER_RATIO, build_index, image_hash, retrieve  # noqa: E402
 from jev_router.schemas import MODES  # noqa: E402
 
 FEEDBACK = ROOT / "runs" / "feedback" / "feedback.jsonl"
@@ -39,6 +41,11 @@ def get_router(use_learned: bool, prune: bool) -> AdaptiveRouter:
 @st.cache_data
 def demo_cases() -> list[dict]:
     return [c.__dict__ for c in load_all()]
+
+
+@st.cache_resource
+def retrieval_index():
+    return build_index(ROOT / "data")
 
 
 keys_present = {k: bool(os.environ.get(k)) for k in ("TYPESAFE_API_KEY", "OPENROUTER_API_KEY", "OPENAI_API_KEY")}
@@ -105,6 +112,40 @@ else:
     images = [f.getvalue() for f in (file_a, file_b) if f]
     question = st.text_area("Visual question", value="What changed between these two images?")
     evidence = st.text_input("Supplied evidence (optional, e.g. coordinates)", value="")
+
+if len(images) == 1:
+    st.subheader("Experimental local image retrieval")
+    st.caption(
+        f"Search all campus landmarks with SIFT/RANSAC; at least {MIN_INLIERS} inliers and "
+        f"{MIN_INLIER_RATIO:.0%} inlier ratio are required. Results are unverified suggestions."
+    )
+    if st.button("Find similar images"):
+        try:
+            with st.spinner("Indexing and matching local images…"):
+                matches = retrieve(images[0], retrieval_index(), top_k=5)
+            st.session_state["retrieval"] = {"query_hash": image_hash(images[0]), "matches": matches}
+        except (OSError, ValueError, RuntimeError, cv2.error) as exc:
+            st.session_state.pop("retrieval", None)
+            st.error(f"Retrieval failed: {exc}")
+    retrieved = st.session_state.get("retrieval")
+    if retrieved and retrieved["query_hash"] == image_hash(images[0]):
+        matches = retrieved["matches"]
+        if matches:
+            cols = st.columns(len(matches))
+            for col, match in zip(cols, matches):
+                col.image(str(match.image.path), caption=(
+                    f"{match.image.landmark} · {match.inliers} inliers · {match.alignment}"
+                ), width="stretch")
+            add_retrieved = st.checkbox(
+                "Add the first retrieved image to the query (experimental)", value=False,
+                help="This changes the router input and may add misleading context; it is not evaluated here.",
+            )
+            if add_retrieved:
+                images = [images[0], matches[0].image.path]
+                question += ("\n\nThe second image is an automatically retrieved candidate for context; "
+                             "it may depict a different location. Do not assume it is a match.")
+        else:
+            st.info("No candidates passed the conservative geometric threshold.")
 
 if st.button("Submit", type="primary", disabled=not (images and question.strip())):
     with st.spinner("Classifying, routing and answering…"):

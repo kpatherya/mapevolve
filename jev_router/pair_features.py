@@ -54,6 +54,13 @@ def _keypoint_alignment(a: np.ndarray, b: np.ndarray) -> dict[str, Any]:
     sift = cv2.SIFT_create(nfeatures=3000)
     ka, da = sift.detectAndCompute(a, None)
     kb, db = sift.detectAndCompute(b, None)
+    return keypoint_alignment_from_descriptors(ka, da, kb, db)
+
+
+def keypoint_alignment_from_descriptors(
+    ka: Sequence[Any], da: Optional[np.ndarray], kb: Sequence[Any], db: Optional[np.ndarray]
+) -> dict[str, Any]:
+    """Compare precomputed SIFT features using the pair-feature matching rules."""
     if da is None or db is None or len(ka) < 8 or len(kb) < 8:
         return {"keypoints": [len(ka or []), len(kb or [])], "good_matches": 0, "inliers": 0, "inlier_ratio": 0.0}
     pairs = cv2.BFMatcher(cv2.NORM_L2).knnMatch(da, db, k=2)
