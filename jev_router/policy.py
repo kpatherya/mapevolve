@@ -286,8 +286,6 @@ class RoutingPolicy:
         flags = c.flags()
         if flags["needs_image_retrieval"]:
             out.append("Query likely needs image retrieval, which is not implemented in this prototype.")
-        if flags["needs_pair_verification"]:
-            out.append("Query likely needs pair verification, which is not implemented; the VLM is told to be cautious.")
         if flags["needs_external_tools"]:
             out.append("Query likely needs external records or tools; answers are limited to the supplied images.")
         return out

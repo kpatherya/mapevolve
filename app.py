@@ -177,7 +177,7 @@ with tab_live:
     trace = st.session_state.get("trace")
     if trace:
         inp = st.session_state.get("trace_input", {})
-        render_trace(trace, inp, router.config)
+        render_trace(trace, inp, router.config, executor=router.executor if execute else None)
         with st.expander("Feedback"):
             fb_note = st.text_input("Note", key=f"note-{trace['trace_id']}")
             f1, f2, _ = st.columns([1, 1, 6])

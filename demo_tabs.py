@@ -364,7 +364,61 @@ def _money(x):
     return f"${x:.5f}" if x is not None else "–"
 
 
-def render_trace(trace: dict, inp: dict, cfg: dict) -> None:
+def _answer_block(r: dict, title: str) -> None:
+    st.markdown(f"**{title}**")
+    st.write(r.get("answer") or f"Error: {r.get('error') or r.get('status')}")
+    s = r.get("structured") or {}
+    if s.get("evidence"):
+        st.caption("Evidence: " + "; ".join(map(str, s["evidence"])))
+
+
+def _gpt51_comparison(trace: dict, inp: dict, executor) -> None:
+    """Same query, same prompt (system prompt, question, images, evidence, action note), answered by GPT-5.1."""
+    from jev_router.walkthrough import FRONTIER_KEY
+
+    ours = trace["result"] or {}
+    state_key = f"gpt51-{trace['trace_id']}"
+    gpt = st.session_state.get(state_key)
+    if gpt is None:  # reuse GPT-5.1 if it already answered this query (router pick or comparison run)
+        done = [ours] + [row["result"] for row in trace.get("comparison") or [] if row.get("result")]
+        gpt = next((r for r in done if r.get("key") == FRONTIER_KEY and r.get("status") == "ok"), None)
+    if gpt is None:
+        if executor is None:
+            st.caption("Turn on **Call the VLM** to compare with GPT-5.1.")
+            return
+        if not st.button("Compare with GPT-5.1 on this query", key=f"btn-{state_key}"):
+            return
+        with st.spinner("Asking GPT-5.1 the same query…"):
+            gpt = executor.run(FRONTIER_KEY, trace["question"], inp.get("images") or [],
+                               task=trace["classification"]["query_type"]["label"],
+                               evidence=trace.get("supplied_evidence"),
+                               note=trace["action"].get("prompt_note")).to_dict()
+        st.session_state[state_key] = gpt
+        st.rerun()
+    st.markdown("##### Our routed model vs GPT-5.1")
+    st.dataframe(pd.DataFrame([
+        {"": "model", "Jev router": ours.get("key"), "GPT-5.1": gpt.get("key")},
+        {"": "latency", "Jev router": f"{(ours.get('latency_seconds') or 0):.1f} s",
+         "GPT-5.1": f"{(gpt.get('latency_seconds') or 0):.1f} s"},
+        {"": "tokens in / out", "Jev router": f"{ours.get('input_tokens') or 0} / {ours.get('output_tokens') or 0}",
+         "GPT-5.1": f"{gpt.get('input_tokens') or 0} / {gpt.get('output_tokens') or 0}"},
+        {"": "cost", "Jev router": _money(ours.get("cost_usd")), "GPT-5.1": _money(gpt.get("cost_usd"))},
+    ]), hide_index=True, width="stretch")
+    left, right = st.columns(2)
+    with left:
+        _answer_block(ours, f"Jev router · {ours.get('key', '–')}")
+    with right:
+        _answer_block(gpt, "GPT-5.1 · same prompt")
+    if ours.get("key") == FRONTIER_KEY:
+        st.caption("The router already picked GPT-5.1 for this query.")
+    elif gpt.get("status") == "ok" and ours.get("cost_usd") and gpt.get("cost_usd"):
+        ratio = gpt["cost_usd"] / ours["cost_usd"]
+        st.caption(f"GPT-5.1 costs {ratio:,.0f}× as much on this query and takes "
+                   f"{gpt['latency_seconds']:.1f} s vs {ours['latency_seconds']:.1f} s. "
+                   "Both received the identical system prompt, question, images and action note.")
+
+
+def render_trace(trace: dict, inp: dict, cfg: dict, executor=None) -> None:
     """Every step of one live query: input, features, Jev, action rule, router, answer."""
     from jev_router.schemas import QueryClassification
     from jev_router.walkthrough import action_rule_table
@@ -472,6 +526,8 @@ def render_trace(trace: dict, inp: dict, cfg: dict) -> None:
             s = result.get("structured") or {}
             if s.get("evidence"):
                 st.caption("Evidence: " + "; ".join(map(str, s["evidence"])))
+            if result.get("status") == "ok":
+                _gpt51_comparison(trace, inp, executor)
         if trace.get("comparison"):
             st.dataframe(pd.DataFrame([{
                 "strategy": STRATEGY_NAMES.get(row["strategy"], row["strategy"]), "model": row["key"],
