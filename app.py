@@ -59,17 +59,19 @@ with st.sidebar:
     mode = st.radio("Preference", MODES, index=1, format_func=str.capitalize)
     budget = st.number_input("Budget per query (USD)", min_value=0.0001, max_value=1.0, value=0.05,
                              step=0.005, format="%.4f")
-    image_aware = st.checkbox("Send images to Jev (experimental)",
+    image_aware = st.checkbox("Send images to Jev", help="Image-aware Jev (jev-1.14), as used in our results.",
                               value=bool(load_routing_config().get("jev", {}).get("image_aware", False)))
-    cascade = st.checkbox("Check answer and escalate once if risky", value=False,
-                          help="Off by default: with the heuristic checker it hurt on the pilot.")
-    use_learned = st.checkbox("Force learned quality predictor", value=False,
-                              help="Normally used only once it has >= 30 graded cases.")
-    prune = st.checkbox("Skip Pareto-dominated models", value=False,
-                        help="Uses results/pareto/frontier.json; only cells with >= 5 graded cases are used.")
     compare = st.checkbox("Compare cheapest / strongest (best) / adaptive", value=False,
                           help="Strongest = best = most accurate: highest expected quality.")
     execute = st.checkbox("Call the VLM", value=keys_present["OPENROUTER_API_KEY"] or keys_present["OPENAI_API_KEY"])
+    with st.expander("Advanced (experimental)"):
+        st.caption("Off by default; none of the reported results use these.")
+        cascade = st.checkbox("Check answer and escalate once if risky", value=False,
+                              help="Off by default: with the heuristic checker it hurt on the pilot.")
+        use_learned = st.checkbox("Force learned quality predictor", value=False,
+                                  help="Normally used only once it has >= 30 graded cases.")
+        prune = st.checkbox("Skip Pareto-dominated models", value=False,
+                            help="Uses results/pareto/frontier.json; only cells with >= 5 graded cases are used.")
     st.divider()
     st.subheader("API keys")
     for name, ok in keys_present.items():
