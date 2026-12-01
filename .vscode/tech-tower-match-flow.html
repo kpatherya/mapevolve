@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tech Tower · image retrieval flow</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #172b37;
+      --muted: #526670;
+      --line: #d7e1df;
+      --paper: #ffffff;
+      --teal: #006f67;
+      --gold: #a56a13;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #edf2f0;
+      color: var(--ink);
+      font: 16px/1.5 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    main { max-width: 1160px; margin: auto; padding: 48px 24px 64px; }
+    .eyebrow { color: var(--teal); font-size: .75rem; font-weight: 800; letter-spacing: .13em; text-transform: uppercase; }
+    h1 { margin: 8px 0 10px; font-size: clamp(2.2rem, 5vw, 3.8rem); line-height: 1.05; letter-spacing: -.045em; }
+    h2 { font-size: 1.5rem; letter-spacing: -.025em; margin: 0 0 8px; }
+    p { margin: 0; }
+    .intro { max-width: 760px; color: var(--muted); font-size: 1.05rem; }
+    .section { margin-top: 40px; }
+    .flow {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 20px;
+      margin-top: 20px;
+    }
+    .step {
+      position: relative;
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 18px;
+      min-height: 145px;
+    }
+    .step:not(:last-child)::after {
+      content: "→";
+      position: absolute;
+      top: 50%;
+      right: -17px;
+      color: var(--teal);
+      font-size: 22px;
+      font-weight: 700;
+      transform: translateY(-50%);
+      z-index: 1;
+    }
+    .step-number { color: var(--teal); font-weight: 800; font-size: .75rem; letter-spacing: .08em; }
+    .step h3 { margin: 6px 0; font-size: 1rem; line-height: 1.25; }
+    .step p { color: var(--muted); font-size: .88rem; }
+    .summary { display: flex; flex-wrap: wrap; gap: 10px; margin: 18px 0 0; }
+    .pill { border: 1px solid #c8dcd5; background: #e4f2ec; border-radius: 999px; padding: 6px 12px; color: #155649; font-size: .84rem; font-weight: 700; }
+    .hint { margin-top: 8px; color: var(--muted); }
+    .match {
+      margin-top: 24px;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      overflow: hidden;
+      background: var(--paper);
+      box-shadow: 0 8px 24px #172b370a;
+    }
+    .match-head { padding: 18px 22px; display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+    .match-head h3 { font-size: 1.15rem; margin: 0; }
+    .tag { font-size: .74rem; font-weight: 800; letter-spacing: .05em; text-transform: uppercase; color: var(--teal); }
+    .pair-labels { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; padding: 12px 22px; background: #e8f2ef; }
+    .pair-labels p { min-width: 0; overflow-wrap: anywhere; font-size: .84rem; }
+    .pair-labels strong { display: block; color: var(--teal); font-size: .7rem; letter-spacing: .08em; text-transform: uppercase; }
+    .match-image { display: block; width: 100%; height: auto; background: #111; }
+    .match-foot { padding: 16px 22px 18px; display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+    .metrics { display: flex; gap: 18px; flex-wrap: wrap; }
+    .metric { font-size: .83rem; color: var(--muted); }
+    .metric strong { display: block; color: var(--ink); font-size: 1.1rem; }
+    .note { color: var(--muted); font-size: .85rem; max-width: 450px; }
+    .warning { background: #fff6e3; border-top: 1px solid #f1d8a2; padding: 16px 22px; color: #69470e; font-size: .91rem; }
+    .warning strong { color: #6a4100; }
+    .bottom { background: #172b37; color: #f4f8f6; padding: 22px; border-radius: 14px; }
+    .bottom p { color: #c1d0cc; margin-top: 8px; }
+    a { color: var(--teal); }
+    .bottom a { color: #8ee0c3; }
+    @media (max-width: 760px) {
+      main { padding: 32px 16px 48px; }
+      .flow { grid-template-columns: 1fr 1fr; gap: 14px; }
+      .step { min-height: 0; }
+      .step:nth-child(2)::after { content: "↓"; top: auto; right: 12px; bottom: -27px; }
+      .step:nth-child(3)::after { right: -15px; }
+      .pair-labels { gap: 10px; padding: 12px; }
+    }
+    @media (max-width: 460px) {
+      .flow { grid-template-columns: 1fr; }
+      .step:not(:last-child)::after, .step:nth-child(2)::after, .step:nth-child(3)::after {
+        content: "↓"; top: auto; right: 16px; bottom: -26px; transform: none;
+      }
+    }
+    @media print {
+      body { background: white; }
+      main { padding: 0; }
+      .match { break-inside: avoid; box-shadow: none; }
+    }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="eyebrow">MapEvolve · preliminary retrieval experiment</div>
+    <h1>From query to<br>candidate image.</h1>
+    <p class="intro">A visual trace of the three Tech Tower query results that passed the local matching threshold. The green lines illustrate sampled geometric inliers, not proof of landmark identity.</p>
+    <div class="summary">
+      <span class="pill">18 query images</span>
+      <span class="pill">66 indexed images · 9 landmarks</span>
+      <span class="pill">3 returned · 15 abstained</span>
+    </div>
+  </header>
+
+  <section class="section" aria-labelledby="flow-heading">
+    <div class="eyebrow">01 / Data flow</div>
+    <h2 id="flow-heading">Search broadly. Return selectively.</h2>
+    <div class="flow">
+      <div class="step"><span class="step-number">01 · INPUT</span><h3>Tech Tower query</h3><p>One photo enters as the query. The same file and byte-identical copies are held out.</p></div>
+      <div class="step"><span class="step-number">02 · SEARCH</span><h3>All campus images</h3><p>Query SIFT features are matched against the complete index, including other landmarks.</p></div>
+      <div class="step"><span class="step-number">03 · FILTER</span><h3>Geometric evidence</h3><p>Ratio-test matches go through RANSAC. Require ≥40 inliers and an inlier ratio ≥0.70.</p></div>
+      <div class="step"><span class="step-number">04 · RESULT</span><h3>Candidate or abstain</h3><p>Passing images are ranked by inliers; weak candidates are omitted. The user may opt in to adding the first candidate to the VLM query.</p></div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="pairs-heading">
+    <div class="eyebrow">02 / Three directed retrievals</div>
+    <h2 id="pairs-heading">Query → returned candidate</h2>
+    <p class="hint">Left is the query; right is the returned database image. Each illustration draws 24 sampled inliers, recomputed using the same SIFT/RANSAC settings. Counts below are from the recorded evaluation.</p>
+
+    <article class="match">
+      <div class="match-head"><h3>01 · First viewpoint</h3><span class="tag">Recorded candidate · same folder</span></div>
+      <div class="pair-labels">
+        <p><strong>Query →</strong>13C10000-P14-013.jpg</p>
+        <p><strong>→ Retrieved</strong>13C10000-P14-016.jpg</p>
+      </div>
+      <img class="match-image" src="tech-tower-match-assets/match-1.jpg" alt="Query and retrieved panoramic Tech Tower images with 24 sampled green feature-match lines.">
+      <div class="match-foot">
+        <div class="metrics">
+          <div class="metric"><strong>516</strong>RANSAC inliers</div>
+          <div class="metric"><strong>680</strong>ratio-test matches</div>
+          <div class="metric"><strong>75.9%</strong>inlier ratio</div>
+        </div>
+        <p class="note">The next result reverses these two images; they are not independent image pairs.</p>
+      </div>
+    </article>
+
+    <article class="match">
+      <div class="match-head"><h3>02 · Reverse direction</h3><span class="tag">Recorded candidate · same folder</span></div>
+      <div class="pair-labels">
+        <p><strong>Query →</strong>13C10000-P14-016.jpg</p>
+        <p><strong>→ Retrieved</strong>13C10000-P14-013.jpg</p>
+      </div>
+      <img class="match-image" src="tech-tower-match-assets/match-2.jpg" alt="Reverse query and retrieval of the same panoramic Tech Tower image pair with 24 sampled green feature-match lines.">
+      <div class="match-foot">
+        <div class="metrics">
+          <div class="metric"><strong>523</strong>RANSAC inliers</div>
+          <div class="metric"><strong>715</strong>ratio-test matches</div>
+          <div class="metric"><strong>73.1%</strong>inlier ratio</div>
+        </div>
+        <p class="note">Matching is directional, so reversing query and candidate produces different counts.</p>
+      </div>
+    </article>
+
+    <article class="match">
+      <div class="match-head"><h3>03 · Different viewpoint</h3><span class="tag">Recorded candidate · same folder</span></div>
+      <div class="pair-labels">
+        <p><strong>Query →</strong>14C6001-P20-001.jpg</p>
+        <p><strong>→ Retrieved</strong>22C10400-P3-047.JPG</p>
+      </div>
+      <img class="match-image" src="tech-tower-match-assets/match-3.jpg" alt="Tech Tower query and close-up retrieved image. Most sampled green lines converge at one point in the retrieved image.">
+      <div class="match-foot">
+        <div class="metrics">
+          <div class="metric"><strong>62</strong>RANSAC inliers</div>
+          <div class="metric"><strong>82</strong>ratio-test matches</div>
+          <div class="metric"><strong>75.6%</strong>inlier ratio</div>
+        </div>
+        <p class="note">Both files are labeled Tech Tower, but the apparent geometric match needs further inspection.</p>
+      </div>
+      <div class="warning"><strong>Important caveat:</strong> 59 of the 62 reported inliers map to the same candidate keypoint. The converging lines reveal a degenerate match, so the high inlier count is not reliable evidence of alignment. This candidate passed the current filter, which does not check for this failure mode.</div>
+    </article>
+  </section>
+
+  <section class="section bottom" aria-labelledby="reading-heading">
+    <div class="eyebrow" style="color:#8ee0c3">03 / Reading the result</div>
+    <h2 id="reading-heading">A promising signal, not verification.</h2>
+    <p>All three candidates share the query's folder label, but only two distinct image pairs are represented. The last visualization exposes a weakness in the current geometric gate. No human review or VLM-answer improvement has been established; the threshold was chosen on this small corpus and does not guarantee zero false positives.</p>
+    <p><a href="imageretrievaldb.md">Read the experiment notes</a> · <a href="../runs/retrieval/tech-tower.json">Open the recorded results</a> · <a href="../runs/retrieval/tech-tower-review.csv">Open the review sheet</a></p>
+  </section>
+</main>
+</body>
+</html>
