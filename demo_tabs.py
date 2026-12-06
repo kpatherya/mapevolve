@@ -364,6 +364,65 @@ def _money(x):
     return f"${x:.5f}" if x is not None else "–"
 
 
+@st.cache_data
+def _model_names() -> dict[str, str]:
+    from jev_router.registry import ModelRegistry
+
+    reg = ModelRegistry.load()
+    return {k: (reg.get(k).get("display_name") or k).replace(" (via OpenRouter)", "") for k in reg.keys()}
+
+
+def _name(key) -> str:
+    return _model_names().get(key, key) if key else "–"
+
+
+def _render_router(routing: dict, cands: list[dict], cfg: dict) -> None:
+    """Router table in the order the mode ranks models, with the column that mode actually decides on."""
+    mode = routing["mode"]
+    mcfg = cfg.get("modes", {}).get(mode, {})
+    pen = mcfg.get("unsupported_penalty", 0.10)
+    order = {k: i for i, k in enumerate(routing.get("ranked_keys") or [])}
+    rows = sorted(cands, key=lambda x: (order.get(x["key"], len(order)), -(x.get("adjusted_quality") or -1)))
+    fallbacks = routing["fallback_keys"]
+    best_adj = max((x.get("adjusted_quality") or 0) for x in cands) if cands else 0
+
+    if mode == "economy":
+        floor = mcfg.get("min_quality", 0.70)
+        rule = (f"**Economy:** the cheapest model whose adjusted quality is at least {floor:.2f}. "
+                f"If none reaches it, the cheapest within {mcfg.get('relax_margin', 0.05):.2f} of the best.")
+        col, val = f"meets {floor:.2f} floor", lambda x: "✓" if (x.get("adjusted_quality") or 0) >= floor else "✗"
+    elif mode == "balanced":
+        w = mcfg.get("weights", {})
+        rule = (f"**Balanced:** highest utility = {w.get('quality')}·adj − {w.get('cost')}·cost − "
+                f"{w.get('latency')}·latency (cost and latency log-scaled to 0–1 across eligible models).")
+        col, val = "utility", lambda x: x.get("utility")
+    else:
+        tie = mcfg.get("tie_margin", 0.01)
+        budget = routing.get("budget_usd")
+        rule = (f"**Accuracy:** the highest adjusted quality" + (f" within the ${budget:.3f} budget" if budget else "")
+                + f"; models within {tie:.2f} of the best are tie-broken by unsupported rate, then cost.")
+        col, val = f"within {tie:.2f} of best", lambda x: "✓" if (x.get("adjusted_quality") or 0) >= best_adj - tie else "✗"
+
+    st.markdown(f"**{_name(routing['selected_key'])}** · {mode} · fallbacks: "
+                f"{', '.join(_name(k) for k in fallbacks) or '–'}")
+    st.caption(rule)
+
+    def role(k):
+        return "◀ picked" if k == routing["selected_key"] else (f"fallback {fallbacks.index(k) + 1}" if k in fallbacks else "")
+
+    st.dataframe(pd.DataFrame([{
+        "rank": i + 1, "model": _name(x["key"]), "expected quality Q": x.get("expected_quality"),
+        "unsupported rate": x.get("unsupported_rate"), f"adj = Q − {pen:.2f}·unsup": x.get("adjusted_quality"),
+        "est. cost $": x.get("est_cost_usd"), "latency s": x.get("est_latency_seconds"), col: val(x),
+        "role": role(x["key"])} for i, x in enumerate(rows)]), hide_index=True, width="stretch")
+    excluded = [x for x in routing["candidates"] if not x.get("eligible")]
+    if excluded:
+        st.caption("Not eligible: " + "; ".join(
+            f"{_name(x['key'])} ({', '.join(x.get('exclusion_reasons') or ['excluded'])})" for x in excluded))
+    for w in routing["warnings"]:
+        st.caption(w)
+
+
 def _answer_block(r: dict, title: str) -> None:
     st.markdown(f"**{title}**")
     st.write(r.get("answer") or f"Error: {r.get('error') or r.get('status')}")
@@ -397,7 +456,7 @@ def _gpt51_comparison(trace: dict, inp: dict, executor) -> None:
         st.rerun()
     st.markdown("##### Our routed model vs GPT-5.1")
     st.dataframe(pd.DataFrame([
-        {"": "model", "Jev router": ours.get("key"), "GPT-5.1": gpt.get("key")},
+        {"": "model", "Jev router": _name(ours.get("key")), "GPT-5.1": _name(gpt.get("key"))},
         {"": "latency", "Jev router": f"{(ours.get('latency_seconds') or 0):.1f} s",
          "GPT-5.1": f"{(gpt.get('latency_seconds') or 0):.1f} s"},
         {"": "tokens in / out", "Jev router": f"{ours.get('input_tokens') or 0} / {ours.get('output_tokens') or 0}",
@@ -406,7 +465,7 @@ def _gpt51_comparison(trace: dict, inp: dict, executor) -> None:
     ]), hide_index=True, width="stretch")
     left, right = st.columns(2)
     with left:
-        _answer_block(ours, f"Jev router · {ours.get('key', '–')}")
+        _answer_block(ours, f"Jev router · {_name(ours.get('key'))}")
     with right:
         _answer_block(gpt, "GPT-5.1 · same prompt")
     if ours.get("key") == FRONTIER_KEY:
@@ -438,14 +497,14 @@ def render_trace(trace: dict, inp: dict, cfg: dict, executor=None) -> None:
 
     if show("Summary"):
         rows = [("Query type", top(c.query_type)), ("Difficulty", top(c.difficulty)), ("Action", action["action"]),
-                (f"Router · {routing['mode']}", f"{routing['selected_key']} · est. {_money((sel or {}).get('est_cost_usd'))}"
+                (f"Router · {routing['mode']}", f"{_name(routing['selected_key'])} · est. {_money((sel or {}).get('est_cost_usd'))}"
                                                 f" · {((sel or {}).get('est_latency_seconds') or 0):.1f} s")]
         if result:
-            rows.append(("Answer", f"{result['key']} · {result['latency_seconds']:.1f} s · {_money(result['cost_usd'])}"))
+            rows.append(("Answer", f"{_name(result['key'])} · {result['latency_seconds']:.1f} s · {_money(result['cost_usd'])}"))
         for row in trace.get("comparison") or []:
             r = row["result"] or {}
             rows.append((STRATEGY_NAMES.get(row["strategy"], row["strategy"]),
-                         f"{row['key']} · {(r.get('latency_seconds') or 0):.1f} s · {_money(r.get('cost_usd'))}"))
+                         f"{_name(row['key'])} · {(r.get('latency_seconds') or 0):.1f} s · {_money(r.get('cost_usd'))}"))
         st.dataframe(pd.DataFrame(rows, columns=["", "result"]), hide_index=True, width="stretch")
 
     if show("0–1 · Input"):
@@ -500,17 +559,7 @@ def render_trace(trace: dict, inp: dict, cfg: dict, executor=None) -> None:
 
     if show("4 · Router"):
         st.subheader("4 · Router")
-        st.markdown(f"**{routing['selected_key']}** · {routing['mode']} · fallbacks: "
-                    f"{', '.join(routing['fallback_keys']) or '–'}")
-        st.dataframe(pd.DataFrame([{"model": x["key"], "expected quality Q": x.get("expected_quality"),
-                                    "unsupported rate": x.get("unsupported_rate"),
-                                    "adj = Q − 0.10·unsup": x.get("adjusted_quality"),
-                                    "est. cost $": x.get("est_cost_usd"), "latency s": x.get("est_latency_seconds"),
-                                    "utility": x.get("utility"),
-                                    "picked": "◀" if x["key"] == routing["selected_key"] else ""} for x in cands]),
-                     hide_index=True, width="stretch")
-        for w in routing["warnings"]:
-            st.caption(w)
+        _render_router(routing, cands, cfg)
 
     if show("5 · Answer"):
         st.subheader("5 · Answer")
@@ -518,7 +567,7 @@ def render_trace(trace: dict, inp: dict, cfg: dict, executor=None) -> None:
             st.caption("No VLM call (declined, disabled, or every model in the failover chain failed).")
         else:
             m1, m2, m3, m4 = st.columns(4)
-            m1.metric("Model", result["key"])
+            m1.metric("Model", _name(result["key"]))
             m2.metric("Latency", f"{result['latency_seconds']:.1f} s")
             m3.metric("Tokens in / out", f"{result['input_tokens']} / {result['output_tokens']}")
             m4.metric("Cost", _money(result["cost_usd"]))
@@ -530,7 +579,7 @@ def render_trace(trace: dict, inp: dict, cfg: dict, executor=None) -> None:
                 _gpt51_comparison(trace, inp, executor)
         if trace.get("comparison"):
             st.dataframe(pd.DataFrame([{
-                "strategy": STRATEGY_NAMES.get(row["strategy"], row["strategy"]), "model": row["key"],
+                "strategy": STRATEGY_NAMES.get(row["strategy"], row["strategy"]), "model": _name(row["key"]),
                 "latency s": round((row["result"] or {}).get("latency_seconds") or 0, 1),
                 "cost $": (row["result"] or {}).get("cost_usd"),
                 "answer": (row["result"] or {}).get("answer") or (row["result"] or {}).get("error")}

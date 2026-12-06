@@ -109,6 +109,7 @@ class RoutingDecision:
     candidates: list[CandidateScore]
     warnings: list[str] = field(default_factory=list)
     budget_usd: Optional[float] = None
+    ranked_keys: list[str] = field(default_factory=list)  # eligible models in the mode's ranking order
 
     def to_dict(self) -> dict[str, Any]:
         return asdict(self)

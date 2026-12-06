@@ -227,6 +227,7 @@ class RoutingPolicy:
             candidates=cands,
             warnings=warnings,
             budget_usd=budget_usd,
+            ranked_keys=[c.key for c in ranked],
         )
 
     # ------------------------------------------------------------------ #
