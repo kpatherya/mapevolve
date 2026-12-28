@@ -1,4 +1,4 @@
-# Jev adaptive routing prototype. Requires Python >= 3.11 (langchain-typesafe).
+# Jev adaptive routing prototype. Requires Python >= 3.12 (numpy 2.5.4; langchain-typesafe needs >= 3.11).
 langchain-typesafe==0.1.0
 langchain-core==1.8.0
 langchain-openai==1.7.4
@@ -9,5 +9,5 @@ pillow==13.0.0
 numpy==2.5.4
 opencv-python-headless==5.0.0.93
 PyYAML==6.0.3
-python-dotenv
-pytest
+python-dotenv==1.2.5
+pytest==9.2.0
